@@ -1,0 +1,6331 @@
+
+ourRTCproject.elf:     file format elf32-avr
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .text         000020fa  00000000  00000000  00000094  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  1 .data         000000ec  00800060  000020fa  0000218e  2**0
+                  CONTENTS, ALLOC, LOAD, DATA
+  2 .bss          00000030  0080014c  0080014c  0000227a  2**0
+                  ALLOC
+  3 .stab         000063cc  00000000  00000000  0000227c  2**2
+                  CONTENTS, READONLY, DEBUGGING
+  4 .stabstr      000023a6  00000000  00000000  00008648  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  5 .comment      00000024  00000000  00000000  0000a9ee  2**0
+                  CONTENTS, READONLY
+  6 .note.gnu.avr.deviceinfo 0000003c  00000000  00000000  0000aa14  2**2
+                  CONTENTS, READONLY, OCTETS
+  7 .debug_aranges 00000100  00000000  00000000  0000aa50  2**3
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+  8 .debug_info   00000616  00000000  00000000  0000ab50  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+  9 .debug_abbrev 00000543  00000000  00000000  0000b166  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 10 .debug_line   00000535  00000000  00000000  0000b6a9  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 11 .debug_str    0000021b  00000000  00000000  0000bbde  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+
+Disassembly of section .text:
+
+00000000 <__vectors>:
+       0:	0c 94 2a 00 	jmp	0x54	; 0x54 <__ctors_end>
+       4:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+       8:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+       c:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+      10:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+      14:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+      18:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+      1c:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+      20:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+      24:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+      28:	0c 94 23 01 	jmp	0x246	; 0x246 <__vector_10>
+      2c:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+      30:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+      34:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+      38:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+      3c:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+      40:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+      44:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+      48:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+      4c:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+      50:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+
+00000054 <__ctors_end>:
+      54:	11 24       	eor	r1, r1
+      56:	1f be       	out	0x3f, r1	; 63
+      58:	cf e5       	ldi	r28, 0x5F	; 95
+      5a:	d8 e0       	ldi	r29, 0x08	; 8
+      5c:	de bf       	out	0x3e, r29	; 62
+      5e:	cd bf       	out	0x3d, r28	; 61
+
+00000060 <__do_copy_data>:
+      60:	11 e0       	ldi	r17, 0x01	; 1
+
+00000062 <.Loc.1>:
+      62:	a0 e6       	ldi	r26, 0x60	; 96
+
+00000064 <.Loc.2>:
+      64:	b0 e0       	ldi	r27, 0x00	; 0
+
+00000066 <.Loc.3>:
+      66:	ea ef       	ldi	r30, 0xFA	; 250
+
+00000068 <.Loc.4>:
+      68:	f0 e2       	ldi	r31, 0x20	; 32
+
+0000006a <.Loc.5>:
+      6a:	02 c0       	rjmp	.+4      	; 0x70 <.L__do_copy_data_start>
+
+0000006c <.L__do_copy_data_loop>:
+      6c:	05 90       	lpm	r0, Z+
+
+0000006e <.Loc.7>:
+      6e:	0d 92       	st	X+, r0
+
+00000070 <.L__do_copy_data_start>:
+      70:	ac 34       	cpi	r26, 0x4C	; 76
+
+00000072 <.Loc.9>:
+      72:	b1 07       	cpc	r27, r17
+
+00000074 <.Loc.10>:
+      74:	d9 f7       	brne	.-10     	; 0x6c <.L__do_copy_data_loop>
+
+00000076 <__do_clear_bss>:
+      76:	21 e0       	ldi	r18, 0x01	; 1
+
+00000078 <.Loc.1>:
+      78:	ac e4       	ldi	r26, 0x4C	; 76
+
+0000007a <.Loc.2>:
+      7a:	b1 e0       	ldi	r27, 0x01	; 1
+
+0000007c <.Loc.3>:
+      7c:	01 c0       	rjmp	.+2      	; 0x80 <.Loc.5>
+
+0000007e <.Loc.4>:
+      7e:	1d 92       	st	X+, r1
+
+00000080 <.Loc.5>:
+      80:	ac 37       	cpi	r26, 0x7C	; 124
+
+00000082 <.Loc.6>:
+      82:	b2 07       	cpc	r27, r18
+
+00000084 <.Loc.7>:
+      84:	e1 f7       	brne	.-8      	; 0x7e <.Loc.4>
+
+00000086 <L0^A>:
+      86:	0e 94 0e 10 	call	0x201c	; 0x201c <main>
+      8a:	0c 94 6b 10 	jmp	0x20d6	; 0x20d6 <_exit>
+
+0000008e <__bad_interrupt>:
+      8e:	0c 94 22 01 	jmp	0x244	; 0x244 <__vector_default>
+
+00000092 <TWI_waitForInterrupt>:
+      92:	20 e6       	ldi	r18, 0x60	; 96
+      94:	3a ee       	ldi	r19, 0xEA	; 234
+
+00000096 <.L2>:
+      96:	96 b7       	in	r25, 0x36	; 54
+      98:	89 2f       	mov	r24, r25
+      9a:	88 1f       	adc	r24, r24
+      9c:	88 27       	eor	r24, r24
+      9e:	88 1f       	adc	r24, r24
+
+000000a0 <.LM3>:
+      a0:	97 fd       	sbrc	r25, 7
+      a2:	07 c0       	rjmp	.+14     	; 0xb2 <.L3>
+
+000000a4 <.LM4>:
+      a4:	21 15       	cp	r18, r1
+      a6:	31 05       	cpc	r19, r1
+      a8:	09 f4       	brne	.+2      	; 0xac <.L4>
+      aa:	08 95       	ret
+
+000000ac <.L4>:
+      ac:	21 50       	subi	r18, 0x01	; 1
+      ae:	31 09       	sbc	r19, r1
+      b0:	f2 cf       	rjmp	.-28     	; 0x96 <.L2>
+
+000000b2 <.L3>:
+      b2:	81 e0       	ldi	r24, 0x01	; 1
+      b4:	23 2b       	or	r18, r19
+      b6:	09 f4       	brne	.+2      	; 0xba <.L1>
+      b8:	80 e0       	ldi	r24, 0x00	; 0
+
+000000ba <.L1>:
+      ba:	08 95       	ret
+
+000000bc <TWI_init>:
+      bc:	cf 93       	push	r28
+      be:	df 93       	push	r29
+      c0:	00 d0       	rcall	.+0      	; 0xc2 <L0^A>
+
+000000c2 <L0^A>:
+      c2:	00 d0       	rcall	.+0      	; 0xc4 <L0^A>
+
+000000c4 <L0^A>:
+      c4:	cd b7       	in	r28, 0x3d	; 61
+      c6:	de b7       	in	r29, 0x3e	; 62
+      c8:	69 83       	std	Y+1, r22	; 0x01
+      ca:	7a 83       	std	Y+2, r23	; 0x02
+      cc:	8b 83       	std	Y+3, r24	; 0x03
+      ce:	9c 83       	std	Y+4, r25	; 0x04
+
+000000d0 <.LM9>:
+      d0:	a0 98       	cbi	0x14, 0	; 20
+
+000000d2 <.LM10>:
+      d2:	a1 98       	cbi	0x14, 1	; 20
+
+000000d4 <.LM11>:
+      d4:	a8 9a       	sbi	0x15, 0	; 21
+
+000000d6 <.LM12>:
+      d6:	a9 9a       	sbi	0x15, 1	; 21
+
+000000d8 <.LM13>:
+      d8:	09 98       	cbi	0x01, 1	; 1
+
+000000da <.LM14>:
+      da:	08 98       	cbi	0x01, 0	; 1
+
+000000dc <.LM15>:
+      dc:	60 e0       	ldi	r22, 0x00	; 0
+      de:	72 e1       	ldi	r23, 0x12	; 18
+      e0:	8a e7       	ldi	r24, 0x7A	; 122
+      e2:	90 e0       	ldi	r25, 0x00	; 0
+      e4:	29 81       	ldd	r18, Y+1	; 0x01
+      e6:	3a 81       	ldd	r19, Y+2	; 0x02
+      e8:	4b 81       	ldd	r20, Y+3	; 0x03
+      ea:	5c 81       	ldd	r21, Y+4	; 0x04
+      ec:	0e 94 34 10 	call	0x2068	; 0x2068 <__udivmodsi4>
+      f0:	20 51       	subi	r18, 0x10	; 16
+      f2:	31 09       	sbc	r19, r1
+      f4:	41 09       	sbc	r20, r1
+      f6:	51 09       	sbc	r21, r1
+      f8:	56 95       	lsr	r21
+      fa:	47 95       	ror	r20
+      fc:	37 95       	ror	r19
+      fe:	27 95       	ror	r18
+     100:	20 b9       	out	0x00, r18	; 0
+
+00000102 <.LM16>:
+     102:	86 b7       	in	r24, 0x36	; 54
+     104:	84 60       	ori	r24, 0x04	; 4
+     106:	86 bf       	out	0x36, r24	; 54
+
+00000108 <.LM17>:
+     108:	0f 90       	pop	r0
+     10a:	0f 90       	pop	r0
+     10c:	0f 90       	pop	r0
+     10e:	0f 90       	pop	r0
+     110:	df 91       	pop	r29
+     112:	cf 91       	pop	r28
+     114:	08 95       	ret
+
+00000116 <TWI_start>:
+     116:	cf 93       	push	r28
+     118:	c8 2f       	mov	r28, r24
+
+0000011a <.LM19>:
+     11a:	84 ea       	ldi	r24, 0xA4	; 164
+     11c:	86 bf       	out	0x36, r24	; 54
+
+0000011e <.LM20>:
+     11e:	0e 94 49 00 	call	0x92	; 0x92 <TWI_waitForInterrupt>
+
+00000122 <.LM21>:
+     122:	81 11       	cpse	r24, r1
+     124:	04 c0       	rjmp	.+8      	; 0x12e <.L9>
+
+00000126 <.L24>:
+     126:	94 e9       	ldi	r25, 0x94	; 148
+     128:	96 bf       	out	0x36, r25	; 54
+
+0000012a <.L8>:
+     12a:	cf 91       	pop	r28
+     12c:	08 95       	ret
+
+0000012e <.L9>:
+     12e:	81 b1       	in	r24, 0x01	; 1
+
+00000130 <.LM25>:
+     130:	88 7f       	andi	r24, 0xF8	; 248
+     132:	88 30       	cpi	r24, 0x08	; 8
+     134:	41 f0       	breq	.+16     	; 0x146 <.L11>
+
+00000136 <.LM26>:
+     136:	81 b1       	in	r24, 0x01	; 1
+
+00000138 <.LM27>:
+     138:	88 7f       	andi	r24, 0xF8	; 248
+     13a:	80 31       	cpi	r24, 0x10	; 16
+     13c:	21 f0       	breq	.+8      	; 0x146 <.L11>
+
+0000013e <.L25>:
+     13e:	84 e9       	ldi	r24, 0x94	; 148
+     140:	86 bf       	out	0x36, r24	; 54
+
+00000142 <.LM29>:
+     142:	80 e0       	ldi	r24, 0x00	; 0
+     144:	f2 cf       	rjmp	.-28     	; 0x12a <.L8>
+
+00000146 <.L11>:
+     146:	c3 b9       	out	0x03, r28	; 3
+
+00000148 <.LM31>:
+     148:	84 e8       	ldi	r24, 0x84	; 132
+     14a:	86 bf       	out	0x36, r24	; 54
+
+0000014c <.LM32>:
+     14c:	0e 94 49 00 	call	0x92	; 0x92 <TWI_waitForInterrupt>
+
+00000150 <.LM33>:
+     150:	88 23       	and	r24, r24
+     152:	49 f3       	breq	.-46     	; 0x126 <.L24>
+
+00000154 <.LM34>:
+     154:	8c 2f       	mov	r24, r28
+     156:	81 70       	andi	r24, 0x01	; 1
+
+00000158 <.LM35>:
+     158:	91 b1       	in	r25, 0x01	; 1
+
+0000015a <.LM36>:
+     15a:	98 7f       	andi	r25, 0xF8	; 248
+
+0000015c <.LM37>:
+     15c:	c0 fd       	sbrc	r28, 0
+     15e:	04 c0       	rjmp	.+8      	; 0x168 <.L13>
+
+00000160 <.LM38>:
+     160:	98 31       	cpi	r25, 0x18	; 24
+     162:	09 f7       	brne	.-62     	; 0x126 <.L24>
+
+00000164 <.LM39>:
+     164:	81 e0       	ldi	r24, 0x01	; 1
+     166:	e1 cf       	rjmp	.-62     	; 0x12a <.L8>
+
+00000168 <.L13>:
+     168:	90 34       	cpi	r25, 0x40	; 64
+     16a:	f9 f2       	breq	.-66     	; 0x12a <.L8>
+     16c:	e8 cf       	rjmp	.-48     	; 0x13e <.L25>
+
+0000016e <TWI_stop>:
+     16e:	84 e9       	ldi	r24, 0x94	; 148
+     170:	86 bf       	out	0x36, r24	; 54
+
+00000172 <.LM43>:
+     172:	08 95       	ret
+
+00000174 <TWI_write>:
+     174:	83 b9       	out	0x03, r24	; 3
+
+00000176 <.LM46>:
+     176:	84 e8       	ldi	r24, 0x84	; 132
+     178:	86 bf       	out	0x36, r24	; 54
+
+0000017a <.LM47>:
+     17a:	0e 94 49 00 	call	0x92	; 0x92 <TWI_waitForInterrupt>
+
+0000017e <.LM48>:
+     17e:	88 23       	and	r24, r24
+     180:	31 f0       	breq	.+12     	; 0x18e <.L27>
+
+00000182 <.LM49>:
+     182:	91 b1       	in	r25, 0x01	; 1
+
+00000184 <.LM50>:
+     184:	98 7f       	andi	r25, 0xF8	; 248
+     186:	81 e0       	ldi	r24, 0x01	; 1
+     188:	98 32       	cpi	r25, 0x28	; 40
+     18a:	09 f0       	breq	.+2      	; 0x18e <.L27>
+     18c:	80 e0       	ldi	r24, 0x00	; 0
+
+0000018e <.L27>:
+     18e:	08 95       	ret
+
+00000190 <TWI_readAck>:
+     190:	cf 93       	push	r28
+     192:	df 93       	push	r29
+     194:	ec 01       	movw	r28, r24
+
+00000196 <.LM53>:
+     196:	84 ec       	ldi	r24, 0xC4	; 196
+     198:	86 bf       	out	0x36, r24	; 54
+
+0000019a <.LM54>:
+     19a:	0e 94 49 00 	call	0x92	; 0x92 <TWI_waitForInterrupt>
+
+0000019e <.LM55>:
+     19e:	88 23       	and	r24, r24
+     1a0:	41 f0       	breq	.+16     	; 0x1b2 <.L36>
+
+000001a2 <.LM56>:
+     1a2:	83 b1       	in	r24, 0x03	; 3
+
+000001a4 <.LM57>:
+     1a4:	88 83       	st	Y, r24
+
+000001a6 <.LM58>:
+     1a6:	91 b1       	in	r25, 0x01	; 1
+
+000001a8 <.LM59>:
+     1a8:	98 7f       	andi	r25, 0xF8	; 248
+     1aa:	81 e0       	ldi	r24, 0x01	; 1
+     1ac:	90 35       	cpi	r25, 0x50	; 80
+     1ae:	09 f0       	breq	.+2      	; 0x1b2 <.L36>
+     1b0:	80 e0       	ldi	r24, 0x00	; 0
+
+000001b2 <.L36>:
+     1b2:	df 91       	pop	r29
+     1b4:	cf 91       	pop	r28
+     1b6:	08 95       	ret
+
+000001b8 <TWI_readNack>:
+     1b8:	cf 93       	push	r28
+     1ba:	df 93       	push	r29
+     1bc:	ec 01       	movw	r28, r24
+
+000001be <.LM62>:
+     1be:	84 e8       	ldi	r24, 0x84	; 132
+     1c0:	86 bf       	out	0x36, r24	; 54
+
+000001c2 <.LM63>:
+     1c2:	0e 94 49 00 	call	0x92	; 0x92 <TWI_waitForInterrupt>
+
+000001c6 <.LM64>:
+     1c6:	88 23       	and	r24, r24
+     1c8:	41 f0       	breq	.+16     	; 0x1da <.L45>
+
+000001ca <.LM65>:
+     1ca:	83 b1       	in	r24, 0x03	; 3
+
+000001cc <.LM66>:
+     1cc:	88 83       	st	Y, r24
+
+000001ce <.LM67>:
+     1ce:	91 b1       	in	r25, 0x01	; 1
+
+000001d0 <.LM68>:
+     1d0:	98 7f       	andi	r25, 0xF8	; 248
+     1d2:	81 e0       	ldi	r24, 0x01	; 1
+     1d4:	98 35       	cpi	r25, 0x58	; 88
+     1d6:	09 f0       	breq	.+2      	; 0x1da <.L45>
+     1d8:	80 e0       	ldi	r24, 0x00	; 0
+
+000001da <.L45>:
+     1da:	df 91       	pop	r29
+     1dc:	cf 91       	pop	r28
+     1de:	08 95       	ret
+
+000001e0 <Timer0_init1ms>:
+     1e0:	82 e0       	ldi	r24, 0x02	; 2
+     1e2:	88 bf       	out	0x38, r24	; 56
+
+000001e4 <.LM2>:
+     1e4:	19 be       	out	0x39, r1	; 57
+
+000001e6 <.LM3>:
+     1e6:	13 be       	out	0x33, r1	; 51
+
+000001e8 <.LM4>:
+     1e8:	83 b7       	in	r24, 0x33	; 51
+     1ea:	88 60       	ori	r24, 0x08	; 8
+     1ec:	83 bf       	out	0x33, r24	; 51
+
+000001ee <.LM5>:
+     1ee:	83 b7       	in	r24, 0x33	; 51
+     1f0:	82 60       	ori	r24, 0x02	; 2
+     1f2:	83 bf       	out	0x33, r24	; 51
+
+000001f4 <.LM6>:
+     1f4:	83 b7       	in	r24, 0x33	; 51
+     1f6:	81 60       	ori	r24, 0x01	; 1
+     1f8:	83 bf       	out	0x33, r24	; 51
+
+000001fa <.LM7>:
+     1fa:	8c e7       	ldi	r24, 0x7C	; 124
+     1fc:	8c bf       	out	0x3c, r24	; 60
+
+000001fe <.LM8>:
+     1fe:	89 b7       	in	r24, 0x39	; 57
+     200:	82 60       	ori	r24, 0x02	; 2
+     202:	89 bf       	out	0x39, r24	; 57
+
+00000204 <.LM9>:
+     204:	08 95       	ret
+
+00000206 <Timer0_getMillis>:
+     206:	cf 93       	push	r28
+     208:	df 93       	push	r29
+     20a:	00 d0       	rcall	.+0      	; 0x20c <L0^A>
+
+0000020c <L0^A>:
+     20c:	00 d0       	rcall	.+0      	; 0x20e <L0^A>
+
+0000020e <L0^A>:
+     20e:	cd b7       	in	r28, 0x3d	; 61
+     210:	de b7       	in	r29, 0x3e	; 62
+
+00000212 <.LM11>:
+     212:	f8 94       	cli
+
+00000214 <.LM12>:
+     214:	80 91 4c 01 	lds	r24, 0x014C	; 0x80014c <g_millis>
+     218:	90 91 4d 01 	lds	r25, 0x014D	; 0x80014d <g_millis+0x1>
+     21c:	a0 91 4e 01 	lds	r26, 0x014E	; 0x80014e <g_millis+0x2>
+     220:	b0 91 4f 01 	lds	r27, 0x014F	; 0x80014f <g_millis+0x3>
+     224:	89 83       	std	Y+1, r24	; 0x01
+     226:	9a 83       	std	Y+2, r25	; 0x02
+     228:	ab 83       	std	Y+3, r26	; 0x03
+     22a:	bc 83       	std	Y+4, r27	; 0x04
+
+0000022c <.LM13>:
+     22c:	78 94       	sei
+
+0000022e <.LM14>:
+     22e:	69 81       	ldd	r22, Y+1	; 0x01
+     230:	7a 81       	ldd	r23, Y+2	; 0x02
+     232:	8b 81       	ldd	r24, Y+3	; 0x03
+     234:	9c 81       	ldd	r25, Y+4	; 0x04
+     236:	0f 90       	pop	r0
+     238:	0f 90       	pop	r0
+     23a:	0f 90       	pop	r0
+     23c:	0f 90       	pop	r0
+     23e:	df 91       	pop	r29
+     240:	cf 91       	pop	r28
+     242:	08 95       	ret
+
+00000244 <__vector_default>:
+     244:	ff cf       	rjmp	.-2      	; 0x244 <__vector_default>
+
+00000246 <__vector_10>:
+     246:	1f 92       	push	r1
+     248:	1f b6       	in	r1, 0x3f	; 63
+     24a:	1f 92       	push	r1
+     24c:	11 24       	eor	r1, r1
+     24e:	8f 93       	push	r24
+     250:	9f 93       	push	r25
+     252:	af 93       	push	r26
+     254:	bf 93       	push	r27
+
+00000256 <.LM18>:
+     256:	80 91 4c 01 	lds	r24, 0x014C	; 0x80014c <g_millis>
+     25a:	90 91 4d 01 	lds	r25, 0x014D	; 0x80014d <g_millis+0x1>
+     25e:	a0 91 4e 01 	lds	r26, 0x014E	; 0x80014e <g_millis+0x2>
+     262:	b0 91 4f 01 	lds	r27, 0x014F	; 0x80014f <g_millis+0x3>
+     266:	01 96       	adiw	r24, 0x01	; 1
+     268:	a1 1d       	adc	r26, r1
+     26a:	b1 1d       	adc	r27, r1
+     26c:	80 93 4c 01 	sts	0x014C, r24	; 0x80014c <g_millis>
+     270:	90 93 4d 01 	sts	0x014D, r25	; 0x80014d <g_millis+0x1>
+     274:	a0 93 4e 01 	sts	0x014E, r26	; 0x80014e <g_millis+0x2>
+     278:	b0 93 4f 01 	sts	0x014F, r27	; 0x80014f <g_millis+0x3>
+
+0000027c <.LM19>:
+     27c:	bf 91       	pop	r27
+     27e:	af 91       	pop	r26
+     280:	9f 91       	pop	r25
+     282:	8f 91       	pop	r24
+     284:	1f 90       	pop	r1
+     286:	1f be       	out	0x3f, r1	; 63
+     288:	1f 90       	pop	r1
+     28a:	18 95       	reti
+
+0000028c <DIO_getPORT>:
+     28c:	28 2f       	mov	r18, r24
+     28e:	8f ef       	ldi	r24, 0xFF	; 255
+     290:	82 0f       	add	r24, r18
+     292:	83 30       	cpi	r24, 0x03	; 3
+     294:	30 f4       	brcc	.+12     	; 0x2a2 <.L3>
+     296:	3d ef       	ldi	r19, 0xFD	; 253
+     298:	32 03       	mulsu	r19, r18
+     29a:	c0 01       	movw	r24, r0
+     29c:	11 24       	eor	r1, r1
+     29e:	cb 96       	adiw	r24, 0x3b	; 59
+     2a0:	08 95       	ret
+
+000002a2 <.L3>:
+     2a2:	8b e3       	ldi	r24, 0x3B	; 59
+     2a4:	90 e0       	ldi	r25, 0x00	; 0
+
+000002a6 <.LM2>:
+     2a6:	08 95       	ret
+
+000002a8 <DIO_setPinDirection>:
+     2a8:	28 2f       	mov	r18, r24
+     2aa:	8f ef       	ldi	r24, 0xFF	; 255
+     2ac:	82 0f       	add	r24, r18
+
+000002ae <.LM4>:
+     2ae:	44 23       	and	r20, r20
+     2b0:	99 f0       	breq	.+38     	; 0x2d8 <.L5>
+     2b2:	ea e3       	ldi	r30, 0x3A	; 58
+     2b4:	f0 e0       	ldi	r31, 0x00	; 0
+     2b6:	83 30       	cpi	r24, 0x03	; 3
+     2b8:	28 f4       	brcc	.+10     	; 0x2c4 <.L6>
+     2ba:	3d ef       	ldi	r19, 0xFD	; 253
+     2bc:	32 03       	mulsu	r19, r18
+     2be:	f0 01       	movw	r30, r0
+     2c0:	11 24       	eor	r1, r1
+     2c2:	fa 96       	adiw	r30, 0x3a	; 58
+
+000002c4 <.L6>:
+     2c4:	80 81       	ld	r24, Z
+     2c6:	21 e0       	ldi	r18, 0x01	; 1
+     2c8:	30 e0       	ldi	r19, 0x00	; 0
+     2ca:	01 c0       	rjmp	.+2      	; 0x2ce <.L2^B1>
+
+000002cc <.L1^B1>:
+     2cc:	22 0f       	add	r18, r18
+
+000002ce <.L2^B1>:
+     2ce:	6a 95       	dec	r22
+     2d0:	ea f7       	brpl	.-6      	; 0x2cc <.L1^B1>
+     2d2:	82 2b       	or	r24, r18
+
+000002d4 <.L11>:
+     2d4:	80 83       	st	Z, r24
+
+000002d6 <.LM7>:
+     2d6:	08 95       	ret
+
+000002d8 <.L5>:
+     2d8:	ea e3       	ldi	r30, 0x3A	; 58
+     2da:	f0 e0       	ldi	r31, 0x00	; 0
+     2dc:	83 30       	cpi	r24, 0x03	; 3
+     2de:	28 f4       	brcc	.+10     	; 0x2ea <.L8>
+     2e0:	3d ef       	ldi	r19, 0xFD	; 253
+     2e2:	32 03       	mulsu	r19, r18
+     2e4:	f0 01       	movw	r30, r0
+     2e6:	11 24       	eor	r1, r1
+     2e8:	fa 96       	adiw	r30, 0x3a	; 58
+
+000002ea <.L8>:
+     2ea:	20 81       	ld	r18, Z
+     2ec:	81 e0       	ldi	r24, 0x01	; 1
+     2ee:	90 e0       	ldi	r25, 0x00	; 0
+     2f0:	01 c0       	rjmp	.+2      	; 0x2f4 <.L2^B2>
+
+000002f2 <.L1^B2>:
+     2f2:	88 0f       	add	r24, r24
+
+000002f4 <.L2^B2>:
+     2f4:	6a 95       	dec	r22
+     2f6:	ea f7       	brpl	.-6      	; 0x2f2 <.L1^B2>
+     2f8:	80 95       	com	r24
+     2fa:	82 23       	and	r24, r18
+     2fc:	eb cf       	rjmp	.-42     	; 0x2d4 <.L11>
+
+000002fe <DIO_setPinValue>:
+     2fe:	1f 93       	push	r17
+     300:	cf 93       	push	r28
+     302:	df 93       	push	r29
+     304:	14 2f       	mov	r17, r20
+     306:	c1 e0       	ldi	r28, 0x01	; 1
+     308:	d0 e0       	ldi	r29, 0x00	; 0
+     30a:	01 c0       	rjmp	.+2      	; 0x30e <.L2^B3>
+
+0000030c <.L1^B3>:
+     30c:	cc 0f       	add	r28, r28
+
+0000030e <.L2^B3>:
+     30e:	6a 95       	dec	r22
+     310:	ea f7       	brpl	.-6      	; 0x30c <.L1^B3>
+     312:	0e 94 46 01 	call	0x28c	; 0x28c <DIO_getPORT>
+     316:	fc 01       	movw	r30, r24
+
+00000318 <.LM11>:
+     318:	80 81       	ld	r24, Z
+
+0000031a <.LM12>:
+     31a:	11 23       	and	r17, r17
+     31c:	31 f0       	breq	.+12     	; 0x32a <.L13>
+
+0000031e <.LM13>:
+     31e:	c8 2b       	or	r28, r24
+
+00000320 <.L15>:
+     320:	c0 83       	st	Z, r28
+
+00000322 <.LM15>:
+     322:	df 91       	pop	r29
+     324:	cf 91       	pop	r28
+     326:	1f 91       	pop	r17
+     328:	08 95       	ret
+
+0000032a <.L13>:
+     32a:	c0 95       	com	r28
+     32c:	c8 23       	and	r28, r24
+     32e:	f8 cf       	rjmp	.-16     	; 0x320 <.L15>
+
+00000330 <DIO_getPinValue>:
+     330:	28 2f       	mov	r18, r24
+     332:	da 01       	movw	r26, r20
+     334:	8f ef       	ldi	r24, 0xFF	; 255
+     336:	82 0f       	add	r24, r18
+
+00000338 <.LM18>:
+     338:	e9 e3       	ldi	r30, 0x39	; 57
+     33a:	f0 e0       	ldi	r31, 0x00	; 0
+     33c:	83 30       	cpi	r24, 0x03	; 3
+     33e:	28 f4       	brcc	.+10     	; 0x34a <.L17>
+     340:	3d ef       	ldi	r19, 0xFD	; 253
+     342:	32 03       	mulsu	r19, r18
+     344:	f0 01       	movw	r30, r0
+     346:	11 24       	eor	r1, r1
+     348:	f9 96       	adiw	r30, 0x39	; 57
+
+0000034a <.L17>:
+     34a:	80 81       	ld	r24, Z
+     34c:	90 e0       	ldi	r25, 0x00	; 0
+     34e:	02 c0       	rjmp	.+4      	; 0x354 <.L2^B4>
+
+00000350 <.L1^B4>:
+     350:	95 95       	asr	r25
+     352:	87 95       	ror	r24
+
+00000354 <.L2^B4>:
+     354:	6a 95       	dec	r22
+     356:	e2 f7       	brpl	.-8      	; 0x350 <.L1^B4>
+     358:	81 70       	andi	r24, 0x01	; 1
+
+0000035a <.LM20>:
+     35a:	8c 93       	st	X, r24
+
+0000035c <.LM21>:
+     35c:	08 95       	ret
+
+0000035e <DIO_togglePinValue>:
+     35e:	cf 93       	push	r28
+     360:	c6 2f       	mov	r28, r22
+
+00000362 <.LM23>:
+     362:	0e 94 46 01 	call	0x28c	; 0x28c <DIO_getPORT>
+     366:	fc 01       	movw	r30, r24
+     368:	80 81       	ld	r24, Z
+     36a:	21 e0       	ldi	r18, 0x01	; 1
+     36c:	30 e0       	ldi	r19, 0x00	; 0
+     36e:	01 c0       	rjmp	.+2      	; 0x372 <.L2^B5>
+
+00000370 <.L1^B5>:
+     370:	22 0f       	add	r18, r18
+
+00000372 <.L2^B5>:
+     372:	ca 95       	dec	r28
+     374:	ea f7       	brpl	.-6      	; 0x370 <.L1^B5>
+     376:	82 27       	eor	r24, r18
+     378:	80 83       	st	Z, r24
+
+0000037a <.LM24>:
+     37a:	cf 91       	pop	r28
+     37c:	08 95       	ret
+
+0000037e <DIO_activePullUpResistance>:
+     37e:	cf 93       	push	r28
+     380:	c6 2f       	mov	r28, r22
+
+00000382 <.LM26>:
+     382:	0e 94 46 01 	call	0x28c	; 0x28c <DIO_getPORT>
+     386:	fc 01       	movw	r30, r24
+     388:	80 81       	ld	r24, Z
+     38a:	21 e0       	ldi	r18, 0x01	; 1
+     38c:	30 e0       	ldi	r19, 0x00	; 0
+     38e:	01 c0       	rjmp	.+2      	; 0x392 <.L2^B6>
+
+00000390 <.L1^B6>:
+     390:	22 0f       	add	r18, r18
+
+00000392 <.L2^B6>:
+     392:	ca 95       	dec	r28
+     394:	ea f7       	brpl	.-6      	; 0x390 <.L1^B6>
+     396:	82 2b       	or	r24, r18
+     398:	80 83       	st	Z, r24
+
+0000039a <.LM27>:
+     39a:	cf 91       	pop	r28
+     39c:	08 95       	ret
+
+0000039e <DIO_setPortDirection>:
+     39e:	28 2f       	mov	r18, r24
+     3a0:	8f ef       	ldi	r24, 0xFF	; 255
+     3a2:	82 0f       	add	r24, r18
+
+000003a4 <.LM29>:
+     3a4:	ea e3       	ldi	r30, 0x3A	; 58
+     3a6:	f0 e0       	ldi	r31, 0x00	; 0
+     3a8:	83 30       	cpi	r24, 0x03	; 3
+     3aa:	28 f4       	brcc	.+10     	; 0x3b6 <.L22>
+     3ac:	3d ef       	ldi	r19, 0xFD	; 253
+     3ae:	32 03       	mulsu	r19, r18
+     3b0:	f0 01       	movw	r30, r0
+     3b2:	11 24       	eor	r1, r1
+     3b4:	fa 96       	adiw	r30, 0x3a	; 58
+
+000003b6 <.L22>:
+     3b6:	60 83       	st	Z, r22
+
+000003b8 <.LM31>:
+     3b8:	08 95       	ret
+
+000003ba <DIO_setPortValue>:
+     3ba:	cf 93       	push	r28
+     3bc:	c6 2f       	mov	r28, r22
+
+000003be <.LM33>:
+     3be:	0e 94 46 01 	call	0x28c	; 0x28c <DIO_getPORT>
+     3c2:	fc 01       	movw	r30, r24
+     3c4:	c0 83       	st	Z, r28
+
+000003c6 <.LM34>:
+     3c6:	cf 91       	pop	r28
+     3c8:	08 95       	ret
+
+000003ca <DIO_getPortValue>:
+     3ca:	28 2f       	mov	r18, r24
+     3cc:	db 01       	movw	r26, r22
+     3ce:	8f ef       	ldi	r24, 0xFF	; 255
+     3d0:	82 0f       	add	r24, r18
+
+000003d2 <.LM36>:
+     3d2:	e9 e3       	ldi	r30, 0x39	; 57
+     3d4:	f0 e0       	ldi	r31, 0x00	; 0
+     3d6:	83 30       	cpi	r24, 0x03	; 3
+     3d8:	28 f4       	brcc	.+10     	; 0x3e4 <.L26>
+     3da:	3d ef       	ldi	r19, 0xFD	; 253
+     3dc:	32 03       	mulsu	r19, r18
+     3de:	f0 01       	movw	r30, r0
+     3e0:	11 24       	eor	r1, r1
+     3e2:	f9 96       	adiw	r30, 0x39	; 57
+
+000003e4 <.L26>:
+     3e4:	80 81       	ld	r24, Z
+
+000003e6 <.LM38>:
+     3e6:	8c 93       	st	X, r24
+
+000003e8 <.LM39>:
+     3e8:	08 95       	ret
+
+000003ea <DIO_togglePortValue>:
+     3ea:	0e 94 46 01 	call	0x28c	; 0x28c <DIO_getPORT>
+     3ee:	fc 01       	movw	r30, r24
+     3f0:	80 81       	ld	r24, Z
+     3f2:	80 95       	com	r24
+     3f4:	80 83       	st	Z, r24
+
+000003f6 <.LM42>:
+     3f6:	08 95       	ret
+
+000003f8 <Ds3231_bcdToDecimal>:
+     3f8:	98 2f       	mov	r25, r24
+     3fa:	92 95       	swap	r25
+     3fc:	9f 70       	andi	r25, 0x0F	; 15
+
+000003fe <.LM2>:
+     3fe:	8f 70       	andi	r24, 0x0F	; 15
+
+00000400 <.LM3>:
+     400:	2a e0       	ldi	r18, 0x0A	; 10
+     402:	92 9f       	mul	r25, r18
+     404:	80 0d       	add	r24, r0
+     406:	11 24       	eor	r1, r1
+     408:	08 95       	ret
+
+0000040a <Ds3231_init>:
+     40a:	60 ea       	ldi	r22, 0xA0	; 160
+     40c:	76 e8       	ldi	r23, 0x86	; 134
+     40e:	81 e0       	ldi	r24, 0x01	; 1
+     410:	90 e0       	ldi	r25, 0x00	; 0
+     412:	0c 94 5e 00 	jmp	0xbc	; 0xbc <TWI_init>
+
+00000416 <Ds3231_getDateTime>:
+     416:	df 92       	push	r13
+     418:	ef 92       	push	r14
+     41a:	ff 92       	push	r15
+     41c:	0f 93       	push	r16
+     41e:	1f 93       	push	r17
+     420:	cf 93       	push	r28
+     422:	df 93       	push	r29
+     424:	00 d0       	rcall	.+0      	; 0x426 <L0^A>
+
+00000426 <L0^A>:
+     426:	00 d0       	rcall	.+0      	; 0x428 <L0^A>
+
+00000428 <L0^A>:
+     428:	00 d0       	rcall	.+0      	; 0x42a <L0^A>
+
+0000042a <L0^A>:
+     42a:	0f 92       	push	r0
+     42c:	cd b7       	in	r28, 0x3d	; 61
+     42e:	de b7       	in	r29, 0x3e	; 62
+     430:	8c 01       	movw	r16, r24
+
+00000432 <.LM7>:
+     432:	80 ed       	ldi	r24, 0xD0	; 208
+     434:	0e 94 8b 00 	call	0x116	; 0x116 <TWI_start>
+
+00000438 <.LM8>:
+     438:	88 23       	and	r24, r24
+     43a:	41 f0       	breq	.+16     	; 0x44c <.L3>
+
+0000043c <.LM9>:
+     43c:	80 e0       	ldi	r24, 0x00	; 0
+     43e:	0e 94 ba 00 	call	0x174	; 0x174 <TWI_write>
+
+00000442 <.LM10>:
+     442:	81 11       	cpse	r24, r1
+     444:	11 c0       	rjmp	.+34     	; 0x468 <.L5>
+
+00000446 <.L6>:
+     446:	0e 94 b7 00 	call	0x16e	; 0x16e <TWI_stop>
+
+0000044a <.LM12>:
+     44a:	80 e0       	ldi	r24, 0x00	; 0
+
+0000044c <.L3>:
+     44c:	27 96       	adiw	r28, 0x07	; 7
+     44e:	0f b6       	in	r0, 0x3f	; 63
+     450:	f8 94       	cli
+     452:	de bf       	out	0x3e, r29	; 62
+     454:	0f be       	out	0x3f, r0	; 63
+     456:	cd bf       	out	0x3d, r28	; 61
+     458:	df 91       	pop	r29
+     45a:	cf 91       	pop	r28
+     45c:	1f 91       	pop	r17
+     45e:	0f 91       	pop	r16
+     460:	ff 90       	pop	r15
+     462:	ef 90       	pop	r14
+     464:	df 90       	pop	r13
+     466:	08 95       	ret
+
+00000468 <.L5>:
+     468:	81 ed       	ldi	r24, 0xD1	; 209
+     46a:	0e 94 8b 00 	call	0x116	; 0x116 <TWI_start>
+
+0000046e <.LM15>:
+     46e:	88 23       	and	r24, r24
+     470:	51 f3       	breq	.-44     	; 0x446 <.L6>
+     472:	ce 01       	movw	r24, r28
+     474:	01 96       	adiw	r24, 0x01	; 1
+     476:	7c 01       	movw	r14, r24
+
+00000478 <.LM16>:
+     478:	dc 2e       	mov	r13, r28
+     47a:	97 e0       	ldi	r25, 0x07	; 7
+     47c:	d9 0e       	add	r13, r25
+
+0000047e <.L7>:
+     47e:	c7 01       	movw	r24, r14
+     480:	0e 94 c8 00 	call	0x190	; 0x190 <TWI_readAck>
+
+00000484 <.LM18>:
+     484:	88 23       	and	r24, r24
+     486:	f9 f2       	breq	.-66     	; 0x446 <.L6>
+     488:	ef ef       	ldi	r30, 0xFF	; 255
+     48a:	ee 1a       	sub	r14, r30
+     48c:	fe 0a       	sbc	r15, r30
+
+0000048e <.LM19>:
+     48e:	de 10       	cpse	r13, r14
+     490:	f6 cf       	rjmp	.-20     	; 0x47e <.L7>
+
+00000492 <.LM20>:
+     492:	ce 01       	movw	r24, r28
+     494:	07 96       	adiw	r24, 0x07	; 7
+     496:	0e 94 dc 00 	call	0x1b8	; 0x1b8 <TWI_readNack>
+
+0000049a <.LM21>:
+     49a:	88 23       	and	r24, r24
+     49c:	a1 f2       	breq	.-88     	; 0x446 <.L6>
+
+0000049e <.LM22>:
+     49e:	0e 94 b7 00 	call	0x16e	; 0x16e <TWI_stop>
+
+000004a2 <.LM23>:
+     4a2:	89 81       	ldd	r24, Y+1	; 0x01
+     4a4:	8f 77       	andi	r24, 0x7F	; 127
+     4a6:	0e 94 fc 01 	call	0x3f8	; 0x3f8 <Ds3231_bcdToDecimal>
+
+000004aa <.LM24>:
+     4aa:	f8 01       	movw	r30, r16
+     4ac:	80 83       	st	Z, r24
+
+000004ae <.LM25>:
+     4ae:	8a 81       	ldd	r24, Y+2	; 0x02
+     4b0:	8f 77       	andi	r24, 0x7F	; 127
+     4b2:	0e 94 fc 01 	call	0x3f8	; 0x3f8 <Ds3231_bcdToDecimal>
+
+000004b6 <.LM26>:
+     4b6:	f8 01       	movw	r30, r16
+     4b8:	81 83       	std	Z+1, r24	; 0x01
+
+000004ba <.LM27>:
+     4ba:	fb 80       	ldd	r15, Y+3	; 0x03
+
+000004bc <.LBB2>:
+     4bc:	8f 2d       	mov	r24, r15
+
+000004be <.LBE2>:
+     4be:	f6 fe       	sbrs	r15, 6
+     4c0:	2d c0       	rjmp	.+90     	; 0x51c <.L8>
+
+000004c2 <.LBB3>:
+     4c2:	8f 71       	andi	r24, 0x1F	; 31
+     4c4:	0e 94 fc 01 	call	0x3f8	; 0x3f8 <Ds3231_bcdToDecimal>
+     4c8:	9f 2d       	mov	r25, r15
+     4ca:	90 72       	andi	r25, 0x20	; 32
+
+000004cc <.LM31>:
+     4cc:	8c 30       	cpi	r24, 0x0C	; 12
+     4ce:	11 f5       	brne	.+68     	; 0x514 <.L9>
+
+000004d0 <.LM32>:
+     4d0:	91 11       	cpse	r25, r1
+     4d2:	01 c0       	rjmp	.+2      	; 0x4d6 <.L29>
+     4d4:	80 e0       	ldi	r24, 0x00	; 0
+
+000004d6 <.L29>:
+     4d6:	f8 01       	movw	r30, r16
+     4d8:	82 83       	std	Z+2, r24	; 0x02
+
+000004da <.LM34>:
+     4da:	8c 81       	ldd	r24, Y+4	; 0x04
+     4dc:	87 70       	andi	r24, 0x07	; 7
+     4de:	0e 94 fc 01 	call	0x3f8	; 0x3f8 <Ds3231_bcdToDecimal>
+
+000004e2 <.LM35>:
+     4e2:	f8 01       	movw	r30, r16
+     4e4:	83 83       	std	Z+3, r24	; 0x03
+
+000004e6 <.LM36>:
+     4e6:	8d 81       	ldd	r24, Y+5	; 0x05
+     4e8:	8f 73       	andi	r24, 0x3F	; 63
+     4ea:	0e 94 fc 01 	call	0x3f8	; 0x3f8 <Ds3231_bcdToDecimal>
+
+000004ee <.LM37>:
+     4ee:	f8 01       	movw	r30, r16
+     4f0:	84 83       	std	Z+4, r24	; 0x04
+
+000004f2 <.LM38>:
+     4f2:	8e 81       	ldd	r24, Y+6	; 0x06
+     4f4:	8f 71       	andi	r24, 0x1F	; 31
+     4f6:	0e 94 fc 01 	call	0x3f8	; 0x3f8 <Ds3231_bcdToDecimal>
+
+000004fa <.LM39>:
+     4fa:	f8 01       	movw	r30, r16
+     4fc:	85 83       	std	Z+5, r24	; 0x05
+
+000004fe <.LM40>:
+     4fe:	8f 81       	ldd	r24, Y+7	; 0x07
+     500:	0e 94 fc 01 	call	0x3f8	; 0x3f8 <Ds3231_bcdToDecimal>
+     504:	90 e0       	ldi	r25, 0x00	; 0
+
+00000506 <.LM41>:
+     506:	80 53       	subi	r24, 0x30	; 48
+     508:	98 4f       	sbci	r25, 0xF8	; 248
+
+0000050a <.LM42>:
+     50a:	f8 01       	movw	r30, r16
+     50c:	97 83       	std	Z+7, r25	; 0x07
+     50e:	86 83       	std	Z+6, r24	; 0x06
+
+00000510 <.LM43>:
+     510:	81 e0       	ldi	r24, 0x01	; 1
+     512:	9c cf       	rjmp	.-200    	; 0x44c <.L3>
+
+00000514 <.L9>:
+     514:	99 23       	and	r25, r25
+     516:	f9 f2       	breq	.-66     	; 0x4d6 <.L29>
+
+00000518 <.LM45>:
+     518:	84 5f       	subi	r24, 0xF4	; 244
+     51a:	dd cf       	rjmp	.-70     	; 0x4d6 <.L29>
+
+0000051c <.L8>:
+     51c:	8f 73       	andi	r24, 0x3F	; 63
+     51e:	0e 94 fc 01 	call	0x3f8	; 0x3f8 <Ds3231_bcdToDecimal>
+     522:	d9 cf       	rjmp	.-78     	; 0x4d6 <.L29>
+
+00000524 <Ds3231_setDateTime>:
+     524:	1f 93       	push	r17
+     526:	cf 93       	push	r28
+     528:	df 93       	push	r29
+     52a:	ec 01       	movw	r28, r24
+
+0000052c <.LM48>:
+     52c:	80 ed       	ldi	r24, 0xD0	; 208
+     52e:	0e 94 8b 00 	call	0x116	; 0x116 <TWI_start>
+
+00000532 <.LM49>:
+     532:	88 23       	and	r24, r24
+     534:	41 f0       	breq	.+16     	; 0x546 <.L30>
+
+00000536 <.LM50>:
+     536:	80 e0       	ldi	r24, 0x00	; 0
+     538:	0e 94 ba 00 	call	0x174	; 0x174 <TWI_write>
+
+0000053c <.LM51>:
+     53c:	81 11       	cpse	r24, r1
+     53e:	07 c0       	rjmp	.+14     	; 0x54e <.L32>
+
+00000540 <.L33>:
+     540:	0e 94 b7 00 	call	0x16e	; 0x16e <TWI_stop>
+
+00000544 <.LM53>:
+     544:	80 e0       	ldi	r24, 0x00	; 0
+
+00000546 <.L30>:
+     546:	df 91       	pop	r29
+     548:	cf 91       	pop	r28
+     54a:	1f 91       	pop	r17
+     54c:	08 95       	ret
+
+0000054e <.L32>:
+     54e:	88 81       	ld	r24, Y
+
+00000550 <.LM56>:
+     550:	1a e0       	ldi	r17, 0x0A	; 10
+     552:	61 2f       	mov	r22, r17
+     554:	0e 94 14 10 	call	0x2028	; 0x2028 <__udivmodqi4>
+     558:	82 95       	swap	r24
+     55a:	80 7f       	andi	r24, 0xF0	; 240
+
+0000055c <.LM57>:
+     55c:	89 2b       	or	r24, r25
+
+0000055e <.LM58>:
+     55e:	8f 77       	andi	r24, 0x7F	; 127
+     560:	0e 94 ba 00 	call	0x174	; 0x174 <TWI_write>
+
+00000564 <.LM59>:
+     564:	88 23       	and	r24, r24
+     566:	61 f3       	breq	.-40     	; 0x540 <.L33>
+
+00000568 <.LM60>:
+     568:	89 81       	ldd	r24, Y+1	; 0x01
+
+0000056a <.LM61>:
+     56a:	61 2f       	mov	r22, r17
+     56c:	0e 94 14 10 	call	0x2028	; 0x2028 <__udivmodqi4>
+     570:	82 95       	swap	r24
+     572:	80 7f       	andi	r24, 0xF0	; 240
+
+00000574 <.LM62>:
+     574:	89 2b       	or	r24, r25
+
+00000576 <.LM63>:
+     576:	8f 77       	andi	r24, 0x7F	; 127
+     578:	0e 94 ba 00 	call	0x174	; 0x174 <TWI_write>
+
+0000057c <.LM64>:
+     57c:	88 23       	and	r24, r24
+     57e:	01 f3       	breq	.-64     	; 0x540 <.L33>
+
+00000580 <.LM65>:
+     580:	8a 81       	ldd	r24, Y+2	; 0x02
+
+00000582 <.LM66>:
+     582:	61 2f       	mov	r22, r17
+     584:	0e 94 14 10 	call	0x2028	; 0x2028 <__udivmodqi4>
+     588:	82 95       	swap	r24
+     58a:	80 7f       	andi	r24, 0xF0	; 240
+
+0000058c <.LM67>:
+     58c:	89 2b       	or	r24, r25
+
+0000058e <.LM68>:
+     58e:	8f 73       	andi	r24, 0x3F	; 63
+     590:	0e 94 ba 00 	call	0x174	; 0x174 <TWI_write>
+
+00000594 <.LM69>:
+     594:	88 23       	and	r24, r24
+     596:	a1 f2       	breq	.-88     	; 0x540 <.L33>
+
+00000598 <.LM70>:
+     598:	8b 81       	ldd	r24, Y+3	; 0x03
+
+0000059a <.LM71>:
+     59a:	61 2f       	mov	r22, r17
+     59c:	0e 94 14 10 	call	0x2028	; 0x2028 <__udivmodqi4>
+
+000005a0 <.LM72>:
+     5a0:	89 2f       	mov	r24, r25
+     5a2:	87 70       	andi	r24, 0x07	; 7
+     5a4:	0e 94 ba 00 	call	0x174	; 0x174 <TWI_write>
+
+000005a8 <.LM73>:
+     5a8:	88 23       	and	r24, r24
+     5aa:	51 f2       	breq	.-108    	; 0x540 <.L33>
+
+000005ac <.LM74>:
+     5ac:	8c 81       	ldd	r24, Y+4	; 0x04
+
+000005ae <.LM75>:
+     5ae:	61 2f       	mov	r22, r17
+     5b0:	0e 94 14 10 	call	0x2028	; 0x2028 <__udivmodqi4>
+     5b4:	82 95       	swap	r24
+     5b6:	80 7f       	andi	r24, 0xF0	; 240
+
+000005b8 <.LM76>:
+     5b8:	89 2b       	or	r24, r25
+
+000005ba <.LM77>:
+     5ba:	8f 73       	andi	r24, 0x3F	; 63
+     5bc:	0e 94 ba 00 	call	0x174	; 0x174 <TWI_write>
+
+000005c0 <.LM78>:
+     5c0:	88 23       	and	r24, r24
+     5c2:	09 f4       	brne	.+2      	; 0x5c6 <.LM79>
+
+000005c4 <L0^A>:
+     5c4:	bd cf       	rjmp	.-134    	; 0x540 <.L33>
+
+000005c6 <.LM79>:
+     5c6:	8d 81       	ldd	r24, Y+5	; 0x05
+
+000005c8 <.LM80>:
+     5c8:	61 2f       	mov	r22, r17
+     5ca:	0e 94 14 10 	call	0x2028	; 0x2028 <__udivmodqi4>
+     5ce:	82 95       	swap	r24
+     5d0:	80 7f       	andi	r24, 0xF0	; 240
+
+000005d2 <.LM81>:
+     5d2:	89 2b       	or	r24, r25
+
+000005d4 <.LM82>:
+     5d4:	8f 71       	andi	r24, 0x1F	; 31
+     5d6:	0e 94 ba 00 	call	0x174	; 0x174 <TWI_write>
+
+000005da <.LM83>:
+     5da:	88 23       	and	r24, r24
+     5dc:	09 f4       	brne	.+2      	; 0x5e0 <.LM84>
+
+000005de <L0^A>:
+     5de:	b0 cf       	rjmp	.-160    	; 0x540 <.L33>
+
+000005e0 <.LM84>:
+     5e0:	8e 81       	ldd	r24, Y+6	; 0x06
+     5e2:	9f 81       	ldd	r25, Y+7	; 0x07
+     5e4:	64 e6       	ldi	r22, 0x64	; 100
+     5e6:	70 e0       	ldi	r23, 0x00	; 0
+     5e8:	0e 94 20 10 	call	0x2040	; 0x2040 <__udivmodhi4>
+
+000005ec <.LM85>:
+     5ec:	61 2f       	mov	r22, r17
+     5ee:	0e 94 14 10 	call	0x2028	; 0x2028 <__udivmodqi4>
+     5f2:	82 95       	swap	r24
+     5f4:	80 7f       	andi	r24, 0xF0	; 240
+
+000005f6 <.LM86>:
+     5f6:	89 2b       	or	r24, r25
+     5f8:	0e 94 ba 00 	call	0x174	; 0x174 <TWI_write>
+
+000005fc <.LM87>:
+     5fc:	88 23       	and	r24, r24
+     5fe:	09 f4       	brne	.+2      	; 0x602 <.LM88>
+
+00000600 <L0^A>:
+     600:	9f cf       	rjmp	.-194    	; 0x540 <.L33>
+
+00000602 <.LM88>:
+     602:	0e 94 b7 00 	call	0x16e	; 0x16e <TWI_stop>
+
+00000606 <.LM89>:
+     606:	81 e0       	ldi	r24, 0x01	; 1
+     608:	9e cf       	rjmp	.-196    	; 0x546 <.L30>
+
+0000060a <Ds3231_isOscillatorStopped>:
+     60a:	0f 93       	push	r16
+     60c:	1f 93       	push	r17
+     60e:	cf 93       	push	r28
+     610:	df 93       	push	r29
+     612:	0f 92       	push	r0
+     614:	cd b7       	in	r28, 0x3d	; 61
+     616:	de b7       	in	r29, 0x3e	; 62
+     618:	8c 01       	movw	r16, r24
+
+0000061a <.LM91>:
+     61a:	80 ed       	ldi	r24, 0xD0	; 208
+     61c:	0e 94 8b 00 	call	0x116	; 0x116 <TWI_start>
+
+00000620 <.LM92>:
+     620:	88 23       	and	r24, r24
+     622:	41 f0       	breq	.+16     	; 0x634 <.L58>
+
+00000624 <.LM93>:
+     624:	8f e0       	ldi	r24, 0x0F	; 15
+     626:	0e 94 ba 00 	call	0x174	; 0x174 <TWI_write>
+
+0000062a <.LM94>:
+     62a:	81 11       	cpse	r24, r1
+     62c:	09 c0       	rjmp	.+18     	; 0x640 <.L60>
+
+0000062e <.L61>:
+     62e:	0e 94 b7 00 	call	0x16e	; 0x16e <TWI_stop>
+
+00000632 <.LM96>:
+     632:	80 e0       	ldi	r24, 0x00	; 0
+
+00000634 <.L58>:
+     634:	0f 90       	pop	r0
+     636:	df 91       	pop	r29
+     638:	cf 91       	pop	r28
+     63a:	1f 91       	pop	r17
+     63c:	0f 91       	pop	r16
+     63e:	08 95       	ret
+
+00000640 <.L60>:
+     640:	81 ed       	ldi	r24, 0xD1	; 209
+     642:	0e 94 8b 00 	call	0x116	; 0x116 <TWI_start>
+
+00000646 <.LM99>:
+     646:	88 23       	and	r24, r24
+     648:	91 f3       	breq	.-28     	; 0x62e <.L61>
+
+0000064a <.LM100>:
+     64a:	ce 01       	movw	r24, r28
+     64c:	01 96       	adiw	r24, 0x01	; 1
+     64e:	0e 94 dc 00 	call	0x1b8	; 0x1b8 <TWI_readNack>
+
+00000652 <.LM101>:
+     652:	88 23       	and	r24, r24
+     654:	61 f3       	breq	.-40     	; 0x62e <.L61>
+
+00000656 <.LM102>:
+     656:	0e 94 b7 00 	call	0x16e	; 0x16e <TWI_stop>
+
+0000065a <.LM103>:
+     65a:	89 81       	ldd	r24, Y+1	; 0x01
+     65c:	88 1f       	adc	r24, r24
+     65e:	88 27       	eor	r24, r24
+     660:	88 1f       	adc	r24, r24
+
+00000662 <.LM104>:
+     662:	f8 01       	movw	r30, r16
+     664:	80 83       	st	Z, r24
+
+00000666 <.LM105>:
+     666:	81 e0       	ldi	r24, 0x01	; 1
+     668:	e5 cf       	rjmp	.-54     	; 0x634 <.L58>
+
+0000066a <Ds3231_clearOscillatorStop>:
+     66a:	cf 93       	push	r28
+     66c:	df 93       	push	r29
+     66e:	0f 92       	push	r0
+     670:	cd b7       	in	r28, 0x3d	; 61
+     672:	de b7       	in	r29, 0x3e	; 62
+
+00000674 <.LM107>:
+     674:	80 ed       	ldi	r24, 0xD0	; 208
+     676:	0e 94 8b 00 	call	0x116	; 0x116 <TWI_start>
+
+0000067a <.LM108>:
+     67a:	81 11       	cpse	r24, r1
+     67c:	05 c0       	rjmp	.+10     	; 0x688 <.L72>
+
+0000067e <.L92>:
+     67e:	80 e0       	ldi	r24, 0x00	; 0
+
+00000680 <.L71>:
+     680:	0f 90       	pop	r0
+     682:	df 91       	pop	r29
+     684:	cf 91       	pop	r28
+     686:	08 95       	ret
+
+00000688 <.L72>:
+     688:	8f e0       	ldi	r24, 0x0F	; 15
+     68a:	0e 94 ba 00 	call	0x174	; 0x174 <TWI_write>
+
+0000068e <.LM112>:
+     68e:	81 11       	cpse	r24, r1
+     690:	03 c0       	rjmp	.+6      	; 0x698 <.L74>
+
+00000692 <.L75>:
+     692:	0e 94 b7 00 	call	0x16e	; 0x16e <TWI_stop>
+     696:	f3 cf       	rjmp	.-26     	; 0x67e <.L92>
+
+00000698 <.L74>:
+     698:	81 ed       	ldi	r24, 0xD1	; 209
+     69a:	0e 94 8b 00 	call	0x116	; 0x116 <TWI_start>
+
+0000069e <.LM115>:
+     69e:	88 23       	and	r24, r24
+     6a0:	c1 f3       	breq	.-16     	; 0x692 <.L75>
+
+000006a2 <.LM116>:
+     6a2:	ce 01       	movw	r24, r28
+     6a4:	01 96       	adiw	r24, 0x01	; 1
+     6a6:	0e 94 dc 00 	call	0x1b8	; 0x1b8 <TWI_readNack>
+
+000006aa <.LM117>:
+     6aa:	88 23       	and	r24, r24
+     6ac:	91 f3       	breq	.-28     	; 0x692 <.L75>
+
+000006ae <.LM118>:
+     6ae:	0e 94 b7 00 	call	0x16e	; 0x16e <TWI_stop>
+
+000006b2 <.LM119>:
+     6b2:	89 81       	ldd	r24, Y+1	; 0x01
+     6b4:	8f 77       	andi	r24, 0x7F	; 127
+     6b6:	89 83       	std	Y+1, r24	; 0x01
+
+000006b8 <.LM120>:
+     6b8:	80 ed       	ldi	r24, 0xD0	; 208
+     6ba:	0e 94 8b 00 	call	0x116	; 0x116 <TWI_start>
+
+000006be <.LM121>:
+     6be:	88 23       	and	r24, r24
+     6c0:	f1 f2       	breq	.-68     	; 0x67e <.L92>
+
+000006c2 <.LM122>:
+     6c2:	8f e0       	ldi	r24, 0x0F	; 15
+     6c4:	0e 94 ba 00 	call	0x174	; 0x174 <TWI_write>
+
+000006c8 <.LM123>:
+     6c8:	88 23       	and	r24, r24
+     6ca:	19 f3       	breq	.-58     	; 0x692 <.L75>
+
+000006cc <.LM124>:
+     6cc:	89 81       	ldd	r24, Y+1	; 0x01
+     6ce:	0e 94 ba 00 	call	0x174	; 0x174 <TWI_write>
+
+000006d2 <.LM125>:
+     6d2:	88 23       	and	r24, r24
+     6d4:	f1 f2       	breq	.-68     	; 0x692 <.L75>
+
+000006d6 <.LM126>:
+     6d6:	0e 94 b7 00 	call	0x16e	; 0x16e <TWI_stop>
+
+000006da <.LM127>:
+     6da:	81 e0       	ldi	r24, 0x01	; 1
+     6dc:	d1 cf       	rjmp	.-94     	; 0x680 <.L71>
+
+000006de <LCD_sendNibble>:
+     6de:	cf 93       	push	r28
+     6e0:	c8 2f       	mov	r28, r24
+
+000006e2 <.LM1>:
+     6e2:	48 2f       	mov	r20, r24
+     6e4:	41 70       	andi	r20, 0x01	; 1
+     6e6:	67 e0       	ldi	r22, 0x07	; 7
+     6e8:	82 e0       	ldi	r24, 0x02	; 2
+     6ea:	0e 94 7f 01 	call	0x2fe	; 0x2fe <DIO_setPinValue>
+
+000006ee <.LM2>:
+     6ee:	c1 fb       	bst	r28, 1
+     6f0:	44 27       	eor	r20, r20
+     6f2:	40 f9       	bld	r20, 0
+     6f4:	66 e0       	ldi	r22, 0x06	; 6
+     6f6:	82 e0       	ldi	r24, 0x02	; 2
+     6f8:	0e 94 7f 01 	call	0x2fe	; 0x2fe <DIO_setPinValue>
+
+000006fc <.LM3>:
+     6fc:	c2 fb       	bst	r28, 2
+     6fe:	44 27       	eor	r20, r20
+     700:	40 f9       	bld	r20, 0
+     702:	65 e0       	ldi	r22, 0x05	; 5
+     704:	82 e0       	ldi	r24, 0x02	; 2
+     706:	0e 94 7f 01 	call	0x2fe	; 0x2fe <DIO_setPinValue>
+
+0000070a <.LM4>:
+     70a:	4c 2f       	mov	r20, r28
+     70c:	46 95       	lsr	r20
+     70e:	46 95       	lsr	r20
+     710:	46 95       	lsr	r20
+     712:	64 e0       	ldi	r22, 0x04	; 4
+     714:	82 e0       	ldi	r24, 0x02	; 2
+     716:	0e 94 7f 01 	call	0x2fe	; 0x2fe <DIO_setPinValue>
+
+0000071a <.LM5>:
+     71a:	41 e0       	ldi	r20, 0x01	; 1
+     71c:	62 e0       	ldi	r22, 0x02	; 2
+     71e:	80 e0       	ldi	r24, 0x00	; 0
+     720:	0e 94 7f 01 	call	0x2fe	; 0x2fe <DIO_setPinValue>
+
+00000724 <.LM6>:
+     724:	82 e0       	ldi	r24, 0x02	; 2
+
+00000726 <.L1^B1>:
+     726:	8a 95       	dec	r24
+     728:	f1 f7       	brne	.-4      	; 0x726 <.L1^B1>
+     72a:	00 c0       	rjmp	.+0      	; 0x72c <L0^A>
+
+0000072c <L0^A>:
+     72c:	40 e0       	ldi	r20, 0x00	; 0
+     72e:	62 e0       	ldi	r22, 0x02	; 2
+     730:	80 e0       	ldi	r24, 0x00	; 0
+     732:	0e 94 7f 01 	call	0x2fe	; 0x2fe <DIO_setPinValue>
+
+00000736 <.LM8>:
+     736:	87 ec       	ldi	r24, 0xC7	; 199
+     738:	90 e0       	ldi	r25, 0x00	; 0
+
+0000073a <.L1^B2>:
+     73a:	01 97       	sbiw	r24, 0x01	; 1
+     73c:	f1 f7       	brne	.-4      	; 0x73a <.L1^B2>
+     73e:	00 c0       	rjmp	.+0      	; 0x740 <L0^A>
+
+00000740 <L0^A>:
+	...
+
+00000742 <.LM9>:
+     742:	cf 91       	pop	r28
+     744:	08 95       	ret
+
+00000746 <LCD_sendCommand>:
+     746:	cf 93       	push	r28
+     748:	c8 2f       	mov	r28, r24
+
+0000074a <.LM11>:
+     74a:	40 e0       	ldi	r20, 0x00	; 0
+     74c:	60 e0       	ldi	r22, 0x00	; 0
+     74e:	80 e0       	ldi	r24, 0x00	; 0
+     750:	0e 94 7f 01 	call	0x2fe	; 0x2fe <DIO_setPinValue>
+
+00000754 <.LM12>:
+     754:	40 e0       	ldi	r20, 0x00	; 0
+     756:	61 e0       	ldi	r22, 0x01	; 1
+     758:	80 e0       	ldi	r24, 0x00	; 0
+     75a:	0e 94 7f 01 	call	0x2fe	; 0x2fe <DIO_setPinValue>
+
+0000075e <.LM13>:
+     75e:	8c 2f       	mov	r24, r28
+     760:	82 95       	swap	r24
+     762:	8f 70       	andi	r24, 0x0F	; 15
+     764:	0e 94 6f 03 	call	0x6de	; 0x6de <LCD_sendNibble>
+
+00000768 <.LM14>:
+     768:	8c 2f       	mov	r24, r28
+     76a:	8f 70       	andi	r24, 0x0F	; 15
+     76c:	0e 94 6f 03 	call	0x6de	; 0x6de <LCD_sendNibble>
+
+00000770 <.LM15>:
+     770:	c1 50       	subi	r28, 0x01	; 1
+
+00000772 <.LM16>:
+     772:	c2 30       	cpi	r28, 0x02	; 2
+     774:	30 f4       	brcc	.+12     	; 0x782 <.L2>
+
+00000776 <.LM17>:
+     776:	8f e9       	ldi	r24, 0x9F	; 159
+     778:	9f e0       	ldi	r25, 0x0F	; 15
+
+0000077a <.L1^B3>:
+     77a:	01 97       	sbiw	r24, 0x01	; 1
+     77c:	f1 f7       	brne	.-4      	; 0x77a <.L1^B3>
+     77e:	00 c0       	rjmp	.+0      	; 0x780 <L0^A>
+
+00000780 <L0^A>:
+	...
+
+00000782 <.L2>:
+     782:	cf 91       	pop	r28
+     784:	08 95       	ret
+
+00000786 <LCD_displayCharacter>:
+     786:	cf 93       	push	r28
+     788:	c8 2f       	mov	r28, r24
+
+0000078a <.LM20>:
+     78a:	41 e0       	ldi	r20, 0x01	; 1
+     78c:	60 e0       	ldi	r22, 0x00	; 0
+     78e:	80 e0       	ldi	r24, 0x00	; 0
+     790:	0e 94 7f 01 	call	0x2fe	; 0x2fe <DIO_setPinValue>
+
+00000794 <.LM21>:
+     794:	40 e0       	ldi	r20, 0x00	; 0
+     796:	61 e0       	ldi	r22, 0x01	; 1
+     798:	80 e0       	ldi	r24, 0x00	; 0
+     79a:	0e 94 7f 01 	call	0x2fe	; 0x2fe <DIO_setPinValue>
+
+0000079e <.LM22>:
+     79e:	8c 2f       	mov	r24, r28
+     7a0:	82 95       	swap	r24
+     7a2:	8f 70       	andi	r24, 0x0F	; 15
+     7a4:	0e 94 6f 03 	call	0x6de	; 0x6de <LCD_sendNibble>
+
+000007a8 <.LM23>:
+     7a8:	8c 2f       	mov	r24, r28
+     7aa:	8f 70       	andi	r24, 0x0F	; 15
+
+000007ac <.LM24>:
+     7ac:	cf 91       	pop	r28
+
+000007ae <.LM25>:
+     7ae:	0c 94 6f 03 	jmp	0x6de	; 0x6de <LCD_sendNibble>
+
+000007b2 <LCD_displayString>:
+     7b2:	cf 93       	push	r28
+     7b4:	df 93       	push	r29
+     7b6:	ec 01       	movw	r28, r24
+
+000007b8 <.L6>:
+     7b8:	89 91       	ld	r24, Y+
+
+000007ba <.LM28>:
+     7ba:	81 11       	cpse	r24, r1
+     7bc:	03 c0       	rjmp	.+6      	; 0x7c4 <.L7>
+
+000007be <.LM29>:
+     7be:	df 91       	pop	r29
+     7c0:	cf 91       	pop	r28
+     7c2:	08 95       	ret
+
+000007c4 <.L7>:
+     7c4:	0e 94 c3 03 	call	0x786	; 0x786 <LCD_displayCharacter>
+     7c8:	f7 cf       	rjmp	.-18     	; 0x7b8 <.L6>
+
+000007ca <LCD_goToRowColumn>:
+     7ca:	88 23       	and	r24, r24
+     7cc:	21 f0       	breq	.+8      	; 0x7d6 <.L10>
+     7ce:	80 ec       	ldi	r24, 0xC0	; 192
+
+000007d0 <.L9>:
+     7d0:	86 0f       	add	r24, r22
+     7d2:	0c 94 a3 03 	jmp	0x746	; 0x746 <LCD_sendCommand>
+
+000007d6 <.L10>:
+     7d6:	80 e8       	ldi	r24, 0x80	; 128
+     7d8:	fb cf       	rjmp	.-10     	; 0x7d0 <.L9>
+
+000007da <LCD_displayStringRowColumn>:
+     7da:	cf 93       	push	r28
+     7dc:	df 93       	push	r29
+     7de:	d4 2f       	mov	r29, r20
+     7e0:	c5 2f       	mov	r28, r21
+
+000007e2 <.LM36>:
+     7e2:	0e 94 e5 03 	call	0x7ca	; 0x7ca <LCD_goToRowColumn>
+
+000007e6 <.LM37>:
+     7e6:	8d 2f       	mov	r24, r29
+     7e8:	9c 2f       	mov	r25, r28
+
+000007ea <.LM38>:
+     7ea:	df 91       	pop	r29
+     7ec:	cf 91       	pop	r28
+
+000007ee <.LM39>:
+     7ee:	0c 94 d9 03 	jmp	0x7b2	; 0x7b2 <LCD_displayString>
+
+000007f2 <LCD_clear>:
+     7f2:	81 e0       	ldi	r24, 0x01	; 1
+     7f4:	0c 94 a3 03 	jmp	0x746	; 0x746 <LCD_sendCommand>
+
+000007f8 <LCD_home>:
+     7f8:	82 e0       	ldi	r24, 0x02	; 2
+     7fa:	0c 94 a3 03 	jmp	0x746	; 0x746 <LCD_sendCommand>
+
+000007fe <LCD_init>:
+     7fe:	9f b7       	in	r25, 0x3f	; 63
+
+00000800 <.LM46>:
+     800:	f8 94       	cli
+
+00000802 <.LM47>:
+     802:	84 b7       	in	r24, 0x34	; 52
+     804:	80 68       	ori	r24, 0x80	; 128
+     806:	84 bf       	out	0x34, r24	; 52
+
+00000808 <.LM48>:
+     808:	84 b7       	in	r24, 0x34	; 52
+     80a:	80 68       	ori	r24, 0x80	; 128
+     80c:	84 bf       	out	0x34, r24	; 52
+
+0000080e <.LM49>:
+     80e:	9f bf       	out	0x3f, r25	; 63
+
+00000810 <.LBE69>:
+     810:	41 e0       	ldi	r20, 0x01	; 1
+     812:	60 e0       	ldi	r22, 0x00	; 0
+     814:	80 e0       	ldi	r24, 0x00	; 0
+     816:	0e 94 54 01 	call	0x2a8	; 0x2a8 <DIO_setPinDirection>
+
+0000081a <.LM51>:
+     81a:	41 e0       	ldi	r20, 0x01	; 1
+     81c:	61 e0       	ldi	r22, 0x01	; 1
+     81e:	80 e0       	ldi	r24, 0x00	; 0
+     820:	0e 94 54 01 	call	0x2a8	; 0x2a8 <DIO_setPinDirection>
+
+00000824 <.LM52>:
+     824:	41 e0       	ldi	r20, 0x01	; 1
+     826:	62 e0       	ldi	r22, 0x02	; 2
+     828:	80 e0       	ldi	r24, 0x00	; 0
+     82a:	0e 94 54 01 	call	0x2a8	; 0x2a8 <DIO_setPinDirection>
+
+0000082e <.LM53>:
+     82e:	60 ef       	ldi	r22, 0xF0	; 240
+     830:	82 e0       	ldi	r24, 0x02	; 2
+     832:	0e 94 cf 01 	call	0x39e	; 0x39e <DIO_setPortDirection>
+
+00000836 <.LM54>:
+     836:	40 e0       	ldi	r20, 0x00	; 0
+     838:	60 e0       	ldi	r22, 0x00	; 0
+     83a:	80 e0       	ldi	r24, 0x00	; 0
+     83c:	0e 94 7f 01 	call	0x2fe	; 0x2fe <DIO_setPinValue>
+
+00000840 <.LM55>:
+     840:	40 e0       	ldi	r20, 0x00	; 0
+     842:	61 e0       	ldi	r22, 0x01	; 1
+     844:	80 e0       	ldi	r24, 0x00	; 0
+     846:	0e 94 7f 01 	call	0x2fe	; 0x2fe <DIO_setPinValue>
+
+0000084a <.LM56>:
+     84a:	40 e0       	ldi	r20, 0x00	; 0
+     84c:	62 e0       	ldi	r22, 0x02	; 2
+     84e:	80 e0       	ldi	r24, 0x00	; 0
+     850:	0e 94 7f 01 	call	0x2fe	; 0x2fe <DIO_setPinValue>
+
+00000854 <.LM57>:
+     854:	2f ef       	ldi	r18, 0xFF	; 255
+     856:	89 ef       	ldi	r24, 0xF9	; 249
+     858:	90 e0       	ldi	r25, 0x00	; 0
+
+0000085a <.L1^B4>:
+     85a:	21 50       	subi	r18, 0x01	; 1
+     85c:	80 40       	sbci	r24, 0x00	; 0
+     85e:	90 40       	sbci	r25, 0x00	; 0
+     860:	e1 f7       	brne	.-8      	; 0x85a <.L1^B4>
+     862:	00 c0       	rjmp	.+0      	; 0x864 <L0^A>
+
+00000864 <L0^A>:
+	...
+
+00000866 <.LM58>:
+     866:	83 e0       	ldi	r24, 0x03	; 3
+     868:	0e 94 6f 03 	call	0x6de	; 0x6de <LCD_sendNibble>
+
+0000086c <.LM59>:
+     86c:	8f e0       	ldi	r24, 0x0F	; 15
+     86e:	97 e2       	ldi	r25, 0x27	; 39
+
+00000870 <.L1^B5>:
+     870:	01 97       	sbiw	r24, 0x01	; 1
+     872:	f1 f7       	brne	.-4      	; 0x870 <.L1^B5>
+     874:	00 c0       	rjmp	.+0      	; 0x876 <L0^A>
+
+00000876 <L0^A>:
+	...
+
+00000878 <.LM60>:
+     878:	83 e0       	ldi	r24, 0x03	; 3
+     87a:	0e 94 6f 03 	call	0x6de	; 0x6de <LCD_sendNibble>
+
+0000087e <.LM61>:
+     87e:	8b e2       	ldi	r24, 0x2B	; 43
+     880:	91 e0       	ldi	r25, 0x01	; 1
+
+00000882 <.L1^B6>:
+     882:	01 97       	sbiw	r24, 0x01	; 1
+     884:	f1 f7       	brne	.-4      	; 0x882 <.L1^B6>
+     886:	00 c0       	rjmp	.+0      	; 0x888 <L0^A>
+
+00000888 <L0^A>:
+	...
+
+0000088a <.LM62>:
+     88a:	83 e0       	ldi	r24, 0x03	; 3
+     88c:	0e 94 6f 03 	call	0x6de	; 0x6de <LCD_sendNibble>
+
+00000890 <.LM63>:
+     890:	8b e2       	ldi	r24, 0x2B	; 43
+     892:	91 e0       	ldi	r25, 0x01	; 1
+
+00000894 <.L1^B7>:
+     894:	01 97       	sbiw	r24, 0x01	; 1
+     896:	f1 f7       	brne	.-4      	; 0x894 <.L1^B7>
+     898:	00 c0       	rjmp	.+0      	; 0x89a <L0^A>
+
+0000089a <L0^A>:
+	...
+
+0000089c <.LM64>:
+     89c:	82 e0       	ldi	r24, 0x02	; 2
+     89e:	0e 94 6f 03 	call	0x6de	; 0x6de <LCD_sendNibble>
+
+000008a2 <.LM65>:
+     8a2:	88 e2       	ldi	r24, 0x28	; 40
+     8a4:	0e 94 a3 03 	call	0x746	; 0x746 <LCD_sendCommand>
+
+000008a8 <.LM66>:
+     8a8:	8c e0       	ldi	r24, 0x0C	; 12
+     8aa:	0e 94 a3 03 	call	0x746	; 0x746 <LCD_sendCommand>
+
+000008ae <.LM67>:
+     8ae:	86 e0       	ldi	r24, 0x06	; 6
+     8b0:	0e 94 a3 03 	call	0x746	; 0x746 <LCD_sendCommand>
+
+000008b4 <.LM68>:
+     8b4:	0c 94 f9 03 	jmp	0x7f2	; 0x7f2 <LCD_clear>
+
+000008b8 <Keypad_init>:
+     8b8:	6f e0       	ldi	r22, 0x0F	; 15
+     8ba:	81 e0       	ldi	r24, 0x01	; 1
+     8bc:	0e 94 cf 01 	call	0x39e	; 0x39e <DIO_setPortDirection>
+
+000008c0 <.LM2>:
+     8c0:	6f ef       	ldi	r22, 0xFF	; 255
+     8c2:	81 e0       	ldi	r24, 0x01	; 1
+     8c4:	0c 94 dd 01 	jmp	0x3ba	; 0x3ba <DIO_setPortValue>
+
+000008c8 <Keypad_getKey>:
+     8c8:	0f 93       	push	r16
+     8ca:	1f 93       	push	r17
+     8cc:	cf 93       	push	r28
+     8ce:	09 e9       	ldi	r16, 0x99	; 153
+     8d0:	10 e0       	ldi	r17, 0x00	; 0
+
+000008d2 <.LBB13>:
+     8d2:	c0 e0       	ldi	r28, 0x00	; 0
+
+000008d4 <.L6>:
+     8d4:	6f ef       	ldi	r22, 0xFF	; 255
+     8d6:	81 e0       	ldi	r24, 0x01	; 1
+     8d8:	0e 94 dd 01 	call	0x3ba	; 0x3ba <DIO_setPortValue>
+
+000008dc <.LM6>:
+     8dc:	f8 01       	movw	r30, r16
+     8de:	61 91       	ld	r22, Z+
+     8e0:	8f 01       	movw	r16, r30
+     8e2:	40 e0       	ldi	r20, 0x00	; 0
+     8e4:	81 e0       	ldi	r24, 0x01	; 1
+     8e6:	0e 94 7f 01 	call	0x2fe	; 0x2fe <DIO_setPinValue>
+
+000008ea <.LM7>:
+     8ea:	f5 e0       	ldi	r31, 0x05	; 5
+
+000008ec <.L1^B1>:
+     8ec:	fa 95       	dec	r31
+     8ee:	f1 f7       	brne	.-4      	; 0x8ec <.L1^B1>
+     8f0:	00 00       	nop
+     8f2:	e5 e9       	ldi	r30, 0x95	; 149
+     8f4:	f0 e0       	ldi	r31, 0x00	; 0
+     8f6:	30 e0       	ldi	r19, 0x00	; 0
+     8f8:	20 e0       	ldi	r18, 0x00	; 0
+
+000008fa <.L5>:
+     8fa:	86 b3       	in	r24, 0x16	; 22
+     8fc:	41 91       	ld	r20, Z+
+     8fe:	90 e0       	ldi	r25, 0x00	; 0
+     900:	02 c0       	rjmp	.+4      	; 0x906 <.L2^B1>
+
+00000902 <.L1^B2>:
+     902:	95 95       	asr	r25
+     904:	87 95       	ror	r24
+
+00000906 <.L2^B1>:
+     906:	4a 95       	dec	r20
+     908:	e2 f7       	brpl	.-8      	; 0x902 <.L1^B2>
+
+0000090a <.LM9>:
+     90a:	80 fd       	sbrc	r24, 0
+     90c:	24 c0       	rjmp	.+72     	; 0x956 <.L3>
+
+0000090e <.LM10>:
+     90e:	e3 e0       	ldi	r30, 0x03	; 3
+     910:	f0 e0       	ldi	r31, 0x00	; 0
+     912:	ec 1b       	sub	r30, r28
+     914:	f1 09       	sbc	r31, r1
+
+00000916 <.LM11>:
+     916:	ee 0f       	add	r30, r30
+     918:	ff 1f       	adc	r31, r31
+     91a:	ee 0f       	add	r30, r30
+     91c:	ff 1f       	adc	r31, r31
+     91e:	eb 57       	subi	r30, 0x7B	; 123
+     920:	ff 4f       	sbci	r31, 0xFF	; 255
+     922:	e2 0f       	add	r30, r18
+     924:	f3 1f       	adc	r31, r19
+     926:	80 81       	ld	r24, Z
+
+00000928 <.L4>:
+     928:	90 91 52 01 	lds	r25, 0x0152	; 0x800152 <lastSample.1768>
+     92c:	98 13       	cpse	r25, r24
+     92e:	1e c0       	rjmp	.+60     	; 0x96c <.L7>
+
+00000930 <.LM13>:
+     930:	90 91 51 01 	lds	r25, 0x0151	; 0x800151 <stableCount.1770>
+
+00000934 <.LM14>:
+     934:	93 30       	cpi	r25, 0x03	; 3
+     936:	18 f4       	brcc	.+6      	; 0x93e <.L8>
+
+00000938 <.LM15>:
+     938:	9f 5f       	subi	r25, 0xFF	; 255
+     93a:	90 93 51 01 	sts	0x0151, r25	; 0x800151 <stableCount.1770>
+
+0000093e <.L8>:
+     93e:	90 91 50 01 	lds	r25, 0x0150	; 0x800150 <lockedKey.1769>
+
+00000942 <.LM17>:
+     942:	99 23       	and	r25, r25
+     944:	c1 f0       	breq	.+48     	; 0x976 <.L9>
+
+00000946 <.LM18>:
+     946:	81 11       	cpse	r24, r1
+     948:	1f c0       	rjmp	.+62     	; 0x988 <.L12>
+
+0000094a <.LM19>:
+     94a:	10 92 50 01 	sts	0x0150, r1	; 0x800150 <lockedKey.1769>
+
+0000094e <.L2>:
+     94e:	cf 91       	pop	r28
+     950:	1f 91       	pop	r17
+     952:	0f 91       	pop	r16
+     954:	08 95       	ret
+
+00000956 <.L3>:
+     956:	2f 5f       	subi	r18, 0xFF	; 255
+     958:	3f 4f       	sbci	r19, 0xFF	; 255
+
+0000095a <.LBB16>:
+     95a:	24 30       	cpi	r18, 0x04	; 4
+     95c:	31 05       	cpc	r19, r1
+     95e:	69 f6       	brne	.-102    	; 0x8fa <.L5>
+
+00000960 <.LM22>:
+     960:	cf 5f       	subi	r28, 0xFF	; 255
+
+00000962 <.LM23>:
+     962:	c4 30       	cpi	r28, 0x04	; 4
+     964:	09 f0       	breq	.+2      	; 0x968 <.LM24>
+
+00000966 <L0^A>:
+     966:	b6 cf       	rjmp	.-148    	; 0x8d4 <.L6>
+
+00000968 <.LM24>:
+     968:	80 e0       	ldi	r24, 0x00	; 0
+     96a:	de cf       	rjmp	.-68     	; 0x928 <.L4>
+
+0000096c <.L7>:
+     96c:	80 93 52 01 	sts	0x0152, r24	; 0x800152 <lastSample.1768>
+
+00000970 <.LM26>:
+     970:	10 92 51 01 	sts	0x0151, r1	; 0x800151 <stableCount.1770>
+     974:	e4 cf       	rjmp	.-56     	; 0x93e <.L8>
+
+00000976 <.L9>:
+     976:	88 23       	and	r24, r24
+     978:	51 f3       	breq	.-44     	; 0x94e <.L2>
+
+0000097a <.LM28>:
+     97a:	90 91 51 01 	lds	r25, 0x0151	; 0x800151 <stableCount.1770>
+     97e:	92 30       	cpi	r25, 0x02	; 2
+     980:	18 f0       	brcs	.+6      	; 0x988 <.L12>
+
+00000982 <.LM29>:
+     982:	80 93 50 01 	sts	0x0150, r24	; 0x800150 <lockedKey.1769>
+
+00000986 <.LM30>:
+     986:	e3 cf       	rjmp	.-58     	; 0x94e <.L2>
+
+00000988 <.L12>:
+     988:	80 e0       	ldi	r24, 0x00	; 0
+     98a:	e1 cf       	rjmp	.-62     	; 0x94e <.L2>
+
+0000098c <Buzzer_init>:
+     98c:	8f 9a       	sbi	0x11, 7	; 17
+
+0000098e <.LM2>:
+     98e:	97 98       	cbi	0x12, 7	; 18
+
+00000990 <.LM3>:
+     990:	08 95       	ret
+
+00000992 <Buzzer_start>:
+     992:	81 e0       	ldi	r24, 0x01	; 1
+     994:	80 93 53 01 	sts	0x0153, r24	; 0x800153 <g_buzzerActive>
+
+00000998 <.LM6>:
+     998:	8f 9a       	sbi	0x11, 7	; 17
+
+0000099a <.LM7>:
+     99a:	97 9a       	sbi	0x12, 7	; 18
+
+0000099c <.LM8>:
+     99c:	08 95       	ret
+
+0000099e <Buzzer_stop>:
+     99e:	97 98       	cbi	0x12, 7	; 18
+
+000009a0 <.LM11>:
+     9a0:	10 92 53 01 	sts	0x0153, r1	; 0x800153 <g_buzzerActive>
+
+000009a4 <.LM12>:
+     9a4:	08 95       	ret
+
+000009a6 <Buzzer_isOn>:
+     9a6:	80 91 53 01 	lds	r24, 0x0153	; 0x800153 <g_buzzerActive>
+
+000009aa <.LM15>:
+     9aa:	08 95       	ret
+
+000009ac <App_daysInMonth>:
+     9ac:	e8 2f       	mov	r30, r24
+     9ae:	9b 01       	movw	r18, r22
+
+000009b0 <.LM1>:
+     9b0:	82 30       	cpi	r24, 0x02	; 2
+     9b2:	b9 f4       	brne	.+46     	; 0x9e2 <.L2>
+     9b4:	cb 01       	movw	r24, r22
+     9b6:	60 e9       	ldi	r22, 0x90	; 144
+     9b8:	71 e0       	ldi	r23, 0x01	; 1
+     9ba:	0e 94 20 10 	call	0x2040	; 0x2040 <__udivmodhi4>
+
+000009be <.LM2>:
+     9be:	89 2b       	or	r24, r25
+     9c0:	b1 f0       	breq	.+44     	; 0x9ee <.L6>
+     9c2:	c9 01       	movw	r24, r18
+     9c4:	64 e6       	ldi	r22, 0x64	; 100
+     9c6:	70 e0       	ldi	r23, 0x00	; 0
+     9c8:	0e 94 20 10 	call	0x2040	; 0x2040 <__udivmodhi4>
+
+000009cc <.LM3>:
+     9cc:	89 2b       	or	r24, r25
+     9ce:	21 f0       	breq	.+8      	; 0x9d8 <.L4>
+
+000009d0 <.LM4>:
+     9d0:	23 70       	andi	r18, 0x03	; 3
+     9d2:	33 27       	eor	r19, r19
+
+000009d4 <.LM5>:
+     9d4:	23 2b       	or	r18, r19
+     9d6:	59 f0       	breq	.+22     	; 0x9ee <.L6>
+
+000009d8 <.L4>:
+     9d8:	f0 e0       	ldi	r31, 0x00	; 0
+
+000009da <.LM7>:
+     9da:	ed 5c       	subi	r30, 0xCD	; 205
+     9dc:	fe 4f       	sbci	r31, 0xFE	; 254
+     9de:	80 81       	ld	r24, Z
+     9e0:	08 95       	ret
+
+000009e2 <.L2>:
+     9e2:	8f ef       	ldi	r24, 0xFF	; 255
+     9e4:	8e 0f       	add	r24, r30
+
+000009e6 <.LM9>:
+     9e6:	8c 30       	cpi	r24, 0x0C	; 12
+     9e8:	b8 f3       	brcs	.-18     	; 0x9d8 <.L4>
+
+000009ea <.LM10>:
+     9ea:	8f e1       	ldi	r24, 0x1F	; 31
+
+000009ec <.LM11>:
+     9ec:	08 95       	ret
+
+000009ee <.L6>:
+     9ee:	8d e1       	ldi	r24, 0x1D	; 29
+     9f0:	08 95       	ret
+
+000009f2 <App_dayOfWeek>:
+     9f2:	fc 01       	movw	r30, r24
+
+000009f4 <.LM14>:
+     9f4:	63 30       	cpi	r22, 0x03	; 3
+     9f6:	08 f4       	brcc	.+2      	; 0x9fa <.L12>
+
+000009f8 <.LM15>:
+     9f8:	31 97       	sbiw	r30, 0x01	; 1
+
+000009fa <.L12>:
+     9fa:	a6 2f       	mov	r26, r22
+     9fc:	b0 e0       	ldi	r27, 0x00	; 0
+
+000009fe <.LM17>:
+     9fe:	a1 5c       	subi	r26, 0xC1	; 193
+     a00:	be 4f       	sbci	r27, 0xFE	; 254
+     a02:	2c 91       	ld	r18, X
+
+00000a04 <.LM18>:
+     a04:	24 0f       	add	r18, r20
+     a06:	33 27       	eor	r19, r19
+     a08:	33 1f       	adc	r19, r19
+     a0a:	2e 0f       	add	r18, r30
+     a0c:	3f 1f       	adc	r19, r31
+
+00000a0e <.LM19>:
+     a0e:	bf 01       	movw	r22, r30
+     a10:	76 95       	lsr	r23
+     a12:	67 95       	ror	r22
+     a14:	76 95       	lsr	r23
+     a16:	67 95       	ror	r22
+
+00000a18 <.LM20>:
+     a18:	26 0f       	add	r18, r22
+     a1a:	37 1f       	adc	r19, r23
+
+00000a1c <.LM21>:
+     a1c:	cf 01       	movw	r24, r30
+     a1e:	60 e9       	ldi	r22, 0x90	; 144
+     a20:	71 e0       	ldi	r23, 0x01	; 1
+     a22:	0e 94 20 10 	call	0x2040	; 0x2040 <__udivmodhi4>
+
+00000a26 <.LM22>:
+     a26:	26 0f       	add	r18, r22
+     a28:	37 1f       	adc	r19, r23
+
+00000a2a <.LM23>:
+     a2a:	cf 01       	movw	r24, r30
+     a2c:	64 e6       	ldi	r22, 0x64	; 100
+     a2e:	70 e0       	ldi	r23, 0x00	; 0
+     a30:	0e 94 20 10 	call	0x2040	; 0x2040 <__udivmodhi4>
+
+00000a34 <.LM24>:
+     a34:	c9 01       	movw	r24, r18
+     a36:	86 1b       	sub	r24, r22
+     a38:	97 0b       	sbc	r25, r23
+
+00000a3a <.LM25>:
+     a3a:	67 e0       	ldi	r22, 0x07	; 7
+     a3c:	70 e0       	ldi	r23, 0x00	; 0
+     a3e:	0e 94 20 10 	call	0x2040	; 0x2040 <__udivmodhi4>
+
+00000a42 <.LM26>:
+     a42:	8f 5f       	subi	r24, 0xFF	; 255
+     a44:	08 95       	ret
+
+00000a46 <App_formatTime>:
+     a46:	fc 01       	movw	r30, r24
+     a48:	86 2f       	mov	r24, r22
+
+00000a4a <.LM28>:
+     a4a:	3a e0       	ldi	r19, 0x0A	; 10
+     a4c:	63 2f       	mov	r22, r19
+     a4e:	0e 94 14 10 	call	0x2028	; 0x2028 <__udivmodqi4>
+     a52:	80 5d       	subi	r24, 0xD0	; 208
+
+00000a54 <.LM29>:
+     a54:	80 83       	st	Z, r24
+
+00000a56 <.LM30>:
+     a56:	90 5d       	subi	r25, 0xD0	; 208
+
+00000a58 <.LM31>:
+     a58:	91 83       	std	Z+1, r25	; 0x01
+
+00000a5a <.LM32>:
+     a5a:	5a e3       	ldi	r21, 0x3A	; 58
+     a5c:	52 83       	std	Z+2, r21	; 0x02
+
+00000a5e <.LM33>:
+     a5e:	84 2f       	mov	r24, r20
+     a60:	0e 94 14 10 	call	0x2028	; 0x2028 <__udivmodqi4>
+     a64:	80 5d       	subi	r24, 0xD0	; 208
+
+00000a66 <.LM34>:
+     a66:	83 83       	std	Z+3, r24	; 0x03
+
+00000a68 <.LM35>:
+     a68:	90 5d       	subi	r25, 0xD0	; 208
+
+00000a6a <.LM36>:
+     a6a:	94 83       	std	Z+4, r25	; 0x04
+
+00000a6c <.LM37>:
+     a6c:	55 83       	std	Z+5, r21	; 0x05
+
+00000a6e <.LM38>:
+     a6e:	82 2f       	mov	r24, r18
+     a70:	0e 94 14 10 	call	0x2028	; 0x2028 <__udivmodqi4>
+     a74:	80 5d       	subi	r24, 0xD0	; 208
+
+00000a76 <.LM39>:
+     a76:	86 83       	std	Z+6, r24	; 0x06
+
+00000a78 <.LM40>:
+     a78:	90 5d       	subi	r25, 0xD0	; 208
+
+00000a7a <.LM41>:
+     a7a:	97 83       	std	Z+7, r25	; 0x07
+
+00000a7c <.LM42>:
+     a7c:	10 86       	std	Z+8, r1	; 0x08
+
+00000a7e <.LM43>:
+     a7e:	08 95       	ret
+
+00000a80 <App_formatDate>:
+     a80:	cf 93       	push	r28
+     a82:	df 93       	push	r29
+     a84:	fc 01       	movw	r30, r24
+     a86:	86 2f       	mov	r24, r22
+
+00000a88 <.LM45>:
+     a88:	aa e0       	ldi	r26, 0x0A	; 10
+     a8a:	6a 2f       	mov	r22, r26
+     a8c:	0e 94 14 10 	call	0x2028	; 0x2028 <__udivmodqi4>
+     a90:	80 5d       	subi	r24, 0xD0	; 208
+
+00000a92 <.LM46>:
+     a92:	80 83       	st	Z, r24
+
+00000a94 <.LM47>:
+     a94:	90 5d       	subi	r25, 0xD0	; 208
+
+00000a96 <.LM48>:
+     a96:	91 83       	std	Z+1, r25	; 0x01
+
+00000a98 <.LM49>:
+     a98:	5f e2       	ldi	r21, 0x2F	; 47
+     a9a:	52 83       	std	Z+2, r21	; 0x02
+
+00000a9c <.LM50>:
+     a9c:	84 2f       	mov	r24, r20
+     a9e:	0e 94 14 10 	call	0x2028	; 0x2028 <__udivmodqi4>
+     aa2:	80 5d       	subi	r24, 0xD0	; 208
+
+00000aa4 <.LM51>:
+     aa4:	83 83       	std	Z+3, r24	; 0x03
+
+00000aa6 <.LM52>:
+     aa6:	90 5d       	subi	r25, 0xD0	; 208
+
+00000aa8 <.LM53>:
+     aa8:	94 83       	std	Z+4, r25	; 0x04
+
+00000aaa <.LM54>:
+     aaa:	55 83       	std	Z+5, r21	; 0x05
+
+00000aac <.LM55>:
+     aac:	c9 01       	movw	r24, r18
+     aae:	68 ee       	ldi	r22, 0xE8	; 232
+     ab0:	73 e0       	ldi	r23, 0x03	; 3
+     ab2:	0e 94 20 10 	call	0x2040	; 0x2040 <__udivmodhi4>
+
+00000ab6 <.LM56>:
+     ab6:	60 5d       	subi	r22, 0xD0	; 208
+
+00000ab8 <.LM57>:
+     ab8:	66 83       	std	Z+6, r22	; 0x06
+
+00000aba <.LM58>:
+     aba:	c9 01       	movw	r24, r18
+     abc:	64 e6       	ldi	r22, 0x64	; 100
+     abe:	70 e0       	ldi	r23, 0x00	; 0
+     ac0:	0e 94 20 10 	call	0x2040	; 0x2040 <__udivmodhi4>
+     ac4:	cb 01       	movw	r24, r22
+
+00000ac6 <.LM59>:
+     ac6:	ca e0       	ldi	r28, 0x0A	; 10
+     ac8:	d0 e0       	ldi	r29, 0x00	; 0
+     aca:	be 01       	movw	r22, r28
+     acc:	0e 94 20 10 	call	0x2040	; 0x2040 <__udivmodhi4>
+
+00000ad0 <.LM60>:
+     ad0:	80 5d       	subi	r24, 0xD0	; 208
+
+00000ad2 <.LM61>:
+     ad2:	87 83       	std	Z+7, r24	; 0x07
+
+00000ad4 <.LM62>:
+     ad4:	c9 01       	movw	r24, r18
+     ad6:	be 01       	movw	r22, r28
+     ad8:	0e 94 20 10 	call	0x2040	; 0x2040 <__udivmodhi4>
+     adc:	28 2f       	mov	r18, r24
+
+00000ade <.LM63>:
+     ade:	cb 01       	movw	r24, r22
+     ae0:	be 01       	movw	r22, r28
+     ae2:	0e 94 20 10 	call	0x2040	; 0x2040 <__udivmodhi4>
+
+00000ae6 <.LM64>:
+     ae6:	80 5d       	subi	r24, 0xD0	; 208
+
+00000ae8 <.LM65>:
+     ae8:	80 87       	std	Z+8, r24	; 0x08
+
+00000aea <.LM66>:
+     aea:	20 5d       	subi	r18, 0xD0	; 208
+
+00000aec <.LM67>:
+     aec:	21 87       	std	Z+9, r18	; 0x09
+
+00000aee <.LM68>:
+     aee:	12 86       	std	Z+10, r1	; 0x0a
+
+00000af0 <.LM69>:
+     af0:	df 91       	pop	r29
+     af2:	cf 91       	pop	r28
+     af4:	08 95       	ret
+
+00000af6 <App_exitEditMode>:
+     af6:	80 91 7a 01 	lds	r24, 0x017A	; 0x80017a <g_returnMode>
+     afa:	80 93 7b 01 	sts	0x017B, r24	; 0x80017b <g_mode>
+
+00000afe <.LM72>:
+     afe:	10 92 79 01 	sts	0x0179, r1	; 0x800179 <g_editField>
+
+00000b02 <.LM73>:
+     b02:	81 e0       	ldi	r24, 0x01	; 1
+     b04:	80 93 60 00 	sts	0x0060, r24	; 0x800060 <g_cursorVisible>
+
+00000b08 <.LM74>:
+     b08:	80 93 61 00 	sts	0x0061, r24	; 0x800061 <g_screenDirty>
+
+00000b0c <.LM75>:
+     b0c:	08 95       	ret
+
+00000b0e <App_stopBuzzer>:
+     b0e:	10 92 73 01 	sts	0x0173, r1	; 0x800173 <g_buzzerSource>
+
+00000b12 <.LM78>:
+     b12:	10 92 62 01 	sts	0x0162, r1	; 0x800162 <g_buzzerStopAtMs>
+     b16:	10 92 63 01 	sts	0x0163, r1	; 0x800163 <g_buzzerStopAtMs+0x1>
+     b1a:	10 92 64 01 	sts	0x0164, r1	; 0x800164 <g_buzzerStopAtMs+0x2>
+     b1e:	10 92 65 01 	sts	0x0165, r1	; 0x800165 <g_buzzerStopAtMs+0x3>
+
+00000b22 <.LM79>:
+     b22:	0c 94 cf 04 	jmp	0x99e	; 0x99e <Buzzer_stop>
+
+00000b26 <App_isInputErrorActive>:
+     b26:	cf 93       	push	r28
+     b28:	df 93       	push	r29
+     b2a:	00 d0       	rcall	.+0      	; 0xb2c <L0^A>
+
+00000b2c <L0^A>:
+     b2c:	00 d0       	rcall	.+0      	; 0xb2e <L0^A>
+
+00000b2e <L0^A>:
+     b2e:	cd b7       	in	r28, 0x3d	; 61
+     b30:	de b7       	in	r29, 0x3e	; 62
+
+00000b32 <.LM81>:
+     b32:	80 91 58 01 	lds	r24, 0x0158	; 0x800158 <g_inputError>
+     b36:	88 23       	and	r24, r24
+     b38:	e1 f0       	breq	.+56     	; 0xb72 <.L20>
+
+00000b3a <.LM82>:
+     b3a:	0e 94 03 01 	call	0x206	; 0x206 <Timer0_getMillis>
+     b3e:	69 83       	std	Y+1, r22	; 0x01
+     b40:	7a 83       	std	Y+2, r23	; 0x02
+     b42:	8b 83       	std	Y+3, r24	; 0x03
+     b44:	9c 83       	std	Y+4, r25	; 0x04
+
+00000b46 <.LM83>:
+     b46:	80 91 54 01 	lds	r24, 0x0154	; 0x800154 <g_inputErrorStartedAtMs>
+     b4a:	90 91 55 01 	lds	r25, 0x0155	; 0x800155 <g_inputErrorStartedAtMs+0x1>
+     b4e:	a0 91 56 01 	lds	r26, 0x0156	; 0x800156 <g_inputErrorStartedAtMs+0x2>
+     b52:	b0 91 57 01 	lds	r27, 0x0157	; 0x800157 <g_inputErrorStartedAtMs+0x3>
+     b56:	49 81       	ldd	r20, Y+1	; 0x01
+     b58:	5a 81       	ldd	r21, Y+2	; 0x02
+     b5a:	6b 81       	ldd	r22, Y+3	; 0x03
+     b5c:	7c 81       	ldd	r23, Y+4	; 0x04
+     b5e:	48 1b       	sub	r20, r24
+     b60:	59 0b       	sbc	r21, r25
+     b62:	6a 0b       	sbc	r22, r26
+     b64:	7b 0b       	sbc	r23, r27
+
+00000b66 <.LM84>:
+     b66:	81 e0       	ldi	r24, 0x01	; 1
+     b68:	40 3d       	cpi	r20, 0xD0	; 208
+     b6a:	57 40       	sbci	r21, 0x07	; 7
+     b6c:	61 05       	cpc	r22, r1
+     b6e:	71 05       	cpc	r23, r1
+     b70:	08 f0       	brcs	.+2      	; 0xb74 <.L18>
+
+00000b72 <.L20>:
+     b72:	80 e0       	ldi	r24, 0x00	; 0
+
+00000b74 <.L18>:
+     b74:	0f 90       	pop	r0
+     b76:	0f 90       	pop	r0
+     b78:	0f 90       	pop	r0
+     b7a:	0f 90       	pop	r0
+     b7c:	df 91       	pop	r29
+     b7e:	cf 91       	pop	r28
+     b80:	08 95       	ret
+
+00000b82 <App_enterMode>:
+     b82:	cf 93       	push	r28
+
+00000b84 <.LM88>:
+     b84:	80 93 7b 01 	sts	0x017B, r24	; 0x80017b <g_mode>
+
+00000b88 <.LM89>:
+     b88:	10 92 79 01 	sts	0x0179, r1	; 0x800179 <g_editField>
+
+00000b8c <.LM90>:
+     b8c:	10 92 78 01 	sts	0x0178, r1	; 0x800178 <g_numericDigits>
+
+00000b90 <.LM91>:
+     b90:	10 92 58 01 	sts	0x0158, r1	; 0x800158 <g_inputError>
+
+00000b94 <.LM92>:
+     b94:	c1 e0       	ldi	r28, 0x01	; 1
+     b96:	c0 93 60 00 	sts	0x0060, r28	; 0x800060 <g_cursorVisible>
+
+00000b9a <.LM93>:
+     b9a:	0e 94 03 01 	call	0x206	; 0x206 <Timer0_getMillis>
+     b9e:	60 93 5a 01 	sts	0x015A, r22	; 0x80015a <g_lastCursorBlinkMs>
+     ba2:	70 93 5b 01 	sts	0x015B, r23	; 0x80015b <g_lastCursorBlinkMs+0x1>
+     ba6:	80 93 5c 01 	sts	0x015C, r24	; 0x80015c <g_lastCursorBlinkMs+0x2>
+     baa:	90 93 5d 01 	sts	0x015D, r25	; 0x80015d <g_lastCursorBlinkMs+0x3>
+
+00000bae <.LM94>:
+     bae:	c0 93 61 00 	sts	0x0061, r28	; 0x800061 <g_screenDirty>
+
+00000bb2 <.LM95>:
+     bb2:	cf 91       	pop	r28
+     bb4:	08 95       	ret
+
+00000bb6 <App_cycleMode>:
+     bb6:	80 91 7b 01 	lds	r24, 0x017B	; 0x80017b <g_mode>
+
+00000bba <.LM98>:
+     bba:	81 11       	cpse	r24, r1
+     bbc:	03 c0       	rjmp	.+6      	; 0xbc4 <.L23>
+
+00000bbe <.LM99>:
+     bbe:	81 e0       	ldi	r24, 0x01	; 1
+
+00000bc0 <.L27>:
+     bc0:	0c 94 c1 05 	jmp	0xb82	; 0xb82 <App_enterMode>
+
+00000bc4 <.L23>:
+     bc4:	81 30       	cpi	r24, 0x01	; 1
+     bc6:	11 f4       	brne	.+4      	; 0xbcc <.L24>
+
+00000bc8 <.LM102>:
+     bc8:	82 e0       	ldi	r24, 0x02	; 2
+     bca:	fa cf       	rjmp	.-12     	; 0xbc0 <.L27>
+
+00000bcc <.L24>:
+     bcc:	82 30       	cpi	r24, 0x02	; 2
+     bce:	11 f4       	brne	.+4      	; 0xbd4 <.L25>
+
+00000bd0 <.LM104>:
+     bd0:	83 e0       	ldi	r24, 0x03	; 3
+     bd2:	f6 cf       	rjmp	.-20     	; 0xbc0 <.L27>
+
+00000bd4 <.L25>:
+     bd4:	83 30       	cpi	r24, 0x03	; 3
+     bd6:	11 f4       	brne	.+4      	; 0xbdc <.L22>
+
+00000bd8 <.LM106>:
+     bd8:	80 e0       	ldi	r24, 0x00	; 0
+     bda:	f2 cf       	rjmp	.-28     	; 0xbc0 <.L27>
+
+00000bdc <.L22>:
+     bdc:	08 95       	ret
+
+00000bde <App_setInputError>:
+     bde:	cf 93       	push	r28
+
+00000be0 <.LM109>:
+     be0:	c1 e0       	ldi	r28, 0x01	; 1
+     be2:	c0 93 58 01 	sts	0x0158, r28	; 0x800158 <g_inputError>
+
+00000be6 <.LM110>:
+     be6:	0e 94 03 01 	call	0x206	; 0x206 <Timer0_getMillis>
+     bea:	60 93 54 01 	sts	0x0154, r22	; 0x800154 <g_inputErrorStartedAtMs>
+     bee:	70 93 55 01 	sts	0x0155, r23	; 0x800155 <g_inputErrorStartedAtMs+0x1>
+     bf2:	80 93 56 01 	sts	0x0156, r24	; 0x800156 <g_inputErrorStartedAtMs+0x2>
+     bf6:	90 93 57 01 	sts	0x0157, r25	; 0x800157 <g_inputErrorStartedAtMs+0x3>
+
+00000bfa <.LM111>:
+     bfa:	10 92 78 01 	sts	0x0178, r1	; 0x800178 <g_numericDigits>
+
+00000bfe <.LM112>:
+     bfe:	c0 93 61 00 	sts	0x0061, r28	; 0x800061 <g_screenDirty>
+
+00000c02 <.LM113>:
+     c02:	cf 91       	pop	r28
+     c04:	08 95       	ret
+
+00000c06 <App_applyBlinkMask>:
+     c06:	9c 01       	movw	r18, r24
+     c08:	e6 2f       	mov	r30, r22
+
+00000c0a <.LM115>:
+     c0a:	80 91 60 00 	lds	r24, 0x0060	; 0x800060 <g_cursorVisible>
+
+00000c0e <.LM116>:
+     c0e:	81 11       	cpse	r24, r1
+     c10:	08 c0       	rjmp	.+16     	; 0xc22 <.L29>
+     c12:	e2 0f       	add	r30, r18
+     c14:	f3 2f       	mov	r31, r19
+     c16:	f1 1d       	adc	r31, r1
+
+00000c18 <.LBB67>:
+     c18:	90 e2       	ldi	r25, 0x20	; 32
+
+00000c1a <.L31>:
+     c1a:	91 93       	st	Z+, r25
+
+00000c1c <.LM118>:
+     c1c:	8f 5f       	subi	r24, 0xFF	; 255
+
+00000c1e <.LM119>:
+     c1e:	48 13       	cpse	r20, r24
+     c20:	fc cf       	rjmp	.-8      	; 0xc1a <.L31>
+
+00000c22 <.L29>:
+     c22:	08 95       	ret
+
+00000c24 <App_isValidDateTime>:
+     c24:	0f 93       	push	r16
+     c26:	1f 93       	push	r17
+     c28:	cf 93       	push	r28
+     c2a:	fc 01       	movw	r30, r24
+
+00000c2c <.LM122>:
+     c2c:	80 81       	ld	r24, Z
+     c2e:	8c 33       	cpi	r24, 0x3C	; 60
+     c30:	c8 f4       	brcc	.+50     	; 0xc64 <.L40>
+
+00000c32 <.LM123>:
+     c32:	81 81       	ldd	r24, Z+1	; 0x01
+     c34:	8c 33       	cpi	r24, 0x3C	; 60
+     c36:	b0 f4       	brcc	.+44     	; 0xc64 <.L40>
+
+00000c38 <.LM124>:
+     c38:	82 81       	ldd	r24, Z+2	; 0x02
+     c3a:	88 31       	cpi	r24, 0x18	; 24
+     c3c:	98 f4       	brcc	.+38     	; 0xc64 <.L40>
+
+00000c3e <.LM125>:
+     c3e:	85 81       	ldd	r24, Z+5	; 0x05
+
+00000c40 <.LM126>:
+     c40:	9f ef       	ldi	r25, 0xFF	; 255
+     c42:	98 0f       	add	r25, r24
+
+00000c44 <.LM127>:
+     c44:	9c 30       	cpi	r25, 0x0C	; 12
+     c46:	70 f4       	brcc	.+28     	; 0xc64 <.L40>
+
+00000c48 <.LM128>:
+     c48:	c4 81       	ldd	r28, Z+4	; 0x04
+
+00000c4a <.LM129>:
+     c4a:	cc 23       	and	r28, r28
+     c4c:	61 f0       	breq	.+24     	; 0xc66 <.L33>
+
+00000c4e <.LM130>:
+     c4e:	06 81       	ldd	r16, Z+6	; 0x06
+     c50:	17 81       	ldd	r17, Z+7	; 0x07
+     c52:	b8 01       	movw	r22, r16
+     c54:	0e 94 d6 04 	call	0x9ac	; 0x9ac <App_daysInMonth>
+
+00000c58 <.LM131>:
+     c58:	8c 17       	cp	r24, r28
+     c5a:	20 f0       	brcs	.+8      	; 0xc64 <.L40>
+
+00000c5c <.LM132>:
+     c5c:	c1 e0       	ldi	r28, 0x01	; 1
+     c5e:	00 3d       	cpi	r16, 0xD0	; 208
+     c60:	17 40       	sbci	r17, 0x07	; 7
+     c62:	08 f4       	brcc	.+2      	; 0xc66 <.L33>
+
+00000c64 <.L40>:
+     c64:	c0 e0       	ldi	r28, 0x00	; 0
+
+00000c66 <.L33>:
+     c66:	8c 2f       	mov	r24, r28
+     c68:	cf 91       	pop	r28
+     c6a:	1f 91       	pop	r17
+     c6c:	0f 91       	pop	r16
+     c6e:	08 95       	ret
+
+00000c70 <App_isEditedValueValid>:
+     c70:	80 91 78 01 	lds	r24, 0x0178	; 0x800178 <g_numericDigits>
+     c74:	81 11       	cpse	r24, r1
+     c76:	11 c0       	rjmp	.+34     	; 0xc9a <.L55>
+
+00000c78 <.LM137>:
+     c78:	80 91 7b 01 	lds	r24, 0x017B	; 0x80017b <g_mode>
+
+00000c7c <.LM138>:
+     c7c:	84 30       	cpi	r24, 0x04	; 4
+     c7e:	79 f4       	brne	.+30     	; 0xc9e <.L46>
+
+00000c80 <.LM139>:
+     c80:	80 91 77 00 	lds	r24, 0x0077	; 0x800077 <g_setTime+0x2>
+     c84:	88 31       	cpi	r24, 0x18	; 24
+     c86:	48 f4       	brcc	.+18     	; 0xc9a <.L55>
+
+00000c88 <.LM140>:
+     c88:	80 91 76 00 	lds	r24, 0x0076	; 0x800076 <g_setTime+0x1>
+     c8c:	8c 33       	cpi	r24, 0x3C	; 60
+     c8e:	28 f4       	brcc	.+10     	; 0xc9a <.L55>
+
+00000c90 <.LM141>:
+     c90:	81 e0       	ldi	r24, 0x01	; 1
+     c92:	90 91 75 00 	lds	r25, 0x0075	; 0x800075 <g_setTime>
+
+00000c96 <.L62>:
+     c96:	9c 33       	cpi	r25, 0x3C	; 60
+     c98:	08 f0       	brcs	.+2      	; 0xc9c <.L44>
+
+00000c9a <.L55>:
+     c9a:	80 e0       	ldi	r24, 0x00	; 0
+
+00000c9c <.L44>:
+     c9c:	08 95       	ret
+
+00000c9e <.L46>:
+     c9e:	85 30       	cpi	r24, 0x05	; 5
+     ca0:	21 f4       	brne	.+8      	; 0xcaa <.L49>
+
+00000ca2 <.LM146>:
+     ca2:	8d e6       	ldi	r24, 0x6D	; 109
+     ca4:	90 e0       	ldi	r25, 0x00	; 0
+     ca6:	0c 94 12 06 	jmp	0xc24	; 0xc24 <App_isValidDateTime>
+
+00000caa <.L49>:
+     caa:	86 30       	cpi	r24, 0x06	; 6
+     cac:	41 f4       	brne	.+16     	; 0xcbe <.L50>
+
+00000cae <.LM148>:
+     cae:	80 91 69 00 	lds	r24, 0x0069	; 0x800069 <g_alarmEdit>
+     cb2:	88 31       	cpi	r24, 0x18	; 24
+     cb4:	90 f7       	brcc	.-28     	; 0xc9a <.L55>
+     cb6:	81 e0       	ldi	r24, 0x01	; 1
+     cb8:	90 91 6a 00 	lds	r25, 0x006A	; 0x80006a <g_alarmEdit+0x1>
+     cbc:	ec cf       	rjmp	.-40     	; 0xc96 <.L62>
+
+00000cbe <.L50>:
+     cbe:	80 91 63 00 	lds	r24, 0x0063	; 0x800063 <g_countdownEdit>
+     cc2:	84 36       	cpi	r24, 0x64	; 100
+     cc4:	50 f7       	brcc	.-44     	; 0xc9a <.L55>
+
+00000cc6 <.LM150>:
+     cc6:	80 91 64 00 	lds	r24, 0x0064	; 0x800064 <g_countdownEdit+0x1>
+     cca:	8c 33       	cpi	r24, 0x3C	; 60
+     ccc:	30 f7       	brcc	.-52     	; 0xc9a <.L55>
+
+00000cce <.LM151>:
+     cce:	81 e0       	ldi	r24, 0x01	; 1
+     cd0:	90 91 65 00 	lds	r25, 0x0065	; 0x800065 <g_countdownEdit+0x2>
+     cd4:	e0 cf       	rjmp	.-64     	; 0xc96 <.L62>
+
+00000cd6 <App_padLine.constprop.0>:
+     cd6:	cf 93       	push	r28
+     cd8:	df 93       	push	r29
+     cda:	fc 01       	movw	r30, r24
+     cdc:	db 01       	movw	r26, r22
+     cde:	ec 01       	movw	r28, r24
+
+00000ce0 <.LM153>:
+     ce0:	80 e0       	ldi	r24, 0x00	; 0
+
+00000ce2 <.L65>:
+     ce2:	9d 91       	ld	r25, X+
+
+00000ce4 <.LM155>:
+     ce4:	91 11       	cpse	r25, r1
+     ce6:	0d c0       	rjmp	.+26     	; 0xd02 <.L66>
+     ce8:	90 e0       	ldi	r25, 0x00	; 0
+
+00000cea <.LM156>:
+     cea:	20 e2       	ldi	r18, 0x20	; 32
+
+00000cec <.L67>:
+     cec:	80 31       	cpi	r24, 0x10	; 16
+     cee:	58 f4       	brcc	.+22     	; 0xd06 <.L70>
+
+00000cf0 <.LM158>:
+     cf0:	df 01       	movw	r26, r30
+     cf2:	a8 0f       	add	r26, r24
+     cf4:	b9 1f       	adc	r27, r25
+     cf6:	2c 93       	st	X, r18
+     cf8:	01 96       	adiw	r24, 0x01	; 1
+     cfa:	f8 cf       	rjmp	.-16     	; 0xcec <.L67>
+
+00000cfc <.L68>:
+     cfc:	99 93       	st	Y+, r25
+
+00000cfe <.LM160>:
+     cfe:	8f 5f       	subi	r24, 0xFF	; 255
+     d00:	f0 cf       	rjmp	.-32     	; 0xce2 <.L65>
+
+00000d02 <.L66>:
+     d02:	80 31       	cpi	r24, 0x10	; 16
+     d04:	d9 f7       	brne	.-10     	; 0xcfc <.L68>
+
+00000d06 <.L70>:
+     d06:	10 8a       	std	Z+16, r1	; 0x10
+
+00000d08 <.LM163>:
+     d08:	df 91       	pop	r29
+     d0a:	cf 91       	pop	r28
+     d0c:	08 95       	ret
+
+00000d0e <App_writeLine>:
+     d0e:	1f 93       	push	r17
+     d10:	cf 93       	push	r28
+     d12:	df 93       	push	r29
+     d14:	cd b7       	in	r28, 0x3d	; 61
+     d16:	de b7       	in	r29, 0x3e	; 62
+     d18:	61 97       	sbiw	r28, 0x11	; 17
+     d1a:	0f b6       	in	r0, 0x3f	; 63
+     d1c:	f8 94       	cli
+     d1e:	de bf       	out	0x3e, r29	; 62
+     d20:	0f be       	out	0x3f, r0	; 63
+     d22:	cd bf       	out	0x3d, r28	; 61
+     d24:	18 2f       	mov	r17, r24
+
+00000d26 <.LM165>:
+     d26:	ce 01       	movw	r24, r28
+     d28:	01 96       	adiw	r24, 0x01	; 1
+     d2a:	0e 94 6b 06 	call	0xcd6	; 0xcd6 <App_padLine.constprop.0>
+
+00000d2e <.LM166>:
+     d2e:	ae 01       	movw	r20, r28
+     d30:	4f 5f       	subi	r20, 0xFF	; 255
+     d32:	5f 4f       	sbci	r21, 0xFF	; 255
+     d34:	60 e0       	ldi	r22, 0x00	; 0
+     d36:	81 2f       	mov	r24, r17
+     d38:	0e 94 ed 03 	call	0x7da	; 0x7da <LCD_displayStringRowColumn>
+
+00000d3c <.LM167>:
+     d3c:	61 96       	adiw	r28, 0x11	; 17
+     d3e:	0f b6       	in	r0, 0x3f	; 63
+     d40:	f8 94       	cli
+     d42:	de bf       	out	0x3e, r29	; 62
+     d44:	0f be       	out	0x3f, r0	; 63
+     d46:	cd bf       	out	0x3d, r28	; 61
+     d48:	df 91       	pop	r29
+     d4a:	cf 91       	pop	r28
+     d4c:	1f 91       	pop	r17
+     d4e:	08 95       	ret
+
+00000d50 <App_renderEditMode>:
+     d50:	ef 92       	push	r14
+     d52:	ff 92       	push	r15
+     d54:	0f 93       	push	r16
+     d56:	1f 93       	push	r17
+     d58:	cf 93       	push	r28
+     d5a:	df 93       	push	r29
+     d5c:	cd b7       	in	r28, 0x3d	; 61
+     d5e:	de b7       	in	r29, 0x3e	; 62
+     d60:	61 97       	sbiw	r28, 0x11	; 17
+     d62:	0f b6       	in	r0, 0x3f	; 63
+     d64:	f8 94       	cli
+     d66:	de bf       	out	0x3e, r29	; 62
+     d68:	0f be       	out	0x3f, r0	; 63
+     d6a:	cd bf       	out	0x3d, r28	; 61
+     d6c:	7c 01       	movw	r14, r24
+     d6e:	8b 01       	movw	r16, r22
+
+00000d70 <.LM169>:
+     d70:	0e 94 93 05 	call	0xb26	; 0xb26 <App_isInputErrorActive>
+
+00000d74 <.LM170>:
+     d74:	81 11       	cpse	r24, r1
+     d76:	25 c0       	rjmp	.+74     	; 0xdc2 <.L79>
+
+00000d78 <.LM171>:
+     d78:	80 91 59 01 	lds	r24, 0x0159	; 0x800159 <g_rtcError>
+     d7c:	88 23       	and	r24, r24
+     d7e:	21 f0       	breq	.+8      	; 0xd88 <.L74>
+
+00000d80 <.LM172>:
+     d80:	9b ea       	ldi	r25, 0xAB	; 171
+     d82:	e9 2e       	mov	r14, r25
+     d84:	90 e0       	ldi	r25, 0x00	; 0
+     d86:	f9 2e       	mov	r15, r25
+
+00000d88 <.L74>:
+     d88:	b7 01       	movw	r22, r14
+     d8a:	80 e0       	ldi	r24, 0x00	; 0
+     d8c:	0e 94 87 06 	call	0xd0e	; 0xd0e <App_writeLine>
+
+00000d90 <.LM174>:
+     d90:	80 91 7b 01 	lds	r24, 0x017B	; 0x80017b <g_mode>
+
+00000d94 <.LM175>:
+     d94:	f8 01       	movw	r30, r16
+
+00000d96 <.LM176>:
+     d96:	84 30       	cpi	r24, 0x04	; 4
+     d98:	c9 f4       	brne	.+50     	; 0xdcc <.L75>
+
+00000d9a <.LM177>:
+     d9a:	20 81       	ld	r18, Z
+     d9c:	41 81       	ldd	r20, Z+1	; 0x01
+     d9e:	62 81       	ldd	r22, Z+2	; 0x02
+     da0:	ce 01       	movw	r24, r28
+     da2:	01 96       	adiw	r24, 0x01	; 1
+     da4:	0e 94 23 05 	call	0xa46	; 0xa46 <App_formatTime>
+
+00000da8 <.LM178>:
+     da8:	80 91 79 01 	lds	r24, 0x0179	; 0x800179 <g_editField>
+
+00000dac <.LM179>:
+     dac:	83 30       	cpi	r24, 0x03	; 3
+     dae:	00 f5       	brcc	.+64     	; 0xdf0 <.L76>
+
+00000db0 <.LM180>:
+     db0:	68 2f       	mov	r22, r24
+     db2:	66 0f       	add	r22, r22
+     db4:	68 0f       	add	r22, r24
+
+00000db6 <.LM181>:
+     db6:	42 e0       	ldi	r20, 0x02	; 2
+
+00000db8 <.L83>:
+     db8:	ce 01       	movw	r24, r28
+     dba:	01 96       	adiw	r24, 0x01	; 1
+     dbc:	0e 94 03 06 	call	0xc06	; 0xc06 <App_applyBlinkMask>
+
+00000dc0 <.LM183>:
+     dc0:	17 c0       	rjmp	.+46     	; 0xdf0 <.L76>
+
+00000dc2 <.L79>:
+     dc2:	8d e9       	ldi	r24, 0x9D	; 157
+     dc4:	e8 2e       	mov	r14, r24
+     dc6:	80 e0       	ldi	r24, 0x00	; 0
+     dc8:	f8 2e       	mov	r15, r24
+     dca:	de cf       	rjmp	.-68     	; 0xd88 <.L74>
+
+00000dcc <.L75>:
+     dcc:	26 81       	ldd	r18, Z+6	; 0x06
+     dce:	37 81       	ldd	r19, Z+7	; 0x07
+     dd0:	45 81       	ldd	r20, Z+5	; 0x05
+     dd2:	64 81       	ldd	r22, Z+4	; 0x04
+     dd4:	ce 01       	movw	r24, r28
+     dd6:	01 96       	adiw	r24, 0x01	; 1
+     dd8:	0e 94 40 05 	call	0xa80	; 0xa80 <App_formatDate>
+
+00000ddc <.LM186>:
+     ddc:	80 91 79 01 	lds	r24, 0x0179	; 0x800179 <g_editField>
+
+00000de0 <.LM187>:
+     de0:	81 30       	cpi	r24, 0x01	; 1
+     de2:	c9 f0       	breq	.+50     	; 0xe16 <.L77>
+     de4:	82 30       	cpi	r24, 0x02	; 2
+     de6:	d1 f0       	breq	.+52     	; 0xe1c <.L78>
+
+00000de8 <.LM188>:
+     de8:	42 e0       	ldi	r20, 0x02	; 2
+     dea:	60 e0       	ldi	r22, 0x00	; 0
+
+00000dec <.LM189>:
+     dec:	88 23       	and	r24, r24
+     dee:	21 f3       	breq	.-56     	; 0xdb8 <.L83>
+
+00000df0 <.L76>:
+     df0:	be 01       	movw	r22, r28
+     df2:	6f 5f       	subi	r22, 0xFF	; 255
+     df4:	7f 4f       	sbci	r23, 0xFF	; 255
+     df6:	81 e0       	ldi	r24, 0x01	; 1
+     df8:	0e 94 87 06 	call	0xd0e	; 0xd0e <App_writeLine>
+
+00000dfc <.LM191>:
+     dfc:	61 96       	adiw	r28, 0x11	; 17
+     dfe:	0f b6       	in	r0, 0x3f	; 63
+     e00:	f8 94       	cli
+     e02:	de bf       	out	0x3e, r29	; 62
+     e04:	0f be       	out	0x3f, r0	; 63
+     e06:	cd bf       	out	0x3d, r28	; 61
+     e08:	df 91       	pop	r29
+     e0a:	cf 91       	pop	r28
+     e0c:	1f 91       	pop	r17
+     e0e:	0f 91       	pop	r16
+     e10:	ff 90       	pop	r15
+     e12:	ef 90       	pop	r14
+     e14:	08 95       	ret
+
+00000e16 <.L77>:
+     e16:	42 e0       	ldi	r20, 0x02	; 2
+     e18:	63 e0       	ldi	r22, 0x03	; 3
+     e1a:	ce cf       	rjmp	.-100    	; 0xdb8 <.L83>
+
+00000e1c <.L78>:
+     e1c:	44 e0       	ldi	r20, 0x04	; 4
+     e1e:	66 e0       	ldi	r22, 0x06	; 6
+     e20:	cb cf       	rjmp	.-106    	; 0xdb8 <.L83>
+
+00000e22 <App_showCurrentScreen>:
+     e22:	cf 92       	push	r12
+     e24:	df 92       	push	r13
+     e26:	ef 92       	push	r14
+     e28:	ff 92       	push	r15
+     e2a:	0f 93       	push	r16
+     e2c:	1f 93       	push	r17
+     e2e:	cf 93       	push	r28
+     e30:	df 93       	push	r29
+     e32:	cd b7       	in	r28, 0x3d	; 61
+     e34:	de b7       	in	r29, 0x3e	; 62
+     e36:	a2 97       	sbiw	r28, 0x22	; 34
+     e38:	0f b6       	in	r0, 0x3f	; 63
+     e3a:	f8 94       	cli
+     e3c:	de bf       	out	0x3e, r29	; 62
+     e3e:	0f be       	out	0x3f, r0	; 63
+     e40:	cd bf       	out	0x3d, r28	; 61
+
+00000e42 <.LM195>:
+     e42:	10 92 61 00 	sts	0x0061, r1	; 0x800061 <g_screenDirty>
+
+00000e46 <.LM196>:
+     e46:	10 91 7b 01 	lds	r17, 0x017B	; 0x80017b <g_mode>
+     e4a:	18 30       	cpi	r17, 0x08	; 8
+     e4c:	08 f0       	brcs	.+2      	; 0xe50 <L0^A+0x2>
+
+00000e4e <L0^A>:
+     e4e:	bc c0       	rjmp	.+376    	; 0xfc8 <.L84>
+     e50:	e1 2f       	mov	r30, r17
+     e52:	f0 e0       	ldi	r31, 0x00	; 0
+     e54:	e3 59       	subi	r30, 0x93	; 147
+     e56:	ff 4e       	sbci	r31, 0xEF	; 239
+     e58:	0c 94 56 10 	jmp	0x20ac	; 0x20ac <__tablejump2__>
+
+00000e5c <.L94>:
+     e5c:	20 91 7d 00 	lds	r18, 0x007D	; 0x80007d <g_currentTime>
+     e60:	40 91 7e 00 	lds	r20, 0x007E	; 0x80007e <g_currentTime+0x1>
+     e64:	60 91 7f 00 	lds	r22, 0x007F	; 0x80007f <g_currentTime+0x2>
+     e68:	ce 01       	movw	r24, r28
+     e6a:	42 96       	adiw	r24, 0x12	; 18
+     e6c:	0e 94 23 05 	call	0xa46	; 0xa46 <App_formatTime>
+     e70:	ab ef       	ldi	r26, 0xFB	; 251
+     e72:	b0 e0       	ldi	r27, 0x00	; 0
+     e74:	fe 01       	movw	r30, r28
+     e76:	31 96       	adiw	r30, 0x01	; 1
+     e78:	7f 01       	movw	r14, r30
+
+00000e7a <.L95>:
+     e7a:	8d 91       	ld	r24, X+
+
+00000e7c <.LM199>:
+     e7c:	81 11       	cpse	r24, r1
+     e7e:	0e c0       	rjmp	.+28     	; 0xe9c <.L96>
+     e80:	81 2f       	mov	r24, r17
+     e82:	90 e0       	ldi	r25, 0x00	; 0
+
+00000e84 <.LM200>:
+     e84:	20 e2       	ldi	r18, 0x20	; 32
+
+00000e86 <.L97>:
+     e86:	88 30       	cpi	r24, 0x08	; 8
+     e88:	58 f4       	brcc	.+22     	; 0xea0 <.L99>
+
+00000e8a <.LM202>:
+     e8a:	f7 01       	movw	r30, r14
+     e8c:	e8 0f       	add	r30, r24
+     e8e:	f9 1f       	adc	r31, r25
+     e90:	20 83       	st	Z, r18
+     e92:	01 96       	adiw	r24, 0x01	; 1
+     e94:	f8 cf       	rjmp	.-16     	; 0xe86 <.L97>
+
+00000e96 <.L98>:
+     e96:	81 93       	st	Z+, r24
+
+00000e98 <.LM204>:
+     e98:	1f 5f       	subi	r17, 0xFF	; 255
+     e9a:	ef cf       	rjmp	.-34     	; 0xe7a <.L95>
+
+00000e9c <.L96>:
+     e9c:	18 30       	cpi	r17, 0x08	; 8
+     e9e:	d9 f7       	brne	.-10     	; 0xe96 <.L98>
+
+00000ea0 <.L99>:
+     ea0:	fe 01       	movw	r30, r28
+     ea2:	72 96       	adiw	r30, 0x12	; 18
+     ea4:	de 01       	movw	r26, r28
+     ea6:	19 96       	adiw	r26, 0x09	; 9
+
+00000ea8 <.LBE119>:
+     ea8:	88 e0       	ldi	r24, 0x08	; 8
+
+00000eaa <.L101>:
+     eaa:	91 91       	ld	r25, Z+
+
+00000eac <.LM208>:
+     eac:	91 11       	cpse	r25, r1
+     eae:	0d c0       	rjmp	.+26     	; 0xeca <.L102>
+     eb0:	90 e0       	ldi	r25, 0x00	; 0
+
+00000eb2 <.LM209>:
+     eb2:	20 e2       	ldi	r18, 0x20	; 32
+
+00000eb4 <.L103>:
+     eb4:	80 31       	cpi	r24, 0x10	; 16
+     eb6:	59 f0       	breq	.+22     	; 0xece <.L107>
+
+00000eb8 <.LM211>:
+     eb8:	f7 01       	movw	r30, r14
+     eba:	e8 0f       	add	r30, r24
+     ebc:	f9 1f       	adc	r31, r25
+     ebe:	20 83       	st	Z, r18
+     ec0:	01 96       	adiw	r24, 0x01	; 1
+     ec2:	f8 cf       	rjmp	.-16     	; 0xeb4 <.L103>
+
+00000ec4 <.L104>:
+     ec4:	9d 93       	st	X+, r25
+
+00000ec6 <.LM213>:
+     ec6:	8f 5f       	subi	r24, 0xFF	; 255
+     ec8:	f0 cf       	rjmp	.-32     	; 0xeaa <.L101>
+
+00000eca <.L102>:
+     eca:	80 31       	cpi	r24, 0x10	; 16
+     ecc:	d9 f7       	brne	.-10     	; 0xec4 <.L104>
+
+00000ece <.L107>:
+     ece:	19 8a       	std	Y+17, r1	; 0x11
+
+00000ed0 <.LM216>:
+     ed0:	a7 01       	movw	r20, r14
+     ed2:	60 e0       	ldi	r22, 0x00	; 0
+     ed4:	80 e0       	ldi	r24, 0x00	; 0
+     ed6:	0e 94 ed 03 	call	0x7da	; 0x7da <LCD_displayStringRowColumn>
+
+00000eda <.LBE122>:
+     eda:	20 91 83 00 	lds	r18, 0x0083	; 0x800083 <g_currentTime+0x6>
+     ede:	30 91 84 00 	lds	r19, 0x0084	; 0x800084 <g_currentTime+0x7>
+     ee2:	40 91 82 00 	lds	r20, 0x0082	; 0x800082 <g_currentTime+0x5>
+     ee6:	60 91 81 00 	lds	r22, 0x0081	; 0x800081 <g_currentTime+0x4>
+     eea:	c7 01       	movw	r24, r14
+     eec:	0e 94 40 05 	call	0xa80	; 0xa80 <App_formatDate>
+     ef0:	fe 01       	movw	r30, r28
+     ef2:	3b 96       	adiw	r30, 0x0b	; 11
+
+00000ef4 <.L105>:
+     ef4:	82 91       	ld	r24, -Z
+     ef6:	86 83       	std	Z+6, r24	; 0x06
+
+00000ef8 <.LM219>:
+     ef8:	ee 15       	cp	r30, r14
+     efa:	ff 05       	cpc	r31, r15
+     efc:	d9 f7       	brne	.-10     	; 0xef4 <.L105>
+
+00000efe <.LM220>:
+     efe:	84 e4       	ldi	r24, 0x44	; 68
+     f00:	89 83       	std	Y+1, r24	; 0x01
+
+00000f02 <.LM221>:
+     f02:	81 e6       	ldi	r24, 0x61	; 97
+     f04:	8a 83       	std	Y+2, r24	; 0x02
+
+00000f06 <.LM222>:
+     f06:	84 e7       	ldi	r24, 0x74	; 116
+     f08:	8b 83       	std	Y+3, r24	; 0x03
+
+00000f0a <.LM223>:
+     f0a:	85 e6       	ldi	r24, 0x65	; 101
+     f0c:	8c 83       	std	Y+4, r24	; 0x04
+
+00000f0e <.LM224>:
+     f0e:	8a e3       	ldi	r24, 0x3A	; 58
+     f10:	8d 83       	std	Y+5, r24	; 0x05
+
+00000f12 <.LM225>:
+     f12:	80 e2       	ldi	r24, 0x20	; 32
+     f14:	8e 83       	std	Y+6, r24	; 0x06
+
+00000f16 <.LM226>:
+     f16:	19 8a       	std	Y+17, r1	; 0x11
+
+00000f18 <.LM227>:
+     f18:	bf 01       	movw	r22, r30
+
+00000f1a <.L125>:
+     f1a:	81 e0       	ldi	r24, 0x01	; 1
+     f1c:	0e 94 87 06 	call	0xd0e	; 0xd0e <App_writeLine>
+
+00000f20 <.LBE127>:
+     f20:	53 c0       	rjmp	.+166    	; 0xfc8 <.L84>
+
+00000f22 <.L93>:
+     f22:	80 91 75 01 	lds	r24, 0x0175	; 0x800175 <g_alarmEnabled>
+     f26:	33 ec       	ldi	r19, 0xC3	; 195
+     f28:	c3 2e       	mov	r12, r19
+     f2a:	30 e0       	ldi	r19, 0x00	; 0
+     f2c:	d3 2e       	mov	r13, r19
+     f2e:	88 23       	and	r24, r24
+     f30:	21 f0       	breq	.+8      	; 0xf3a <.L108>
+     f32:	2b eb       	ldi	r18, 0xBB	; 187
+     f34:	c2 2e       	mov	r12, r18
+     f36:	20 e0       	ldi	r18, 0x00	; 0
+     f38:	d2 2e       	mov	r13, r18
+
+00000f3a <.L108>:
+     f3a:	50 91 6c 00 	lds	r21, 0x006C	; 0x80006c <g_alarm+0x1>
+     f3e:	80 91 6b 00 	lds	r24, 0x006B	; 0x80006b <g_alarm>
+
+00000f42 <.LM232>:
+     f42:	4a e0       	ldi	r20, 0x0A	; 10
+     f44:	64 2f       	mov	r22, r20
+     f46:	0e 94 14 10 	call	0x2028	; 0x2028 <__udivmodqi4>
+     f4a:	30 e3       	ldi	r19, 0x30	; 48
+     f4c:	38 0f       	add	r19, r24
+
+00000f4e <.LM233>:
+     f4e:	20 e3       	ldi	r18, 0x30	; 48
+     f50:	29 0f       	add	r18, r25
+
+00000f52 <.LM234>:
+     f52:	85 2f       	mov	r24, r21
+     f54:	0e 94 14 10 	call	0x2028	; 0x2028 <__udivmodqi4>
+     f58:	80 5d       	subi	r24, 0xD0	; 208
+
+00000f5a <.LM235>:
+     f5a:	90 5d       	subi	r25, 0xD0	; 208
+     f5c:	fe 01       	movw	r30, r28
+     f5e:	31 96       	adiw	r30, 0x01	; 1
+     f60:	ae 01       	movw	r20, r28
+     f62:	4f 5e       	subi	r20, 0xEF	; 239
+     f64:	5f 4f       	sbci	r21, 0xFF	; 255
+     f66:	fe 2e       	mov	r15, r30
+     f68:	1f 2f       	mov	r17, r31
+
+00000f6a <.LM236>:
+     f6a:	60 e2       	ldi	r22, 0x20	; 32
+
+00000f6c <.L109>:
+     f6c:	61 93       	st	Z+, r22
+
+00000f6e <.LM237>:
+     f6e:	e4 17       	cp	r30, r20
+     f70:	f5 07       	cpc	r31, r21
+     f72:	e1 f7       	brne	.-8      	; 0xf6c <.L109>
+
+00000f74 <.LM238>:
+     f74:	41 e4       	ldi	r20, 0x41	; 65
+     f76:	49 83       	std	Y+1, r20	; 0x01
+
+00000f78 <.LM239>:
+     f78:	0c e4       	ldi	r16, 0x4C	; 76
+     f7a:	0a 83       	std	Y+2, r16	; 0x02
+
+00000f7c <.LM240>:
+     f7c:	4b 83       	std	Y+3, r20	; 0x03
+
+00000f7e <.LM241>:
+     f7e:	42 e5       	ldi	r20, 0x52	; 82
+     f80:	4c 83       	std	Y+4, r20	; 0x04
+
+00000f82 <.LM242>:
+     f82:	4d e4       	ldi	r20, 0x4D	; 77
+     f84:	4d 83       	std	Y+5, r20	; 0x05
+
+00000f86 <.LM243>:
+     f86:	3c 87       	std	Y+12, r19	; 0x0c
+     f88:	2d 87       	std	Y+13, r18	; 0x0d
+     f8a:	2a e3       	ldi	r18, 0x3A	; 58
+     f8c:	2e 87       	std	Y+14, r18	; 0x0e
+     f8e:	8f 87       	std	Y+15, r24	; 0x0f
+     f90:	98 8b       	std	Y+16, r25	; 0x10
+
+00000f92 <.LM244>:
+     f92:	19 8a       	std	Y+17, r1	; 0x11
+
+00000f94 <.LM245>:
+     f94:	4f 2d       	mov	r20, r15
+     f96:	51 2f       	mov	r21, r17
+     f98:	60 e0       	ldi	r22, 0x00	; 0
+     f9a:	80 e0       	ldi	r24, 0x00	; 0
+     f9c:	0e 94 ed 03 	call	0x7da	; 0x7da <LCD_displayStringRowColumn>
+
+00000fa0 <.LM246>:
+     fa0:	b6 01       	movw	r22, r12
+     fa2:	8f 2d       	mov	r24, r15
+     fa4:	91 2f       	mov	r25, r17
+     fa6:	0e 94 6b 06 	call	0xcd6	; 0xcd6 <App_padLine.constprop.0>
+
+00000faa <.LM247>:
+     faa:	82 e4       	ldi	r24, 0x42	; 66
+     fac:	8c 87       	std	Y+12, r24	; 0x0c
+
+00000fae <.LM248>:
+     fae:	8d e3       	ldi	r24, 0x3D	; 61
+     fb0:	8d 87       	std	Y+13, r24	; 0x0d
+
+00000fb2 <.LM249>:
+     fb2:	84 e5       	ldi	r24, 0x54	; 84
+     fb4:	8e 87       	std	Y+14, r24	; 0x0e
+
+00000fb6 <.LM250>:
+     fb6:	87 e4       	ldi	r24, 0x47	; 71
+     fb8:	8f 87       	std	Y+15, r24	; 0x0f
+
+00000fba <.LM251>:
+     fba:	08 8b       	std	Y+16, r16	; 0x10
+
+00000fbc <.L127>:
+     fbc:	4f 2d       	mov	r20, r15
+     fbe:	51 2f       	mov	r21, r17
+     fc0:	60 e0       	ldi	r22, 0x00	; 0
+     fc2:	81 e0       	ldi	r24, 0x01	; 1
+     fc4:	0e 94 ed 03 	call	0x7da	; 0x7da <LCD_displayStringRowColumn>
+
+00000fc8 <.L84>:
+     fc8:	a2 96       	adiw	r28, 0x22	; 34
+     fca:	0f b6       	in	r0, 0x3f	; 63
+     fcc:	f8 94       	cli
+     fce:	de bf       	out	0x3e, r29	; 62
+     fd0:	0f be       	out	0x3f, r0	; 63
+     fd2:	cd bf       	out	0x3d, r28	; 61
+     fd4:	df 91       	pop	r29
+     fd6:	cf 91       	pop	r28
+     fd8:	1f 91       	pop	r17
+     fda:	0f 91       	pop	r16
+     fdc:	ff 90       	pop	r15
+     fde:	ef 90       	pop	r14
+     fe0:	df 90       	pop	r13
+     fe2:	cf 90       	pop	r12
+     fe4:	08 95       	ret
+
+00000fe6 <.L92>:
+     fe6:	80 91 67 01 	lds	r24, 0x0167	; 0x800167 <g_stopwatchRunning>
+     fea:	94 ed       	ldi	r25, 0xD4	; 212
+     fec:	c9 2e       	mov	r12, r25
+     fee:	90 e0       	ldi	r25, 0x00	; 0
+     ff0:	d9 2e       	mov	r13, r25
+     ff2:	88 23       	and	r24, r24
+     ff4:	21 f0       	breq	.+8      	; 0xffe <.L110>
+     ff6:	8c ec       	ldi	r24, 0xCC	; 204
+     ff8:	c8 2e       	mov	r12, r24
+     ffa:	80 e0       	ldi	r24, 0x00	; 0
+     ffc:	d8 2e       	mov	r13, r24
+
+00000ffe <.L110>:
+     ffe:	fe 01       	movw	r30, r28
+    1000:	31 96       	adiw	r30, 0x01	; 1
+    1002:	ce 01       	movw	r24, r28
+    1004:	41 96       	adiw	r24, 0x11	; 17
+    1006:	fe 2e       	mov	r15, r30
+    1008:	1f 2f       	mov	r17, r31
+
+0000100a <.LM255>:
+    100a:	20 e2       	ldi	r18, 0x20	; 32
+
+0000100c <.L111>:
+    100c:	21 93       	st	Z+, r18
+
+0000100e <.LM256>:
+    100e:	e8 17       	cp	r30, r24
+    1010:	f9 07       	cpc	r31, r25
+    1012:	e1 f7       	brne	.-8      	; 0x100c <.L111>
+
+00001014 <.LM257>:
+    1014:	93 e5       	ldi	r25, 0x53	; 83
+    1016:	99 83       	std	Y+1, r25	; 0x01
+
+00001018 <.LM258>:
+    1018:	84 e5       	ldi	r24, 0x54	; 84
+    101a:	8a 83       	std	Y+2, r24	; 0x02
+
+0000101c <.LM259>:
+    101c:	2f e4       	ldi	r18, 0x4F	; 79
+    101e:	2b 83       	std	Y+3, r18	; 0x03
+
+00001020 <.LM260>:
+    1020:	20 e5       	ldi	r18, 0x50	; 80
+    1022:	2c 83       	std	Y+4, r18	; 0x04
+
+00001024 <.LM261>:
+    1024:	27 e5       	ldi	r18, 0x57	; 87
+    1026:	2d 83       	std	Y+5, r18	; 0x05
+
+00001028 <.LM262>:
+    1028:	21 e4       	ldi	r18, 0x41	; 65
+    102a:	2e 83       	std	Y+6, r18	; 0x06
+
+0000102c <.LM263>:
+    102c:	8f 83       	std	Y+7, r24	; 0x07
+
+0000102e <.LM264>:
+    102e:	23 e4       	ldi	r18, 0x43	; 67
+    1030:	28 87       	std	Y+8, r18	; 0x08
+
+00001032 <.LM265>:
+    1032:	28 e4       	ldi	r18, 0x48	; 72
+    1034:	29 87       	std	Y+9, r18	; 0x09
+
+00001036 <.LM266>:
+    1036:	24 e4       	ldi	r18, 0x44	; 68
+    1038:	2c 87       	std	Y+12, r18	; 0x0c
+
+0000103a <.LM267>:
+    103a:	2d e3       	ldi	r18, 0x3D	; 61
+    103c:	2d 87       	std	Y+13, r18	; 0x0d
+
+0000103e <.LM268>:
+    103e:	22 e5       	ldi	r18, 0x52	; 82
+    1040:	2e 87       	std	Y+14, r18	; 0x0e
+
+00001042 <.LM269>:
+    1042:	9f 87       	std	Y+15, r25	; 0x0f
+
+00001044 <.LM270>:
+    1044:	88 8b       	std	Y+16, r24	; 0x10
+
+00001046 <.LM271>:
+    1046:	19 8a       	std	Y+17, r1	; 0x11
+
+00001048 <.LM272>:
+    1048:	4f 2d       	mov	r20, r15
+    104a:	51 2f       	mov	r21, r17
+    104c:	60 e0       	ldi	r22, 0x00	; 0
+    104e:	80 e0       	ldi	r24, 0x00	; 0
+    1050:	0e 94 ed 03 	call	0x7da	; 0x7da <LCD_displayStringRowColumn>
+
+00001054 <.LM273>:
+    1054:	20 91 72 01 	lds	r18, 0x0172	; 0x800172 <g_stopwatch+0x2>
+    1058:	40 91 71 01 	lds	r20, 0x0171	; 0x800171 <g_stopwatch+0x1>
+    105c:	60 91 70 01 	lds	r22, 0x0170	; 0x800170 <g_stopwatch>
+    1060:	ce 01       	movw	r24, r28
+    1062:	42 96       	adiw	r24, 0x12	; 18
+    1064:	0e 94 23 05 	call	0xa46	; 0xa46 <App_formatTime>
+
+00001068 <.LM274>:
+    1068:	b6 01       	movw	r22, r12
+    106a:	8f 2d       	mov	r24, r15
+    106c:	91 2f       	mov	r25, r17
+    106e:	0e 94 6b 06 	call	0xcd6	; 0xcd6 <App_padLine.constprop.0>
+    1072:	fe 01       	movw	r30, r28
+    1074:	72 96       	adiw	r30, 0x12	; 18
+    1076:	de 01       	movw	r26, r28
+    1078:	19 96       	adiw	r26, 0x09	; 9
+    107a:	ce 01       	movw	r24, r28
+    107c:	4a 96       	adiw	r24, 0x1a	; 26
+
+0000107e <.L112>:
+    107e:	21 91       	ld	r18, Z+
+
+00001080 <.LM276>:
+    1080:	2d 93       	st	X+, r18
+
+00001082 <.LM277>:
+    1082:	e8 17       	cp	r30, r24
+    1084:	f9 07       	cpc	r31, r25
+    1086:	d9 f7       	brne	.-10     	; 0x107e <.L112>
+    1088:	99 cf       	rjmp	.-206    	; 0xfbc <.L127>
+
+0000108a <.L91>:
+    108a:	61 e0       	ldi	r22, 0x01	; 1
+    108c:	71 e0       	ldi	r23, 0x01	; 1
+    108e:	80 e0       	ldi	r24, 0x00	; 0
+    1090:	0e 94 87 06 	call	0xd0e	; 0xd0e <App_writeLine>
+
+00001094 <.LM279>:
+    1094:	20 91 68 00 	lds	r18, 0x0068	; 0x800068 <g_countdownPreset+0x2>
+    1098:	40 91 67 00 	lds	r20, 0x0067	; 0x800067 <g_countdownPreset+0x1>
+    109c:	60 91 66 00 	lds	r22, 0x0066	; 0x800066 <g_countdownPreset>
+    10a0:	ce 01       	movw	r24, r28
+    10a2:	01 96       	adiw	r24, 0x01	; 1
+    10a4:	0e 94 23 05 	call	0xa46	; 0xa46 <App_formatTime>
+
+000010a8 <.L116>:
+    10a8:	be 01       	movw	r22, r28
+    10aa:	6f 5f       	subi	r22, 0xFF	; 255
+    10ac:	7f 4f       	sbci	r23, 0xFF	; 255
+    10ae:	35 cf       	rjmp	.-406    	; 0xf1a <.L125>
+
+000010b0 <.L90>:
+    10b0:	65 e7       	ldi	r22, 0x75	; 117
+    10b2:	70 e0       	ldi	r23, 0x00	; 0
+    10b4:	82 e1       	ldi	r24, 0x12	; 18
+    10b6:	91 e0       	ldi	r25, 0x01	; 1
+
+000010b8 <.L126>:
+    10b8:	0e 94 a8 06 	call	0xd50	; 0xd50 <App_renderEditMode>
+
+000010bc <.LM283>:
+    10bc:	85 cf       	rjmp	.-246    	; 0xfc8 <.L84>
+
+000010be <.L89>:
+    10be:	6d e6       	ldi	r22, 0x6D	; 109
+    10c0:	70 e0       	ldi	r23, 0x00	; 0
+    10c2:	83 e2       	ldi	r24, 0x23	; 35
+    10c4:	91 e0       	ldi	r25, 0x01	; 1
+    10c6:	f8 cf       	rjmp	.-16     	; 0x10b8 <.L126>
+
+000010c8 <.L88>:
+    10c8:	0e 94 93 05 	call	0xb26	; 0xb26 <App_isInputErrorActive>
+
+000010cc <.LM286>:
+    10cc:	6c ed       	ldi	r22, 0xDC	; 220
+    10ce:	70 e0       	ldi	r23, 0x00	; 0
+    10d0:	88 23       	and	r24, r24
+    10d2:	11 f0       	breq	.+4      	; 0x10d8 <.L113>
+    10d4:	6d e9       	ldi	r22, 0x9D	; 157
+    10d6:	70 e0       	ldi	r23, 0x00	; 0
+
+000010d8 <.L113>:
+    10d8:	80 e0       	ldi	r24, 0x00	; 0
+    10da:	0e 94 87 06 	call	0xd0e	; 0xd0e <App_writeLine>
+
+000010de <.LM287>:
+    10de:	30 91 6a 00 	lds	r19, 0x006A	; 0x80006a <g_alarmEdit+0x1>
+    10e2:	80 91 69 00 	lds	r24, 0x0069	; 0x800069 <g_alarmEdit>
+
+000010e6 <.LM288>:
+    10e6:	2a e0       	ldi	r18, 0x0A	; 10
+    10e8:	62 2f       	mov	r22, r18
+    10ea:	0e 94 14 10 	call	0x2028	; 0x2028 <__udivmodqi4>
+    10ee:	80 5d       	subi	r24, 0xD0	; 208
+
+000010f0 <.LM289>:
+    10f0:	89 83       	std	Y+1, r24	; 0x01
+
+000010f2 <.LM290>:
+    10f2:	90 5d       	subi	r25, 0xD0	; 208
+
+000010f4 <.LM291>:
+    10f4:	9a 83       	std	Y+2, r25	; 0x02
+
+000010f6 <.LM292>:
+    10f6:	8a e3       	ldi	r24, 0x3A	; 58
+    10f8:	8b 83       	std	Y+3, r24	; 0x03
+
+000010fa <.LM293>:
+    10fa:	83 2f       	mov	r24, r19
+    10fc:	0e 94 14 10 	call	0x2028	; 0x2028 <__udivmodqi4>
+    1100:	80 5d       	subi	r24, 0xD0	; 208
+
+00001102 <.LM294>:
+    1102:	8c 83       	std	Y+4, r24	; 0x04
+
+00001104 <.LM295>:
+    1104:	90 5d       	subi	r25, 0xD0	; 208
+
+00001106 <.LM296>:
+    1106:	9d 83       	std	Y+5, r25	; 0x05
+
+00001108 <.LM297>:
+    1108:	1e 82       	std	Y+6, r1	; 0x06
+
+0000110a <.LM298>:
+    110a:	80 91 79 01 	lds	r24, 0x0179	; 0x800179 <g_editField>
+
+0000110e <.LM299>:
+    110e:	82 30       	cpi	r24, 0x02	; 2
+    1110:	58 f6       	brcc	.-106    	; 0x10a8 <.L116>
+
+00001112 <.L128>:
+    1112:	68 2f       	mov	r22, r24
+    1114:	66 0f       	add	r22, r22
+    1116:	68 0f       	add	r22, r24
+
+00001118 <.LM301>:
+    1118:	42 e0       	ldi	r20, 0x02	; 2
+    111a:	ce 01       	movw	r24, r28
+    111c:	01 96       	adiw	r24, 0x01	; 1
+    111e:	0e 94 03 06 	call	0xc06	; 0xc06 <App_applyBlinkMask>
+    1122:	c2 cf       	rjmp	.-124    	; 0x10a8 <.L116>
+
+00001124 <.L86>:
+    1124:	0e 94 93 05 	call	0xb26	; 0xb26 <App_isInputErrorActive>
+
+00001128 <.LM303>:
+    1128:	6d ee       	ldi	r22, 0xED	; 237
+    112a:	70 e0       	ldi	r23, 0x00	; 0
+    112c:	88 23       	and	r24, r24
+    112e:	11 f0       	breq	.+4      	; 0x1134 <.L115>
+    1130:	6d e9       	ldi	r22, 0x9D	; 157
+    1132:	70 e0       	ldi	r23, 0x00	; 0
+
+00001134 <.L115>:
+    1134:	80 e0       	ldi	r24, 0x00	; 0
+    1136:	0e 94 87 06 	call	0xd0e	; 0xd0e <App_writeLine>
+
+0000113a <.LM304>:
+    113a:	20 91 65 00 	lds	r18, 0x0065	; 0x800065 <g_countdownEdit+0x2>
+    113e:	40 91 64 00 	lds	r20, 0x0064	; 0x800064 <g_countdownEdit+0x1>
+    1142:	60 91 63 00 	lds	r22, 0x0063	; 0x800063 <g_countdownEdit>
+    1146:	ce 01       	movw	r24, r28
+    1148:	01 96       	adiw	r24, 0x01	; 1
+    114a:	0e 94 23 05 	call	0xa46	; 0xa46 <App_formatTime>
+
+0000114e <.LM305>:
+    114e:	80 91 79 01 	lds	r24, 0x0179	; 0x800179 <g_editField>
+
+00001152 <.LM306>:
+    1152:	83 30       	cpi	r24, 0x03	; 3
+    1154:	08 f0       	brcs	.+2      	; 0x1158 <L0^A+0x2>
+
+00001156 <L0^A>:
+    1156:	a8 cf       	rjmp	.-176    	; 0x10a8 <.L116>
+    1158:	dc cf       	rjmp	.-72     	; 0x1112 <.L128>
+
+0000115a <RTC_APP_init>:
+    115a:	cf 93       	push	r28
+    115c:	df 93       	push	r29
+    115e:	cd b7       	in	r28, 0x3d	; 61
+    1160:	de b7       	in	r29, 0x3e	; 62
+    1162:	29 97       	sbiw	r28, 0x09	; 9
+    1164:	0f b6       	in	r0, 0x3f	; 63
+    1166:	f8 94       	cli
+    1168:	de bf       	out	0x3e, r29	; 62
+    116a:	0f be       	out	0x3f, r0	; 63
+    116c:	cd bf       	out	0x3d, r28	; 61
+
+0000116e <.LM308>:
+    116e:	19 86       	std	Y+9, r1	; 0x09
+
+00001170 <.LM309>:
+    1170:	0e 94 ff 03 	call	0x7fe	; 0x7fe <LCD_init>
+
+00001174 <.LM310>:
+    1174:	0e 94 5c 04 	call	0x8b8	; 0x8b8 <Keypad_init>
+
+00001178 <.LM311>:
+    1178:	0e 94 c6 04 	call	0x98c	; 0x98c <Buzzer_init>
+
+0000117c <.LM312>:
+    117c:	0e 94 05 02 	call	0x40a	; 0x40a <Ds3231_init>
+
+00001180 <.LM313>:
+    1180:	0e 94 f0 00 	call	0x1e0	; 0x1e0 <Timer0_init1ms>
+
+00001184 <.LM314>:
+    1184:	88 e0       	ldi	r24, 0x08	; 8
+    1186:	80 93 82 00 	sts	0x0082, r24	; 0x800082 <g_currentTime+0x5>
+
+0000118a <.LM315>:
+    118a:	99 e0       	ldi	r25, 0x09	; 9
+    118c:	90 93 81 00 	sts	0x0081, r25	; 0x800081 <g_currentTime+0x4>
+
+00001190 <.LM316>:
+    1190:	2a ee       	ldi	r18, 0xEA	; 234
+    1192:	37 e0       	ldi	r19, 0x07	; 7
+    1194:	30 93 84 00 	sts	0x0084, r19	; 0x800084 <g_currentTime+0x7>
+    1198:	20 93 83 00 	sts	0x0083, r18	; 0x800083 <g_currentTime+0x6>
+
+0000119c <.LM317>:
+    119c:	80 93 7f 00 	sts	0x007F, r24	; 0x80007f <g_currentTime+0x2>
+
+000011a0 <.LM318>:
+    11a0:	8f e2       	ldi	r24, 0x2F	; 47
+    11a2:	80 93 7e 00 	sts	0x007E, r24	; 0x80007e <g_currentTime+0x1>
+
+000011a6 <.LM319>:
+    11a6:	80 e3       	ldi	r24, 0x30	; 48
+    11a8:	80 93 7d 00 	sts	0x007D, r24	; 0x80007d <g_currentTime>
+
+000011ac <.LM320>:
+    11ac:	49 e0       	ldi	r20, 0x09	; 9
+    11ae:	68 e0       	ldi	r22, 0x08	; 8
+    11b0:	8a ee       	ldi	r24, 0xEA	; 234
+    11b2:	97 e0       	ldi	r25, 0x07	; 7
+    11b4:	0e 94 f9 04 	call	0x9f2	; 0x9f2 <App_dayOfWeek>
+
+000011b8 <.LM321>:
+    11b8:	80 93 80 00 	sts	0x0080, r24	; 0x800080 <g_currentTime+0x3>
+
+000011bc <.LM322>:
+    11bc:	ce 01       	movw	r24, r28
+    11be:	09 96       	adiw	r24, 0x09	; 9
+    11c0:	0e 94 05 03 	call	0x60a	; 0x60a <Ds3231_isOscillatorStopped>
+
+000011c4 <.LM323>:
+    11c4:	88 23       	and	r24, r24
+    11c6:	49 f0       	breq	.+18     	; 0x11da <.L130>
+
+000011c8 <.LM324>:
+    11c8:	89 85       	ldd	r24, Y+9	; 0x09
+    11ca:	88 23       	and	r24, r24
+    11cc:	31 f0       	breq	.+12     	; 0x11da <.L130>
+
+000011ce <.LM325>:
+    11ce:	8d e7       	ldi	r24, 0x7D	; 125
+    11d0:	90 e0       	ldi	r25, 0x00	; 0
+    11d2:	0e 94 92 02 	call	0x524	; 0x524 <Ds3231_setDateTime>
+
+000011d6 <.LM326>:
+    11d6:	0e 94 35 03 	call	0x66a	; 0x66a <Ds3231_clearOscillatorStop>
+
+000011da <.L130>:
+    11da:	ce 01       	movw	r24, r28
+    11dc:	01 96       	adiw	r24, 0x01	; 1
+    11de:	0e 94 0b 02 	call	0x416	; 0x416 <Ds3231_getDateTime>
+
+000011e2 <.LM328>:
+    11e2:	88 23       	and	r24, r24
+    11e4:	79 f0       	breq	.+30     	; 0x1204 <.L131>
+
+000011e6 <.LM329>:
+    11e6:	ce 01       	movw	r24, r28
+    11e8:	01 96       	adiw	r24, 0x01	; 1
+    11ea:	0e 94 12 06 	call	0xc24	; 0xc24 <App_isValidDateTime>
+
+000011ee <.LM330>:
+    11ee:	88 23       	and	r24, r24
+    11f0:	49 f0       	breq	.+18     	; 0x1204 <.L131>
+
+000011f2 <.LM331>:
+    11f2:	88 e0       	ldi	r24, 0x08	; 8
+    11f4:	fe 01       	movw	r30, r28
+    11f6:	31 96       	adiw	r30, 0x01	; 1
+    11f8:	ad e7       	ldi	r26, 0x7D	; 125
+    11fa:	b0 e0       	ldi	r27, 0x00	; 0
+
+000011fc <.L0^B1>:
+    11fc:	01 90       	ld	r0, Z+
+    11fe:	0d 92       	st	X+, r0
+    1200:	8a 95       	dec	r24
+    1202:	e1 f7       	brne	.-8      	; 0x11fc <.L0^B1>
+
+00001204 <.L131>:
+    1204:	88 e0       	ldi	r24, 0x08	; 8
+    1206:	ed e7       	ldi	r30, 0x7D	; 125
+    1208:	f0 e0       	ldi	r31, 0x00	; 0
+    120a:	a5 e7       	ldi	r26, 0x75	; 117
+    120c:	b0 e0       	ldi	r27, 0x00	; 0
+
+0000120e <.L0^B2>:
+    120e:	01 90       	ld	r0, Z+
+    1210:	0d 92       	st	X+, r0
+    1212:	8a 95       	dec	r24
+    1214:	e1 f7       	brne	.-8      	; 0x120e <.L0^B2>
+
+00001216 <.LM333>:
+    1216:	88 e0       	ldi	r24, 0x08	; 8
+    1218:	ed e7       	ldi	r30, 0x7D	; 125
+    121a:	f0 e0       	ldi	r31, 0x00	; 0
+    121c:	ad e6       	ldi	r26, 0x6D	; 109
+    121e:	b0 e0       	ldi	r27, 0x00	; 0
+
+00001220 <.L0^B3>:
+    1220:	01 90       	ld	r0, Z+
+    1222:	0d 92       	st	X+, r0
+    1224:	8a 95       	dec	r24
+    1226:	e1 f7       	brne	.-8      	; 0x1220 <.L0^B3>
+
+00001228 <.LM334>:
+    1228:	80 91 7f 00 	lds	r24, 0x007F	; 0x80007f <g_currentTime+0x2>
+    122c:	90 e0       	ldi	r25, 0x00	; 0
+
+0000122e <.LM335>:
+    122e:	01 96       	adiw	r24, 0x01	; 1
+
+00001230 <.LM336>:
+    1230:	68 e1       	ldi	r22, 0x18	; 24
+    1232:	70 e0       	ldi	r23, 0x00	; 0
+    1234:	0e 94 20 10 	call	0x2040	; 0x2040 <__udivmodhi4>
+
+00001238 <.LM337>:
+    1238:	80 93 6b 00 	sts	0x006B, r24	; 0x80006b <g_alarm>
+
+0000123c <.LM338>:
+    123c:	80 91 7e 00 	lds	r24, 0x007E	; 0x80007e <g_currentTime+0x1>
+    1240:	80 93 6c 00 	sts	0x006C, r24	; 0x80006c <g_alarm+0x1>
+
+00001244 <.LM339>:
+    1244:	10 92 5e 01 	sts	0x015E, r1	; 0x80015e <g_lastRtcReadMs>
+    1248:	10 92 5f 01 	sts	0x015F, r1	; 0x80015f <g_lastRtcReadMs+0x1>
+    124c:	10 92 60 01 	sts	0x0160, r1	; 0x800160 <g_lastRtcReadMs+0x2>
+    1250:	10 92 61 01 	sts	0x0161, r1	; 0x800161 <g_lastRtcReadMs+0x3>
+
+00001254 <.LM340>:
+    1254:	10 92 5a 01 	sts	0x015A, r1	; 0x80015a <g_lastCursorBlinkMs>
+    1258:	10 92 5b 01 	sts	0x015B, r1	; 0x80015b <g_lastCursorBlinkMs+0x1>
+    125c:	10 92 5c 01 	sts	0x015C, r1	; 0x80015c <g_lastCursorBlinkMs+0x2>
+    1260:	10 92 5d 01 	sts	0x015D, r1	; 0x80015d <g_lastCursorBlinkMs+0x3>
+
+00001264 <.LM341>:
+    1264:	10 92 73 01 	sts	0x0173, r1	; 0x800173 <g_buzzerSource>
+
+00001268 <.LM342>:
+    1268:	10 92 62 01 	sts	0x0162, r1	; 0x800162 <g_buzzerStopAtMs>
+    126c:	10 92 63 01 	sts	0x0163, r1	; 0x800163 <g_buzzerStopAtMs+0x1>
+    1270:	10 92 64 01 	sts	0x0164, r1	; 0x800164 <g_buzzerStopAtMs+0x2>
+    1274:	10 92 65 01 	sts	0x0165, r1	; 0x800165 <g_buzzerStopAtMs+0x3>
+
+00001278 <.LM343>:
+    1278:	10 92 75 01 	sts	0x0175, r1	; 0x800175 <g_alarmEnabled>
+
+0000127c <.LM344>:
+    127c:	10 92 74 01 	sts	0x0174, r1	; 0x800174 <g_alarmTriggeredToday>
+
+00001280 <.LM345>:
+    1280:	0e 94 cf 04 	call	0x99e	; 0x99e <Buzzer_stop>
+
+00001284 <.LM346>:
+    1284:	81 e0       	ldi	r24, 0x01	; 1
+    1286:	80 93 61 00 	sts	0x0061, r24	; 0x800061 <g_screenDirty>
+
+0000128a <.LM347>:
+    128a:	0e 94 11 07 	call	0xe22	; 0xe22 <App_showCurrentScreen>
+
+0000128e <.LM348>:
+    128e:	29 96       	adiw	r28, 0x09	; 9
+    1290:	0f b6       	in	r0, 0x3f	; 63
+    1292:	f8 94       	cli
+    1294:	de bf       	out	0x3e, r29	; 62
+    1296:	0f be       	out	0x3f, r0	; 63
+    1298:	cd bf       	out	0x3d, r28	; 61
+    129a:	df 91       	pop	r29
+    129c:	cf 91       	pop	r28
+    129e:	08 95       	ret
+
+000012a0 <RTC_APP_task>:
+    12a0:	8f 92       	push	r8
+    12a2:	9f 92       	push	r9
+    12a4:	af 92       	push	r10
+    12a6:	bf 92       	push	r11
+    12a8:	cf 92       	push	r12
+    12aa:	df 92       	push	r13
+    12ac:	ef 92       	push	r14
+    12ae:	ff 92       	push	r15
+    12b0:	0f 93       	push	r16
+    12b2:	1f 93       	push	r17
+    12b4:	cf 93       	push	r28
+    12b6:	df 93       	push	r29
+    12b8:	cd b7       	in	r28, 0x3d	; 61
+    12ba:	de b7       	in	r29, 0x3e	; 62
+    12bc:	64 97       	sbiw	r28, 0x14	; 20
+    12be:	0f b6       	in	r0, 0x3f	; 63
+    12c0:	f8 94       	cli
+    12c2:	de bf       	out	0x3e, r29	; 62
+    12c4:	0f be       	out	0x3f, r0	; 63
+    12c6:	cd bf       	out	0x3d, r28	; 61
+
+000012c8 <.LM350>:
+    12c8:	0e 94 03 01 	call	0x206	; 0x206 <Timer0_getMillis>
+    12cc:	6b 01       	movw	r12, r22
+    12ce:	7c 01       	movw	r14, r24
+
+000012d0 <.LM351>:
+    12d0:	0e 94 64 04 	call	0x8c8	; 0x8c8 <Keypad_getKey>
+    12d4:	18 2f       	mov	r17, r24
+
+000012d6 <.LM352>:
+    12d6:	80 91 58 01 	lds	r24, 0x0158	; 0x800158 <g_inputError>
+    12da:	88 23       	and	r24, r24
+    12dc:	d1 f0       	breq	.+52     	; 0x1312 <.L145>
+
+000012de <.LM353>:
+    12de:	80 91 54 01 	lds	r24, 0x0154	; 0x800154 <g_inputErrorStartedAtMs>
+    12e2:	90 91 55 01 	lds	r25, 0x0155	; 0x800155 <g_inputErrorStartedAtMs+0x1>
+    12e6:	a0 91 56 01 	lds	r26, 0x0156	; 0x800156 <g_inputErrorStartedAtMs+0x2>
+    12ea:	b0 91 57 01 	lds	r27, 0x0157	; 0x800157 <g_inputErrorStartedAtMs+0x3>
+    12ee:	a7 01       	movw	r20, r14
+    12f0:	96 01       	movw	r18, r12
+    12f2:	28 1b       	sub	r18, r24
+    12f4:	39 0b       	sbc	r19, r25
+    12f6:	4a 0b       	sbc	r20, r26
+    12f8:	5b 0b       	sbc	r21, r27
+    12fa:	da 01       	movw	r26, r20
+    12fc:	c9 01       	movw	r24, r18
+
+000012fe <.LM354>:
+    12fe:	80 3d       	cpi	r24, 0xD0	; 208
+    1300:	97 40       	sbci	r25, 0x07	; 7
+    1302:	a1 05       	cpc	r26, r1
+    1304:	b1 05       	cpc	r27, r1
+    1306:	28 f0       	brcs	.+10     	; 0x1312 <.L145>
+
+00001308 <.LM355>:
+    1308:	10 92 58 01 	sts	0x0158, r1	; 0x800158 <g_inputError>
+
+0000130c <.LM356>:
+    130c:	81 e0       	ldi	r24, 0x01	; 1
+    130e:	80 93 61 00 	sts	0x0061, r24	; 0x800061 <g_screenDirty>
+
+00001312 <.L145>:
+    1312:	80 91 66 01 	lds	r24, 0x0166	; 0x800166 <g_countdownRunning>
+    1316:	88 23       	and	r24, r24
+    1318:	09 f4       	brne	.+2      	; 0x131c <.LM358>
+
+0000131a <L0^A>:
+    131a:	aa c0       	rjmp	.+340    	; 0x1470 <.L146>
+
+0000131c <.LM358>:
+    131c:	80 91 68 01 	lds	r24, 0x0168	; 0x800168 <g_countdownBaseMs>
+    1320:	90 91 69 01 	lds	r25, 0x0169	; 0x800169 <g_countdownBaseMs+0x1>
+    1324:	a0 91 6a 01 	lds	r26, 0x016A	; 0x80016a <g_countdownBaseMs+0x2>
+    1328:	b0 91 6b 01 	lds	r27, 0x016B	; 0x80016b <g_countdownBaseMs+0x3>
+    132c:	a7 01       	movw	r20, r14
+    132e:	96 01       	movw	r18, r12
+    1330:	28 1b       	sub	r18, r24
+    1332:	39 0b       	sbc	r19, r25
+    1334:	4a 0b       	sbc	r20, r26
+    1336:	5b 0b       	sbc	r21, r27
+    1338:	29 87       	std	Y+9, r18	; 0x09
+    133a:	3a 87       	std	Y+10, r19	; 0x0a
+    133c:	4b 87       	std	Y+11, r20	; 0x0b
+    133e:	5c 87       	std	Y+12, r21	; 0x0c
+
+00001340 <.LM359>:
+    1340:	28 3e       	cpi	r18, 0xE8	; 232
+    1342:	33 40       	sbci	r19, 0x03	; 3
+    1344:	41 05       	cpc	r20, r1
+    1346:	51 05       	cpc	r21, r1
+    1348:	08 f4       	brcc	.+2      	; 0x134c <.LM360>
+
+0000134a <L0^A>:
+    134a:	92 c0       	rjmp	.+292    	; 0x1470 <.L146>
+
+0000134c <.LM360>:
+    134c:	20 91 66 00 	lds	r18, 0x0066	; 0x800066 <g_countdownPreset>
+
+00001350 <.LM361>:
+    1350:	30 e0       	ldi	r19, 0x00	; 0
+    1352:	a0 e1       	ldi	r26, 0x10	; 16
+    1354:	be e0       	ldi	r27, 0x0E	; 14
+    1356:	0e 94 5c 10 	call	0x20b8	; 0x20b8 <__umulhisi3>
+    135a:	6d 87       	std	Y+13, r22	; 0x0d
+    135c:	7e 87       	std	Y+14, r23	; 0x0e
+    135e:	8f 87       	std	Y+15, r24	; 0x0f
+    1360:	98 8b       	std	Y+16, r25	; 0x10
+
+00001362 <.LM362>:
+    1362:	20 91 67 00 	lds	r18, 0x0067	; 0x800067 <g_countdownPreset+0x1>
+    1366:	30 e0       	ldi	r19, 0x00	; 0
+    1368:	ac e3       	ldi	r26, 0x3C	; 60
+    136a:	b0 e0       	ldi	r27, 0x00	; 0
+    136c:	0e 94 5c 10 	call	0x20b8	; 0x20b8 <__umulhisi3>
+
+00001370 <.LM363>:
+    1370:	8d 84       	ldd	r8, Y+13	; 0x0d
+    1372:	9e 84       	ldd	r9, Y+14	; 0x0e
+    1374:	af 84       	ldd	r10, Y+15	; 0x0f
+    1376:	b8 88       	ldd	r11, Y+16	; 0x10
+    1378:	86 0e       	add	r8, r22
+    137a:	97 1e       	adc	r9, r23
+    137c:	a8 1e       	adc	r10, r24
+    137e:	b9 1e       	adc	r11, r25
+
+00001380 <.LM364>:
+    1380:	80 91 68 00 	lds	r24, 0x0068	; 0x800068 <g_countdownPreset+0x2>
+
+00001384 <.LM365>:
+    1384:	88 0e       	add	r8, r24
+    1386:	91 1c       	adc	r9, r1
+    1388:	a1 1c       	adc	r10, r1
+    138a:	b1 1c       	adc	r11, r1
+
+0000138c <.LM366>:
+    138c:	69 85       	ldd	r22, Y+9	; 0x09
+    138e:	7a 85       	ldd	r23, Y+10	; 0x0a
+    1390:	8b 85       	ldd	r24, Y+11	; 0x0b
+    1392:	9c 85       	ldd	r25, Y+12	; 0x0c
+    1394:	28 ee       	ldi	r18, 0xE8	; 232
+    1396:	33 e0       	ldi	r19, 0x03	; 3
+    1398:	40 e0       	ldi	r20, 0x00	; 0
+    139a:	50 e0       	ldi	r21, 0x00	; 0
+    139c:	0e 94 34 10 	call	0x2068	; 0x2068 <__udivmodsi4>
+
+000013a0 <.LM367>:
+    13a0:	28 15       	cp	r18, r8
+    13a2:	39 05       	cpc	r19, r9
+    13a4:	4a 05       	cpc	r20, r10
+    13a6:	5b 05       	cpc	r21, r11
+    13a8:	08 f0       	brcs	.+2      	; 0x13ac <L0^A+0x2>
+
+000013aa <L0^A>:
+    13aa:	c0 c1       	rjmp	.+896    	; 0x172c <.L298>
+    13ac:	d5 01       	movw	r26, r10
+    13ae:	c4 01       	movw	r24, r8
+    13b0:	82 1b       	sub	r24, r18
+    13b2:	93 0b       	sbc	r25, r19
+    13b4:	a4 0b       	sbc	r26, r20
+    13b6:	b5 0b       	sbc	r27, r21
+    13b8:	8d 87       	std	Y+13, r24	; 0x0d
+    13ba:	9e 87       	std	Y+14, r25	; 0x0e
+    13bc:	af 87       	std	Y+15, r26	; 0x0f
+    13be:	b8 8b       	std	Y+16, r27	; 0x10
+
+000013c0 <.L147>:
+    13c0:	6d 85       	ldd	r22, Y+13	; 0x0d
+    13c2:	7e 85       	ldd	r23, Y+14	; 0x0e
+    13c4:	8f 85       	ldd	r24, Y+15	; 0x0f
+    13c6:	98 89       	ldd	r25, Y+16	; 0x10
+    13c8:	20 e1       	ldi	r18, 0x10	; 16
+    13ca:	3e e0       	ldi	r19, 0x0E	; 14
+    13cc:	40 e0       	ldi	r20, 0x00	; 0
+    13ce:	50 e0       	ldi	r21, 0x00	; 0
+    13d0:	0e 94 34 10 	call	0x2068	; 0x2068 <__udivmodsi4>
+    13d4:	69 8b       	std	Y+17, r22	; 0x11
+    13d6:	7a 8b       	std	Y+18, r23	; 0x12
+    13d8:	8b 8b       	std	Y+19, r24	; 0x13
+    13da:	9c 8b       	std	Y+20, r25	; 0x14
+
+000013dc <.LM369>:
+    13dc:	20 93 66 00 	sts	0x0066, r18	; 0x800066 <g_countdownPreset>
+
+000013e0 <.LM370>:
+    13e0:	2c e3       	ldi	r18, 0x3C	; 60
+    13e2:	30 e0       	ldi	r19, 0x00	; 0
+    13e4:	40 e0       	ldi	r20, 0x00	; 0
+    13e6:	50 e0       	ldi	r21, 0x00	; 0
+    13e8:	0e 94 34 10 	call	0x2068	; 0x2068 <__udivmodsi4>
+
+000013ec <.LM371>:
+    13ec:	20 93 67 00 	sts	0x0067, r18	; 0x800067 <g_countdownPreset+0x1>
+
+000013f0 <.LM372>:
+    13f0:	60 93 68 00 	sts	0x0068, r22	; 0x800068 <g_countdownPreset+0x2>
+
+000013f4 <.LM373>:
+    13f4:	69 85       	ldd	r22, Y+9	; 0x09
+    13f6:	7a 85       	ldd	r23, Y+10	; 0x0a
+    13f8:	8b 85       	ldd	r24, Y+11	; 0x0b
+    13fa:	9c 85       	ldd	r25, Y+12	; 0x0c
+    13fc:	28 ee       	ldi	r18, 0xE8	; 232
+    13fe:	33 e0       	ldi	r19, 0x03	; 3
+    1400:	40 e0       	ldi	r20, 0x00	; 0
+    1402:	50 e0       	ldi	r21, 0x00	; 0
+    1404:	0e 94 34 10 	call	0x2068	; 0x2068 <__udivmodsi4>
+    1408:	9b 01       	movw	r18, r22
+    140a:	ac 01       	movw	r20, r24
+
+0000140c <.LM374>:
+    140c:	d7 01       	movw	r26, r14
+    140e:	c6 01       	movw	r24, r12
+    1410:	82 1b       	sub	r24, r18
+    1412:	93 0b       	sbc	r25, r19
+    1414:	a4 0b       	sbc	r26, r20
+    1416:	b5 0b       	sbc	r27, r21
+
+00001418 <.LM375>:
+    1418:	80 93 68 01 	sts	0x0168, r24	; 0x800168 <g_countdownBaseMs>
+    141c:	90 93 69 01 	sts	0x0169, r25	; 0x800169 <g_countdownBaseMs+0x1>
+    1420:	a0 93 6a 01 	sts	0x016A, r26	; 0x80016a <g_countdownBaseMs+0x2>
+    1424:	b0 93 6b 01 	sts	0x016B, r27	; 0x80016b <g_countdownBaseMs+0x3>
+
+00001428 <.LM376>:
+    1428:	8d 85       	ldd	r24, Y+13	; 0x0d
+    142a:	9e 85       	ldd	r25, Y+14	; 0x0e
+    142c:	af 85       	ldd	r26, Y+15	; 0x0f
+    142e:	b8 89       	ldd	r27, Y+16	; 0x10
+    1430:	89 2b       	or	r24, r25
+    1432:	8a 2b       	or	r24, r26
+    1434:	8b 2b       	or	r24, r27
+    1436:	c9 f4       	brne	.+50     	; 0x146a <.L149>
+
+00001438 <.LM377>:
+    1438:	10 92 66 01 	sts	0x0166, r1	; 0x800166 <g_countdownRunning>
+
+0000143c <.LM378>:
+    143c:	80 91 73 01 	lds	r24, 0x0173	; 0x800173 <g_buzzerSource>
+    1440:	81 11       	cpse	r24, r1
+    1442:	13 c0       	rjmp	.+38     	; 0x146a <.L149>
+
+00001444 <.LM379>:
+    1444:	82 e0       	ldi	r24, 0x02	; 2
+    1446:	80 93 73 01 	sts	0x0173, r24	; 0x800173 <g_buzzerSource>
+
+0000144a <.LM380>:
+    144a:	d7 01       	movw	r26, r14
+    144c:	c6 01       	movw	r24, r12
+    144e:	80 53       	subi	r24, 0x30	; 48
+    1450:	98 4f       	sbci	r25, 0xF8	; 248
+    1452:	af 4f       	sbci	r26, 0xFF	; 255
+    1454:	bf 4f       	sbci	r27, 0xFF	; 255
+
+00001456 <.LM381>:
+    1456:	80 93 62 01 	sts	0x0162, r24	; 0x800162 <g_buzzerStopAtMs>
+    145a:	90 93 63 01 	sts	0x0163, r25	; 0x800163 <g_buzzerStopAtMs+0x1>
+    145e:	a0 93 64 01 	sts	0x0164, r26	; 0x800164 <g_buzzerStopAtMs+0x2>
+    1462:	b0 93 65 01 	sts	0x0165, r27	; 0x800165 <g_buzzerStopAtMs+0x3>
+
+00001466 <.LM382>:
+    1466:	0e 94 c9 04 	call	0x992	; 0x992 <Buzzer_start>
+
+0000146a <.L149>:
+    146a:	81 e0       	ldi	r24, 0x01	; 1
+    146c:	80 93 61 00 	sts	0x0061, r24	; 0x800061 <g_screenDirty>
+
+00001470 <.L146>:
+    1470:	80 91 7b 01 	lds	r24, 0x017B	; 0x80017b <g_mode>
+    1474:	84 50       	subi	r24, 0x04	; 4
+
+00001476 <.LM385>:
+    1476:	84 30       	cpi	r24, 0x04	; 4
+    1478:	28 f5       	brcc	.+74     	; 0x14c4 <.L151>
+
+0000147a <.LM386>:
+    147a:	80 91 5a 01 	lds	r24, 0x015A	; 0x80015a <g_lastCursorBlinkMs>
+    147e:	90 91 5b 01 	lds	r25, 0x015B	; 0x80015b <g_lastCursorBlinkMs+0x1>
+    1482:	a0 91 5c 01 	lds	r26, 0x015C	; 0x80015c <g_lastCursorBlinkMs+0x2>
+    1486:	b0 91 5d 01 	lds	r27, 0x015D	; 0x80015d <g_lastCursorBlinkMs+0x3>
+    148a:	a7 01       	movw	r20, r14
+    148c:	96 01       	movw	r18, r12
+    148e:	28 1b       	sub	r18, r24
+    1490:	39 0b       	sbc	r19, r25
+    1492:	4a 0b       	sbc	r20, r26
+    1494:	5b 0b       	sbc	r21, r27
+    1496:	da 01       	movw	r26, r20
+    1498:	c9 01       	movw	r24, r18
+
+0000149a <.LM387>:
+    149a:	84 3f       	cpi	r24, 0xF4	; 244
+    149c:	91 40       	sbci	r25, 0x01	; 1
+    149e:	a1 05       	cpc	r26, r1
+    14a0:	b1 05       	cpc	r27, r1
+    14a2:	80 f0       	brcs	.+32     	; 0x14c4 <.L151>
+
+000014a4 <.LM388>:
+    14a4:	c0 92 5a 01 	sts	0x015A, r12	; 0x80015a <g_lastCursorBlinkMs>
+    14a8:	d0 92 5b 01 	sts	0x015B, r13	; 0x80015b <g_lastCursorBlinkMs+0x1>
+    14ac:	e0 92 5c 01 	sts	0x015C, r14	; 0x80015c <g_lastCursorBlinkMs+0x2>
+    14b0:	f0 92 5d 01 	sts	0x015D, r15	; 0x80015d <g_lastCursorBlinkMs+0x3>
+
+000014b4 <.LM389>:
+    14b4:	80 91 60 00 	lds	r24, 0x0060	; 0x800060 <g_cursorVisible>
+    14b8:	91 e0       	ldi	r25, 0x01	; 1
+    14ba:	89 27       	eor	r24, r25
+    14bc:	80 93 60 00 	sts	0x0060, r24	; 0x800060 <g_cursorVisible>
+
+000014c0 <.LM390>:
+    14c0:	90 93 61 00 	sts	0x0061, r25	; 0x800061 <g_screenDirty>
+
+000014c4 <.L151>:
+    14c4:	80 91 5e 01 	lds	r24, 0x015E	; 0x80015e <g_lastRtcReadMs>
+    14c8:	90 91 5f 01 	lds	r25, 0x015F	; 0x80015f <g_lastRtcReadMs+0x1>
+    14cc:	a0 91 60 01 	lds	r26, 0x0160	; 0x800160 <g_lastRtcReadMs+0x2>
+    14d0:	b0 91 61 01 	lds	r27, 0x0161	; 0x800161 <g_lastRtcReadMs+0x3>
+    14d4:	a7 01       	movw	r20, r14
+    14d6:	96 01       	movw	r18, r12
+    14d8:	28 1b       	sub	r18, r24
+    14da:	39 0b       	sbc	r19, r25
+    14dc:	4a 0b       	sbc	r20, r26
+    14de:	5b 0b       	sbc	r21, r27
+    14e0:	da 01       	movw	r26, r20
+    14e2:	c9 01       	movw	r24, r18
+
+000014e4 <.LM392>:
+    14e4:	88 3e       	cpi	r24, 0xE8	; 232
+    14e6:	93 40       	sbci	r25, 0x03	; 3
+    14e8:	a1 05       	cpc	r26, r1
+    14ea:	b1 05       	cpc	r27, r1
+    14ec:	08 f4       	brcc	.+2      	; 0x14f0 <.LBB266>
+
+000014ee <L0^A>:
+    14ee:	55 c0       	rjmp	.+170    	; 0x159a <.L152>
+
+000014f0 <.LBB266>:
+    14f0:	c0 92 5e 01 	sts	0x015E, r12	; 0x80015e <g_lastRtcReadMs>
+    14f4:	d0 92 5f 01 	sts	0x015F, r13	; 0x80015f <g_lastRtcReadMs+0x1>
+    14f8:	e0 92 60 01 	sts	0x0160, r14	; 0x800160 <g_lastRtcReadMs+0x2>
+    14fc:	f0 92 61 01 	sts	0x0161, r15	; 0x800161 <g_lastRtcReadMs+0x3>
+
+00001500 <.LM394>:
+    1500:	ce 01       	movw	r24, r28
+    1502:	01 96       	adiw	r24, 0x01	; 1
+    1504:	0e 94 0b 02 	call	0x416	; 0x416 <Ds3231_getDateTime>
+
+00001508 <.LM395>:
+    1508:	88 23       	and	r24, r24
+    150a:	09 f4       	brne	.+2      	; 0x150e <.LM396>
+
+0000150c <L0^A>:
+    150c:	46 c0       	rjmp	.+140    	; 0x159a <.L152>
+
+0000150e <.LM396>:
+    150e:	ce 01       	movw	r24, r28
+    1510:	01 96       	adiw	r24, 0x01	; 1
+    1512:	0e 94 12 06 	call	0xc24	; 0xc24 <App_isValidDateTime>
+
+00001516 <.LM397>:
+    1516:	88 23       	and	r24, r24
+    1518:	09 f4       	brne	.+2      	; 0x151c <L0^A+0x2>
+
+0000151a <L0^A>:
+    151a:	3f c0       	rjmp	.+126    	; 0x159a <.L152>
+    151c:	90 91 73 01 	lds	r25, 0x0173	; 0x800173 <g_buzzerSource>
+
+00001520 <.LM398>:
+    1520:	88 e0       	ldi	r24, 0x08	; 8
+    1522:	fe 01       	movw	r30, r28
+    1524:	31 96       	adiw	r30, 0x01	; 1
+    1526:	ad e7       	ldi	r26, 0x7D	; 125
+    1528:	b0 e0       	ldi	r27, 0x00	; 0
+
+0000152a <.L0^B4>:
+    152a:	01 90       	ld	r0, Z+
+    152c:	0d 92       	st	X+, r0
+    152e:	8a 95       	dec	r24
+    1530:	e1 f7       	brne	.-8      	; 0x152a <.L0^B4>
+
+00001532 <.LM399>:
+    1532:	80 91 75 01 	lds	r24, 0x0175	; 0x800175 <g_alarmEnabled>
+    1536:	88 23       	and	r24, r24
+    1538:	69 f1       	breq	.+90     	; 0x1594 <.L154>
+
+0000153a <.LM400>:
+    153a:	91 11       	cpse	r25, r1
+    153c:	2b c0       	rjmp	.+86     	; 0x1594 <.L154>
+
+0000153e <.LM401>:
+    153e:	90 91 7f 00 	lds	r25, 0x007F	; 0x80007f <g_currentTime+0x2>
+    1542:	80 91 6b 00 	lds	r24, 0x006B	; 0x80006b <g_alarm>
+    1546:	98 13       	cpse	r25, r24
+    1548:	f6 c0       	rjmp	.+492    	; 0x1736 <.L155>
+
+0000154a <.LM402>:
+    154a:	90 91 7e 00 	lds	r25, 0x007E	; 0x80007e <g_currentTime+0x1>
+    154e:	80 91 6c 00 	lds	r24, 0x006C	; 0x80006c <g_alarm+0x1>
+    1552:	98 13       	cpse	r25, r24
+    1554:	f0 c0       	rjmp	.+480    	; 0x1736 <.L155>
+
+00001556 <.LM403>:
+    1556:	80 91 74 01 	lds	r24, 0x0174	; 0x800174 <g_alarmTriggeredToday>
+    155a:	81 11       	cpse	r24, r1
+    155c:	1b c0       	rjmp	.+54     	; 0x1594 <.L154>
+
+0000155e <.LM404>:
+    155e:	01 e0       	ldi	r16, 0x01	; 1
+    1560:	00 93 73 01 	sts	0x0173, r16	; 0x800173 <g_buzzerSource>
+
+00001564 <.LM405>:
+    1564:	0e 94 03 01 	call	0x206	; 0x206 <Timer0_getMillis>
+    1568:	69 87       	std	Y+9, r22	; 0x09
+    156a:	7a 87       	std	Y+10, r23	; 0x0a
+    156c:	8b 87       	std	Y+11, r24	; 0x0b
+    156e:	9c 87       	std	Y+12, r25	; 0x0c
+
+00001570 <.LM406>:
+    1570:	dc 01       	movw	r26, r24
+    1572:	cb 01       	movw	r24, r22
+    1574:	88 54       	subi	r24, 0x48	; 72
+    1576:	94 4f       	sbci	r25, 0xF4	; 244
+    1578:	af 4f       	sbci	r26, 0xFF	; 255
+    157a:	bf 4f       	sbci	r27, 0xFF	; 255
+
+0000157c <.LM407>:
+    157c:	80 93 62 01 	sts	0x0162, r24	; 0x800162 <g_buzzerStopAtMs>
+    1580:	90 93 63 01 	sts	0x0163, r25	; 0x800163 <g_buzzerStopAtMs+0x1>
+    1584:	a0 93 64 01 	sts	0x0164, r26	; 0x800164 <g_buzzerStopAtMs+0x2>
+    1588:	b0 93 65 01 	sts	0x0165, r27	; 0x800165 <g_buzzerStopAtMs+0x3>
+
+0000158c <.LM408>:
+    158c:	0e 94 c9 04 	call	0x992	; 0x992 <Buzzer_start>
+
+00001590 <.LM409>:
+    1590:	00 93 74 01 	sts	0x0174, r16	; 0x800174 <g_alarmTriggeredToday>
+
+00001594 <.L154>:
+    1594:	81 e0       	ldi	r24, 0x01	; 1
+    1596:	80 93 61 00 	sts	0x0061, r24	; 0x800061 <g_screenDirty>
+
+0000159a <.L152>:
+    159a:	80 91 67 01 	lds	r24, 0x0167	; 0x800167 <g_stopwatchRunning>
+    159e:	88 23       	and	r24, r24
+    15a0:	09 f4       	brne	.+2      	; 0x15a4 <.LM412>
+
+000015a2 <L0^A>:
+    15a2:	90 c0       	rjmp	.+288    	; 0x16c4 <.L156>
+
+000015a4 <.LM412>:
+    15a4:	80 91 6c 01 	lds	r24, 0x016C	; 0x80016c <g_stopwatchBaseMs>
+    15a8:	90 91 6d 01 	lds	r25, 0x016D	; 0x80016d <g_stopwatchBaseMs+0x1>
+    15ac:	a0 91 6e 01 	lds	r26, 0x016E	; 0x80016e <g_stopwatchBaseMs+0x2>
+    15b0:	b0 91 6f 01 	lds	r27, 0x016F	; 0x80016f <g_stopwatchBaseMs+0x3>
+    15b4:	a7 01       	movw	r20, r14
+    15b6:	96 01       	movw	r18, r12
+    15b8:	28 1b       	sub	r18, r24
+    15ba:	39 0b       	sbc	r19, r25
+    15bc:	4a 0b       	sbc	r20, r26
+    15be:	5b 0b       	sbc	r21, r27
+    15c0:	29 87       	std	Y+9, r18	; 0x09
+    15c2:	3a 87       	std	Y+10, r19	; 0x0a
+    15c4:	4b 87       	std	Y+11, r20	; 0x0b
+    15c6:	5c 87       	std	Y+12, r21	; 0x0c
+
+000015c8 <.LM413>:
+    15c8:	28 3e       	cpi	r18, 0xE8	; 232
+    15ca:	33 40       	sbci	r19, 0x03	; 3
+    15cc:	41 05       	cpc	r20, r1
+    15ce:	51 05       	cpc	r21, r1
+    15d0:	08 f4       	brcc	.+2      	; 0x15d4 <.LBB275>
+
+000015d2 <L0^A>:
+    15d2:	78 c0       	rjmp	.+240    	; 0x16c4 <.L156>
+
+000015d4 <.LBB275>:
+    15d4:	20 91 70 01 	lds	r18, 0x0170	; 0x800170 <g_stopwatch>
+
+000015d8 <.LM415>:
+    15d8:	30 e0       	ldi	r19, 0x00	; 0
+    15da:	a0 e1       	ldi	r26, 0x10	; 16
+    15dc:	be e0       	ldi	r27, 0x0E	; 14
+    15de:	0e 94 5c 10 	call	0x20b8	; 0x20b8 <__umulhisi3>
+    15e2:	6d 87       	std	Y+13, r22	; 0x0d
+    15e4:	7e 87       	std	Y+14, r23	; 0x0e
+    15e6:	8f 87       	std	Y+15, r24	; 0x0f
+    15e8:	98 8b       	std	Y+16, r25	; 0x10
+
+000015ea <.LM416>:
+    15ea:	20 91 71 01 	lds	r18, 0x0171	; 0x800171 <g_stopwatch+0x1>
+    15ee:	30 e0       	ldi	r19, 0x00	; 0
+    15f0:	ac e3       	ldi	r26, 0x3C	; 60
+    15f2:	b0 e0       	ldi	r27, 0x00	; 0
+    15f4:	0e 94 5c 10 	call	0x20b8	; 0x20b8 <__umulhisi3>
+    15f8:	69 8b       	std	Y+17, r22	; 0x11
+    15fa:	7a 8b       	std	Y+18, r23	; 0x12
+    15fc:	8b 8b       	std	Y+19, r24	; 0x13
+    15fe:	9c 8b       	std	Y+20, r25	; 0x14
+
+00001600 <.LM417>:
+    1600:	8d 84       	ldd	r8, Y+13	; 0x0d
+    1602:	9e 84       	ldd	r9, Y+14	; 0x0e
+    1604:	af 84       	ldd	r10, Y+15	; 0x0f
+    1606:	b8 88       	ldd	r11, Y+16	; 0x10
+    1608:	86 0e       	add	r8, r22
+    160a:	97 1e       	adc	r9, r23
+    160c:	a8 1e       	adc	r10, r24
+    160e:	b9 1e       	adc	r11, r25
+
+00001610 <.LM418>:
+    1610:	80 91 72 01 	lds	r24, 0x0172	; 0x800172 <g_stopwatch+0x2>
+
+00001614 <.LM419>:
+    1614:	88 0e       	add	r8, r24
+    1616:	91 1c       	adc	r9, r1
+    1618:	a1 1c       	adc	r10, r1
+    161a:	b1 1c       	adc	r11, r1
+
+0000161c <.LM420>:
+    161c:	69 85       	ldd	r22, Y+9	; 0x09
+    161e:	7a 85       	ldd	r23, Y+10	; 0x0a
+    1620:	8b 85       	ldd	r24, Y+11	; 0x0b
+    1622:	9c 85       	ldd	r25, Y+12	; 0x0c
+    1624:	28 ee       	ldi	r18, 0xE8	; 232
+    1626:	33 e0       	ldi	r19, 0x03	; 3
+    1628:	40 e0       	ldi	r20, 0x00	; 0
+    162a:	50 e0       	ldi	r21, 0x00	; 0
+    162c:	0e 94 34 10 	call	0x2068	; 0x2068 <__udivmodsi4>
+
+00001630 <.LM421>:
+    1630:	d5 01       	movw	r26, r10
+    1632:	c4 01       	movw	r24, r8
+    1634:	82 0f       	add	r24, r18
+    1636:	93 1f       	adc	r25, r19
+    1638:	a4 1f       	adc	r26, r20
+    163a:	b5 1f       	adc	r27, r21
+    163c:	8d 87       	std	Y+13, r24	; 0x0d
+    163e:	9e 87       	std	Y+14, r25	; 0x0e
+    1640:	af 87       	std	Y+15, r26	; 0x0f
+    1642:	b8 8b       	std	Y+16, r27	; 0x10
+
+00001644 <.LM422>:
+    1644:	80 34       	cpi	r24, 0x40	; 64
+    1646:	9e 47       	sbci	r25, 0x7E	; 126
+    1648:	a5 40       	sbci	r26, 0x05	; 5
+    164a:	b1 05       	cpc	r27, r1
+    164c:	20 f0       	brcs	.+8      	; 0x1656 <.L157>
+
+0000164e <.LM423>:
+    164e:	1d 86       	std	Y+13, r1	; 0x0d
+    1650:	1e 86       	std	Y+14, r1	; 0x0e
+    1652:	1f 86       	std	Y+15, r1	; 0x0f
+    1654:	18 8a       	std	Y+16, r1	; 0x10
+
+00001656 <.L157>:
+    1656:	6d 85       	ldd	r22, Y+13	; 0x0d
+    1658:	7e 85       	ldd	r23, Y+14	; 0x0e
+    165a:	8f 85       	ldd	r24, Y+15	; 0x0f
+    165c:	98 89       	ldd	r25, Y+16	; 0x10
+    165e:	20 e1       	ldi	r18, 0x10	; 16
+    1660:	3e e0       	ldi	r19, 0x0E	; 14
+    1662:	40 e0       	ldi	r20, 0x00	; 0
+    1664:	50 e0       	ldi	r21, 0x00	; 0
+    1666:	0e 94 34 10 	call	0x2068	; 0x2068 <__udivmodsi4>
+    166a:	6d 87       	std	Y+13, r22	; 0x0d
+    166c:	7e 87       	std	Y+14, r23	; 0x0e
+    166e:	8f 87       	std	Y+15, r24	; 0x0f
+    1670:	98 8b       	std	Y+16, r25	; 0x10
+
+00001672 <.LM425>:
+    1672:	20 93 70 01 	sts	0x0170, r18	; 0x800170 <g_stopwatch>
+
+00001676 <.LM426>:
+    1676:	2c e3       	ldi	r18, 0x3C	; 60
+    1678:	30 e0       	ldi	r19, 0x00	; 0
+    167a:	40 e0       	ldi	r20, 0x00	; 0
+    167c:	50 e0       	ldi	r21, 0x00	; 0
+    167e:	0e 94 34 10 	call	0x2068	; 0x2068 <__udivmodsi4>
+
+00001682 <.LM427>:
+    1682:	20 93 71 01 	sts	0x0171, r18	; 0x800171 <g_stopwatch+0x1>
+
+00001686 <.LM428>:
+    1686:	60 93 72 01 	sts	0x0172, r22	; 0x800172 <g_stopwatch+0x2>
+
+0000168a <.LM429>:
+    168a:	69 85       	ldd	r22, Y+9	; 0x09
+    168c:	7a 85       	ldd	r23, Y+10	; 0x0a
+    168e:	8b 85       	ldd	r24, Y+11	; 0x0b
+    1690:	9c 85       	ldd	r25, Y+12	; 0x0c
+    1692:	28 ee       	ldi	r18, 0xE8	; 232
+    1694:	33 e0       	ldi	r19, 0x03	; 3
+    1696:	40 e0       	ldi	r20, 0x00	; 0
+    1698:	50 e0       	ldi	r21, 0x00	; 0
+    169a:	0e 94 34 10 	call	0x2068	; 0x2068 <__udivmodsi4>
+    169e:	9b 01       	movw	r18, r22
+    16a0:	ac 01       	movw	r20, r24
+
+000016a2 <.LM430>:
+    16a2:	d7 01       	movw	r26, r14
+    16a4:	c6 01       	movw	r24, r12
+    16a6:	82 1b       	sub	r24, r18
+    16a8:	93 0b       	sbc	r25, r19
+    16aa:	a4 0b       	sbc	r26, r20
+    16ac:	b5 0b       	sbc	r27, r21
+
+000016ae <.LM431>:
+    16ae:	80 93 6c 01 	sts	0x016C, r24	; 0x80016c <g_stopwatchBaseMs>
+    16b2:	90 93 6d 01 	sts	0x016D, r25	; 0x80016d <g_stopwatchBaseMs+0x1>
+    16b6:	a0 93 6e 01 	sts	0x016E, r26	; 0x80016e <g_stopwatchBaseMs+0x2>
+    16ba:	b0 93 6f 01 	sts	0x016F, r27	; 0x80016f <g_stopwatchBaseMs+0x3>
+
+000016be <.LBE274>:
+    16be:	81 e0       	ldi	r24, 0x01	; 1
+    16c0:	80 93 61 00 	sts	0x0061, r24	; 0x800061 <g_screenDirty>
+
+000016c4 <.L156>:
+    16c4:	80 91 73 01 	lds	r24, 0x0173	; 0x800173 <g_buzzerSource>
+    16c8:	88 23       	and	r24, r24
+    16ca:	b1 f0       	breq	.+44     	; 0x16f8 <.L158>
+
+000016cc <.LM434>:
+    16cc:	80 91 62 01 	lds	r24, 0x0162	; 0x800162 <g_buzzerStopAtMs>
+    16d0:	90 91 63 01 	lds	r25, 0x0163	; 0x800163 <g_buzzerStopAtMs+0x1>
+    16d4:	a0 91 64 01 	lds	r26, 0x0164	; 0x800164 <g_buzzerStopAtMs+0x2>
+    16d8:	b0 91 65 01 	lds	r27, 0x0165	; 0x800165 <g_buzzerStopAtMs+0x3>
+
+000016dc <.LM435>:
+    16dc:	00 97       	sbiw	r24, 0x00	; 0
+    16de:	a1 05       	cpc	r26, r1
+    16e0:	b1 05       	cpc	r27, r1
+    16e2:	51 f0       	breq	.+20     	; 0x16f8 <.L158>
+
+000016e4 <.LM436>:
+    16e4:	c8 16       	cp	r12, r24
+    16e6:	d9 06       	cpc	r13, r25
+    16e8:	ea 06       	cpc	r14, r26
+    16ea:	fb 06       	cpc	r15, r27
+    16ec:	28 f0       	brcs	.+10     	; 0x16f8 <.L158>
+
+000016ee <.LM437>:
+    16ee:	0e 94 87 05 	call	0xb0e	; 0xb0e <App_stopBuzzer>
+
+000016f2 <.LM438>:
+    16f2:	81 e0       	ldi	r24, 0x01	; 1
+    16f4:	80 93 61 00 	sts	0x0061, r24	; 0x800061 <g_screenDirty>
+
+000016f8 <.L158>:
+    16f8:	11 23       	and	r17, r17
+    16fa:	09 f4       	brne	.+2      	; 0x16fe <L0^A+0x2>
+
+000016fc <L0^A>:
+    16fc:	53 c1       	rjmp	.+678    	; 0x19a4 <.L167>
+    16fe:	00 91 7b 01 	lds	r16, 0x017B	; 0x80017b <g_mode>
+
+00001702 <.LM440>:
+    1702:	8c ef       	ldi	r24, 0xFC	; 252
+    1704:	80 0f       	add	r24, r16
+
+00001706 <.LM441>:
+    1706:	84 30       	cpi	r24, 0x04	; 4
+    1708:	08 f0       	brcs	.+2      	; 0x170c <.LM442>
+
+0000170a <L0^A>:
+    170a:	e1 c2       	rjmp	.+1474   	; 0x1cce <.L160>
+
+0000170c <.LM442>:
+    170c:	13 32       	cpi	r17, 0x23	; 35
+    170e:	09 f4       	brne	.+2      	; 0x1712 <.LM443>
+
+00001710 <L0^A>:
+    1710:	72 c4       	rjmp	.+2276   	; 0x1ff6 <.L161>
+
+00001712 <.LM443>:
+    1712:	1a 32       	cpi	r17, 0x2A	; 42
+    1714:	a9 f4       	brne	.+42     	; 0x1740 <.L162>
+
+00001716 <.LM444>:
+    1716:	93 e0       	ldi	r25, 0x03	; 3
+    1718:	06 30       	cpi	r16, 0x06	; 6
+    171a:	09 f4       	brne	.+2      	; 0x171e <.L297>
+    171c:	92 e0       	ldi	r25, 0x02	; 2
+
+0000171e <.L297>:
+    171e:	80 91 79 01 	lds	r24, 0x0179	; 0x800179 <g_editField>
+
+00001722 <.LM446>:
+    1722:	81 11       	cpse	r24, r1
+    1724:	0b c0       	rjmp	.+22     	; 0x173c <.L165>
+    1726:	8f ef       	ldi	r24, 0xFF	; 255
+    1728:	89 0f       	add	r24, r25
+    172a:	70 c4       	rjmp	.+2272   	; 0x200c <.L166>
+
+0000172c <.L298>:
+    172c:	1d 86       	std	Y+13, r1	; 0x0d
+    172e:	1e 86       	std	Y+14, r1	; 0x0e
+    1730:	1f 86       	std	Y+15, r1	; 0x0f
+    1732:	18 8a       	std	Y+16, r1	; 0x10
+    1734:	45 ce       	rjmp	.-886    	; 0x13c0 <.L147>
+
+00001736 <.L155>:
+    1736:	10 92 74 01 	sts	0x0174, r1	; 0x800174 <g_alarmTriggeredToday>
+    173a:	2c cf       	rjmp	.-424    	; 0x1594 <.L154>
+
+0000173c <.L165>:
+    173c:	81 50       	subi	r24, 0x01	; 1
+    173e:	66 c4       	rjmp	.+2252   	; 0x200c <.L166>
+
+00001740 <.L162>:
+    1740:	8e eb       	ldi	r24, 0xBE	; 190
+    1742:	81 0f       	add	r24, r17
+
+00001744 <.LM451>:
+    1744:	82 30       	cpi	r24, 0x02	; 2
+    1746:	08 f0       	brcs	.+2      	; 0x174a <.LM452>
+
+00001748 <L0^A>:
+    1748:	f6 c0       	rjmp	.+492    	; 0x1936 <.L168>
+
+0000174a <.LM452>:
+    174a:	10 92 78 01 	sts	0x0178, r1	; 0x800178 <g_numericDigits>
+
+0000174e <.LM453>:
+    174e:	10 92 58 01 	sts	0x0158, r1	; 0x800158 <g_inputError>
+    1752:	90 91 79 01 	lds	r25, 0x0179	; 0x800179 <g_editField>
+
+00001756 <.LM454>:
+    1756:	04 30       	cpi	r16, 0x04	; 4
+    1758:	e9 f5       	brne	.+122    	; 0x17d4 <.L169>
+
+0000175a <.LM455>:
+    175a:	91 11       	cpse	r25, r1
+    175c:	13 c0       	rjmp	.+38     	; 0x1784 <.L170>
+    175e:	80 91 77 00 	lds	r24, 0x0077	; 0x800077 <g_setTime+0x2>
+
+00001762 <.LM456>:
+    1762:	12 34       	cpi	r17, 0x42	; 66
+    1764:	49 f4       	brne	.+18     	; 0x1778 <.L171>
+
+00001766 <.LM457>:
+    1766:	90 e0       	ldi	r25, 0x00	; 0
+
+00001768 <.LM458>:
+    1768:	01 96       	adiw	r24, 0x01	; 1
+
+0000176a <.LM459>:
+    176a:	68 e1       	ldi	r22, 0x18	; 24
+    176c:	70 e0       	ldi	r23, 0x00	; 0
+    176e:	0e 94 20 10 	call	0x2040	; 0x2040 <__udivmodhi4>
+
+00001772 <.L172>:
+    1772:	80 93 77 00 	sts	0x0077, r24	; 0x800077 <g_setTime+0x2>
+    1776:	4e c4       	rjmp	.+2204   	; 0x2014 <.L270>
+
+00001778 <.L171>:
+    1778:	88 23       	and	r24, r24
+    177a:	11 f0       	breq	.+4      	; 0x1780 <.L299>
+    177c:	81 50       	subi	r24, 0x01	; 1
+    177e:	f9 cf       	rjmp	.-14     	; 0x1772 <.L172>
+
+00001780 <.L299>:
+    1780:	87 e1       	ldi	r24, 0x17	; 23
+    1782:	f7 cf       	rjmp	.-18     	; 0x1772 <.L172>
+
+00001784 <.L170>:
+    1784:	91 30       	cpi	r25, 0x01	; 1
+    1786:	99 f4       	brne	.+38     	; 0x17ae <.L174>
+    1788:	80 91 76 00 	lds	r24, 0x0076	; 0x800076 <g_setTime+0x1>
+
+0000178c <.LM462>:
+    178c:	12 34       	cpi	r17, 0x42	; 66
+    178e:	49 f4       	brne	.+18     	; 0x17a2 <.L175>
+
+00001790 <.LM463>:
+    1790:	90 e0       	ldi	r25, 0x00	; 0
+
+00001792 <.LM464>:
+    1792:	01 96       	adiw	r24, 0x01	; 1
+
+00001794 <.LM465>:
+    1794:	6c e3       	ldi	r22, 0x3C	; 60
+    1796:	70 e0       	ldi	r23, 0x00	; 0
+    1798:	0e 94 20 10 	call	0x2040	; 0x2040 <__udivmodhi4>
+
+0000179c <.L176>:
+    179c:	80 93 76 00 	sts	0x0076, r24	; 0x800076 <g_setTime+0x1>
+    17a0:	39 c4       	rjmp	.+2162   	; 0x2014 <.L270>
+
+000017a2 <.L175>:
+    17a2:	88 23       	and	r24, r24
+    17a4:	11 f0       	breq	.+4      	; 0x17aa <.L300>
+    17a6:	81 50       	subi	r24, 0x01	; 1
+    17a8:	f9 cf       	rjmp	.-14     	; 0x179c <.L176>
+
+000017aa <.L300>:
+    17aa:	8b e3       	ldi	r24, 0x3B	; 59
+    17ac:	f7 cf       	rjmp	.-18     	; 0x179c <.L176>
+
+000017ae <.L174>:
+    17ae:	80 91 75 00 	lds	r24, 0x0075	; 0x800075 <g_setTime>
+
+000017b2 <.LM467>:
+    17b2:	12 34       	cpi	r17, 0x42	; 66
+    17b4:	49 f4       	brne	.+18     	; 0x17c8 <.L177>
+
+000017b6 <.LM468>:
+    17b6:	90 e0       	ldi	r25, 0x00	; 0
+
+000017b8 <.LM469>:
+    17b8:	01 96       	adiw	r24, 0x01	; 1
+
+000017ba <.LM470>:
+    17ba:	6c e3       	ldi	r22, 0x3C	; 60
+    17bc:	70 e0       	ldi	r23, 0x00	; 0
+    17be:	0e 94 20 10 	call	0x2040	; 0x2040 <__udivmodhi4>
+
+000017c2 <.L178>:
+    17c2:	80 93 75 00 	sts	0x0075, r24	; 0x800075 <g_setTime>
+    17c6:	26 c4       	rjmp	.+2124   	; 0x2014 <.L270>
+
+000017c8 <.L177>:
+    17c8:	88 23       	and	r24, r24
+    17ca:	11 f0       	breq	.+4      	; 0x17d0 <.L301>
+    17cc:	81 50       	subi	r24, 0x01	; 1
+    17ce:	f9 cf       	rjmp	.-14     	; 0x17c2 <.L178>
+
+000017d0 <.L301>:
+    17d0:	8b e3       	ldi	r24, 0x3B	; 59
+    17d2:	f7 cf       	rjmp	.-18     	; 0x17c2 <.L178>
+
+000017d4 <.L169>:
+    17d4:	05 30       	cpi	r16, 0x05	; 5
+    17d6:	09 f0       	breq	.+2      	; 0x17da <L0^A+0x2>
+
+000017d8 <L0^A>:
+    17d8:	4a c0       	rjmp	.+148    	; 0x186e <.L179>
+    17da:	60 91 73 00 	lds	r22, 0x0073	; 0x800073 <g_setDate+0x6>
+    17de:	70 91 74 00 	lds	r23, 0x0074	; 0x800074 <g_setDate+0x7>
+    17e2:	80 91 72 00 	lds	r24, 0x0072	; 0x800072 <g_setDate+0x5>
+    17e6:	00 91 71 00 	lds	r16, 0x0071	; 0x800071 <g_setDate+0x4>
+
+000017ea <.LM473>:
+    17ea:	91 11       	cpse	r25, r1
+    17ec:	11 c0       	rjmp	.+34     	; 0x1810 <.L180>
+
+000017ee <.LBB295>:
+    17ee:	0e 94 d6 04 	call	0x9ac	; 0x9ac <App_daysInMonth>
+
+000017f2 <.LM475>:
+    17f2:	12 34       	cpi	r17, 0x42	; 66
+    17f4:	39 f4       	brne	.+14     	; 0x1804 <.L181>
+    17f6:	08 17       	cp	r16, r24
+    17f8:	48 f4       	brcc	.+18     	; 0x180c <.L302>
+    17fa:	81 e0       	ldi	r24, 0x01	; 1
+
+000017fc <.L391>:
+    17fc:	80 0f       	add	r24, r16
+
+000017fe <.L395>:
+    17fe:	80 93 71 00 	sts	0x0071, r24	; 0x800071 <g_setDate+0x4>
+    1802:	08 c4       	rjmp	.+2064   	; 0x2014 <.L270>
+
+00001804 <.L181>:
+    1804:	02 30       	cpi	r16, 0x02	; 2
+    1806:	d8 f3       	brcs	.-10     	; 0x17fe <.L395>
+    1808:	8f ef       	ldi	r24, 0xFF	; 255
+    180a:	f8 cf       	rjmp	.-16     	; 0x17fc <.L391>
+
+0000180c <.L302>:
+    180c:	81 e0       	ldi	r24, 0x01	; 1
+    180e:	f7 cf       	rjmp	.-18     	; 0x17fe <.L395>
+
+00001810 <.L180>:
+    1810:	91 30       	cpi	r25, 0x01	; 1
+    1812:	99 f4       	brne	.+38     	; 0x183a <.L183>
+
+00001814 <.LM479>:
+    1814:	12 34       	cpi	r17, 0x42	; 66
+    1816:	61 f4       	brne	.+24     	; 0x1830 <.L184>
+    1818:	8c 30       	cpi	r24, 0x0C	; 12
+    181a:	08 f4       	brcc	.+2      	; 0x181e <.L185>
+
+0000181c <.L392>:
+    181c:	98 0f       	add	r25, r24
+
+0000181e <.L185>:
+    181e:	90 93 72 00 	sts	0x0072, r25	; 0x800072 <g_setDate+0x5>
+
+00001822 <.LM480>:
+    1822:	89 2f       	mov	r24, r25
+
+00001824 <.L419>:
+    1824:	0e 94 d6 04 	call	0x9ac	; 0x9ac <App_daysInMonth>
+
+00001828 <.LM482>:
+    1828:	80 17       	cp	r24, r16
+    182a:	08 f0       	brcs	.+2      	; 0x182e <L0^A+0x2>
+
+0000182c <L0^A>:
+    182c:	f3 c3       	rjmp	.+2022   	; 0x2014 <.L270>
+    182e:	e7 cf       	rjmp	.-50     	; 0x17fe <.L395>
+
+00001830 <.L184>:
+    1830:	9c e0       	ldi	r25, 0x0C	; 12
+    1832:	82 30       	cpi	r24, 0x02	; 2
+    1834:	a0 f3       	brcs	.-24     	; 0x181e <.L185>
+    1836:	9f ef       	ldi	r25, 0xFF	; 255
+    1838:	f1 cf       	rjmp	.-30     	; 0x181c <.L392>
+
+0000183a <.L183>:
+    183a:	12 34       	cpi	r17, 0x42	; 66
+    183c:	59 f4       	brne	.+22     	; 0x1854 <.L187>
+
+0000183e <.LM485>:
+    183e:	63 33       	cpi	r22, 0x33	; 51
+    1840:	38 e0       	ldi	r19, 0x08	; 8
+    1842:	73 07       	cpc	r23, r19
+    1844:	70 f4       	brcc	.+28     	; 0x1862 <.L304>
+    1846:	6f 5f       	subi	r22, 0xFF	; 255
+    1848:	7f 4f       	sbci	r23, 0xFF	; 255
+
+0000184a <.L188>:
+    184a:	70 93 74 00 	sts	0x0074, r23	; 0x800074 <g_setDate+0x7>
+    184e:	60 93 73 00 	sts	0x0073, r22	; 0x800073 <g_setDate+0x6>
+    1852:	e8 cf       	rjmp	.-48     	; 0x1824 <.L419>
+
+00001854 <.L187>:
+    1854:	61 3d       	cpi	r22, 0xD1	; 209
+    1856:	47 e0       	ldi	r20, 0x07	; 7
+    1858:	74 07       	cpc	r23, r20
+    185a:	30 f0       	brcs	.+12     	; 0x1868 <.L305>
+    185c:	61 50       	subi	r22, 0x01	; 1
+    185e:	71 09       	sbc	r23, r1
+    1860:	f4 cf       	rjmp	.-24     	; 0x184a <.L188>
+
+00001862 <.L304>:
+    1862:	60 ed       	ldi	r22, 0xD0	; 208
+    1864:	77 e0       	ldi	r23, 0x07	; 7
+    1866:	f1 cf       	rjmp	.-30     	; 0x184a <.L188>
+
+00001868 <.L305>:
+    1868:	63 e3       	ldi	r22, 0x33	; 51
+    186a:	78 e0       	ldi	r23, 0x08	; 8
+    186c:	ee cf       	rjmp	.-36     	; 0x184a <.L188>
+
+0000186e <.L179>:
+    186e:	06 30       	cpi	r16, 0x06	; 6
+    1870:	41 f5       	brne	.+80     	; 0x18c2 <.L190>
+
+00001872 <.LM491>:
+    1872:	91 11       	cpse	r25, r1
+    1874:	13 c0       	rjmp	.+38     	; 0x189c <.L191>
+    1876:	80 91 69 00 	lds	r24, 0x0069	; 0x800069 <g_alarmEdit>
+
+0000187a <.LM492>:
+    187a:	12 34       	cpi	r17, 0x42	; 66
+    187c:	49 f4       	brne	.+18     	; 0x1890 <.L192>
+
+0000187e <.LM493>:
+    187e:	90 e0       	ldi	r25, 0x00	; 0
+
+00001880 <.LM494>:
+    1880:	01 96       	adiw	r24, 0x01	; 1
+
+00001882 <.LM495>:
+    1882:	68 e1       	ldi	r22, 0x18	; 24
+    1884:	70 e0       	ldi	r23, 0x00	; 0
+    1886:	0e 94 20 10 	call	0x2040	; 0x2040 <__udivmodhi4>
+
+0000188a <.L193>:
+    188a:	80 93 69 00 	sts	0x0069, r24	; 0x800069 <g_alarmEdit>
+    188e:	c2 c3       	rjmp	.+1924   	; 0x2014 <.L270>
+
+00001890 <.L192>:
+    1890:	88 23       	and	r24, r24
+    1892:	11 f0       	breq	.+4      	; 0x1898 <.L306>
+    1894:	81 50       	subi	r24, 0x01	; 1
+    1896:	f9 cf       	rjmp	.-14     	; 0x188a <.L193>
+
+00001898 <.L306>:
+    1898:	87 e1       	ldi	r24, 0x17	; 23
+    189a:	f7 cf       	rjmp	.-18     	; 0x188a <.L193>
+
+0000189c <.L191>:
+    189c:	80 91 6a 00 	lds	r24, 0x006A	; 0x80006a <g_alarmEdit+0x1>
+
+000018a0 <.LM497>:
+    18a0:	12 34       	cpi	r17, 0x42	; 66
+    18a2:	49 f4       	brne	.+18     	; 0x18b6 <.L194>
+
+000018a4 <.LM498>:
+    18a4:	90 e0       	ldi	r25, 0x00	; 0
+
+000018a6 <.LM499>:
+    18a6:	01 96       	adiw	r24, 0x01	; 1
+
+000018a8 <.LM500>:
+    18a8:	6c e3       	ldi	r22, 0x3C	; 60
+    18aa:	70 e0       	ldi	r23, 0x00	; 0
+    18ac:	0e 94 20 10 	call	0x2040	; 0x2040 <__udivmodhi4>
+
+000018b0 <.L195>:
+    18b0:	80 93 6a 00 	sts	0x006A, r24	; 0x80006a <g_alarmEdit+0x1>
+    18b4:	af c3       	rjmp	.+1886   	; 0x2014 <.L270>
+
+000018b6 <.L194>:
+    18b6:	88 23       	and	r24, r24
+    18b8:	11 f0       	breq	.+4      	; 0x18be <.L307>
+    18ba:	81 50       	subi	r24, 0x01	; 1
+    18bc:	f9 cf       	rjmp	.-14     	; 0x18b0 <.L195>
+
+000018be <.L307>:
+    18be:	8b e3       	ldi	r24, 0x3B	; 59
+    18c0:	f7 cf       	rjmp	.-18     	; 0x18b0 <.L195>
+
+000018c2 <.L190>:
+    18c2:	91 11       	cpse	r25, r1
+    18c4:	10 c0       	rjmp	.+32     	; 0x18e6 <.L196>
+    18c6:	80 91 63 00 	lds	r24, 0x0063	; 0x800063 <g_countdownEdit>
+
+000018ca <.LM503>:
+    18ca:	12 34       	cpi	r17, 0x42	; 66
+    18cc:	39 f4       	brne	.+14     	; 0x18dc <.L197>
+    18ce:	83 36       	cpi	r24, 0x63	; 99
+    18d0:	10 f4       	brcc	.+4      	; 0x18d6 <.L198>
+    18d2:	91 e0       	ldi	r25, 0x01	; 1
+
+000018d4 <.L393>:
+    18d4:	98 0f       	add	r25, r24
+
+000018d6 <.L198>:
+    18d6:	90 93 63 00 	sts	0x0063, r25	; 0x800063 <g_countdownEdit>
+    18da:	9c c3       	rjmp	.+1848   	; 0x2014 <.L270>
+
+000018dc <.L197>:
+    18dc:	93 e6       	ldi	r25, 0x63	; 99
+    18de:	88 23       	and	r24, r24
+    18e0:	d1 f3       	breq	.-12     	; 0x18d6 <.L198>
+    18e2:	9f ef       	ldi	r25, 0xFF	; 255
+    18e4:	f7 cf       	rjmp	.-18     	; 0x18d4 <.L393>
+
+000018e6 <.L196>:
+    18e6:	91 30       	cpi	r25, 0x01	; 1
+    18e8:	99 f4       	brne	.+38     	; 0x1910 <.L199>
+    18ea:	80 91 64 00 	lds	r24, 0x0064	; 0x800064 <g_countdownEdit+0x1>
+
+000018ee <.LM505>:
+    18ee:	12 34       	cpi	r17, 0x42	; 66
+    18f0:	49 f4       	brne	.+18     	; 0x1904 <.L200>
+
+000018f2 <.LM506>:
+    18f2:	90 e0       	ldi	r25, 0x00	; 0
+
+000018f4 <.LM507>:
+    18f4:	01 96       	adiw	r24, 0x01	; 1
+
+000018f6 <.LM508>:
+    18f6:	6c e3       	ldi	r22, 0x3C	; 60
+    18f8:	70 e0       	ldi	r23, 0x00	; 0
+    18fa:	0e 94 20 10 	call	0x2040	; 0x2040 <__udivmodhi4>
+
+000018fe <.L201>:
+    18fe:	80 93 64 00 	sts	0x0064, r24	; 0x800064 <g_countdownEdit+0x1>
+    1902:	88 c3       	rjmp	.+1808   	; 0x2014 <.L270>
+
+00001904 <.L200>:
+    1904:	88 23       	and	r24, r24
+    1906:	11 f0       	breq	.+4      	; 0x190c <.L309>
+    1908:	81 50       	subi	r24, 0x01	; 1
+    190a:	f9 cf       	rjmp	.-14     	; 0x18fe <.L201>
+
+0000190c <.L309>:
+    190c:	8b e3       	ldi	r24, 0x3B	; 59
+    190e:	f7 cf       	rjmp	.-18     	; 0x18fe <.L201>
+
+00001910 <.L199>:
+    1910:	80 91 65 00 	lds	r24, 0x0065	; 0x800065 <g_countdownEdit+0x2>
+
+00001914 <.LM510>:
+    1914:	12 34       	cpi	r17, 0x42	; 66
+    1916:	49 f4       	brne	.+18     	; 0x192a <.L202>
+
+00001918 <.LM511>:
+    1918:	90 e0       	ldi	r25, 0x00	; 0
+
+0000191a <.LM512>:
+    191a:	01 96       	adiw	r24, 0x01	; 1
+
+0000191c <.LM513>:
+    191c:	6c e3       	ldi	r22, 0x3C	; 60
+    191e:	70 e0       	ldi	r23, 0x00	; 0
+    1920:	0e 94 20 10 	call	0x2040	; 0x2040 <__udivmodhi4>
+
+00001924 <.L203>:
+    1924:	80 93 65 00 	sts	0x0065, r24	; 0x800065 <g_countdownEdit+0x2>
+    1928:	75 c3       	rjmp	.+1770   	; 0x2014 <.L270>
+
+0000192a <.L202>:
+    192a:	88 23       	and	r24, r24
+    192c:	11 f0       	breq	.+4      	; 0x1932 <.L310>
+    192e:	81 50       	subi	r24, 0x01	; 1
+    1930:	f9 cf       	rjmp	.-14     	; 0x1924 <.L203>
+
+00001932 <.L310>:
+    1932:	8b e3       	ldi	r24, 0x3B	; 59
+    1934:	f7 cf       	rjmp	.-18     	; 0x1924 <.L203>
+
+00001936 <.L168>:
+    1936:	90 ed       	ldi	r25, 0xD0	; 208
+    1938:	91 0f       	add	r25, r17
+    193a:	9a 30       	cpi	r25, 0x0A	; 10
+    193c:	08 f0       	brcs	.+2      	; 0x1940 <L0^A+0x2>
+
+0000193e <L0^A>:
+    193e:	c7 c1       	rjmp	.+910    	; 0x1cce <.L160>
+    1940:	10 91 79 01 	lds	r17, 0x0179	; 0x800179 <g_editField>
+
+00001944 <.LM516>:
+    1944:	05 30       	cpi	r16, 0x05	; 5
+    1946:	19 f4       	brne	.+6      	; 0x194e <.L311>
+    1948:	24 e0       	ldi	r18, 0x04	; 4
+
+0000194a <.LM517>:
+    194a:	12 30       	cpi	r17, 0x02	; 2
+    194c:	09 f0       	breq	.+2      	; 0x1950 <.L204>
+
+0000194e <.L311>:
+    194e:	22 e0       	ldi	r18, 0x02	; 2
+
+00001950 <.L204>:
+    1950:	80 91 78 01 	lds	r24, 0x0178	; 0x800178 <g_numericDigits>
+
+00001954 <.LM520>:
+    1954:	81 11       	cpse	r24, r1
+    1956:	c0 c0       	rjmp	.+384    	; 0x1ad8 <.L205>
+
+00001958 <.LM521>:
+    1958:	04 30       	cpi	r16, 0x04	; 4
+    195a:	09 f0       	breq	.+2      	; 0x195e <.LM522>
+
+0000195c <L0^A>:
+    195c:	5a c0       	rjmp	.+180    	; 0x1a12 <.L206>
+
+0000195e <.LM522>:
+    195e:	11 11       	cpse	r17, r1
+    1960:	42 c0       	rjmp	.+132    	; 0x19e6 <.L207>
+
+00001962 <.LM523>:
+    1962:	40 91 77 00 	lds	r20, 0x0077	; 0x800077 <g_setTime+0x2>
+    1966:	50 e0       	ldi	r21, 0x00	; 0
+    1968:	50 93 77 01 	sts	0x0177, r21	; 0x800177 <g_previousFieldValue+0x1>
+    196c:	40 93 76 01 	sts	0x0176, r20	; 0x800176 <g_previousFieldValue>
+
+00001970 <.L397>:
+    1970:	90 93 77 00 	sts	0x0077, r25	; 0x800077 <g_setTime+0x2>
+
+00001974 <.L208>:
+    1974:	8f 5f       	subi	r24, 0xFF	; 255
+    1976:	80 93 78 01 	sts	0x0178, r24	; 0x800178 <g_numericDigits>
+
+0000197a <.LM526>:
+    197a:	82 17       	cp	r24, r18
+    197c:	08 f4       	brcc	.+2      	; 0x1980 <.LM527>
+
+0000197e <L0^A>:
+    197e:	4a c3       	rjmp	.+1684   	; 0x2014 <.L270>
+
+00001980 <.LM527>:
+    1980:	04 30       	cpi	r16, 0x04	; 4
+    1982:	09 f0       	breq	.+2      	; 0x1986 <.LM528>
+
+00001984 <L0^A>:
+    1984:	2a c1       	rjmp	.+596    	; 0x1bda <.L227>
+
+00001986 <.LM528>:
+    1986:	11 11       	cpse	r17, r1
+    1988:	0e c1       	rjmp	.+540    	; 0x1ba6 <.L228>
+
+0000198a <.LM529>:
+    198a:	80 91 77 00 	lds	r24, 0x0077	; 0x800077 <g_setTime+0x2>
+    198e:	88 31       	cpi	r24, 0x18	; 24
+    1990:	08 f4       	brcc	.+2      	; 0x1994 <.L230>
+
+00001992 <L0^A>:
+    1992:	12 c1       	rjmp	.+548    	; 0x1bb8 <.L229>
+
+00001994 <.L230>:
+    1994:	80 91 76 01 	lds	r24, 0x0176	; 0x800176 <g_previousFieldValue>
+
+00001998 <.LM530>:
+    1998:	11 11       	cpse	r17, r1
+    199a:	7c c1       	rjmp	.+760    	; 0x1c94 <.L248>
+
+0000199c <.LM531>:
+    199c:	80 93 77 00 	sts	0x0077, r24	; 0x800077 <g_setTime+0x2>
+
+000019a0 <.L249>:
+    19a0:	0e 94 ef 05 	call	0xbde	; 0xbde <App_setInputError>
+
+000019a4 <.L167>:
+    19a4:	80 91 7b 01 	lds	r24, 0x017B	; 0x80017b <g_mode>
+
+000019a8 <.LM534>:
+    19a8:	90 91 62 00 	lds	r25, 0x0062	; 0x800062 <g_lastShownMode>
+    19ac:	98 13       	cpse	r25, r24
+    19ae:	04 c0       	rjmp	.+8      	; 0x19b8 <.L291>
+
+000019b0 <.LM535>:
+    19b0:	90 91 61 00 	lds	r25, 0x0061	; 0x800061 <g_screenDirty>
+    19b4:	99 23       	and	r25, r25
+    19b6:	21 f0       	breq	.+8      	; 0x19c0 <.L144>
+
+000019b8 <.L291>:
+    19b8:	80 93 62 00 	sts	0x0062, r24	; 0x800062 <g_lastShownMode>
+
+000019bc <.LM537>:
+    19bc:	0e 94 11 07 	call	0xe22	; 0xe22 <App_showCurrentScreen>
+
+000019c0 <.L144>:
+    19c0:	64 96       	adiw	r28, 0x14	; 20
+    19c2:	0f b6       	in	r0, 0x3f	; 63
+    19c4:	f8 94       	cli
+    19c6:	de bf       	out	0x3e, r29	; 62
+    19c8:	0f be       	out	0x3f, r0	; 63
+    19ca:	cd bf       	out	0x3d, r28	; 61
+    19cc:	df 91       	pop	r29
+    19ce:	cf 91       	pop	r28
+    19d0:	1f 91       	pop	r17
+    19d2:	0f 91       	pop	r16
+    19d4:	ff 90       	pop	r15
+    19d6:	ef 90       	pop	r14
+    19d8:	df 90       	pop	r13
+    19da:	cf 90       	pop	r12
+    19dc:	bf 90       	pop	r11
+    19de:	af 90       	pop	r10
+    19e0:	9f 90       	pop	r9
+    19e2:	8f 90       	pop	r8
+    19e4:	08 95       	ret
+
+000019e6 <.L207>:
+    19e6:	11 30       	cpi	r17, 0x01	; 1
+    19e8:	51 f4       	brne	.+20     	; 0x19fe <.L209>
+
+000019ea <.LM540>:
+    19ea:	40 91 76 00 	lds	r20, 0x0076	; 0x800076 <g_setTime+0x1>
+    19ee:	50 e0       	ldi	r21, 0x00	; 0
+    19f0:	50 93 77 01 	sts	0x0177, r21	; 0x800177 <g_previousFieldValue+0x1>
+    19f4:	40 93 76 01 	sts	0x0176, r20	; 0x800176 <g_previousFieldValue>
+
+000019f8 <.L398>:
+    19f8:	90 93 76 00 	sts	0x0076, r25	; 0x800076 <g_setTime+0x1>
+    19fc:	bb cf       	rjmp	.-138    	; 0x1974 <.L208>
+
+000019fe <.L209>:
+    19fe:	40 91 75 00 	lds	r20, 0x0075	; 0x800075 <g_setTime>
+    1a02:	50 e0       	ldi	r21, 0x00	; 0
+    1a04:	50 93 77 01 	sts	0x0177, r21	; 0x800177 <g_previousFieldValue+0x1>
+    1a08:	40 93 76 01 	sts	0x0176, r20	; 0x800176 <g_previousFieldValue>
+
+00001a0c <.L399>:
+    1a0c:	90 93 75 00 	sts	0x0075, r25	; 0x800075 <g_setTime>
+    1a10:	b1 cf       	rjmp	.-158    	; 0x1974 <.L208>
+
+00001a12 <.L206>:
+    1a12:	05 30       	cpi	r16, 0x05	; 5
+    1a14:	39 f5       	brne	.+78     	; 0x1a64 <.L210>
+
+00001a16 <.LM545>:
+    1a16:	11 11       	cpse	r17, r1
+    1a18:	0a c0       	rjmp	.+20     	; 0x1a2e <.L211>
+
+00001a1a <.LM546>:
+    1a1a:	40 91 71 00 	lds	r20, 0x0071	; 0x800071 <g_setDate+0x4>
+    1a1e:	50 e0       	ldi	r21, 0x00	; 0
+    1a20:	50 93 77 01 	sts	0x0177, r21	; 0x800177 <g_previousFieldValue+0x1>
+    1a24:	40 93 76 01 	sts	0x0176, r20	; 0x800176 <g_previousFieldValue>
+
+00001a28 <.L400>:
+    1a28:	90 93 71 00 	sts	0x0071, r25	; 0x800071 <g_setDate+0x4>
+    1a2c:	a3 cf       	rjmp	.-186    	; 0x1974 <.L208>
+
+00001a2e <.L211>:
+    1a2e:	11 30       	cpi	r17, 0x01	; 1
+    1a30:	51 f4       	brne	.+20     	; 0x1a46 <.L212>
+
+00001a32 <.LM549>:
+    1a32:	40 91 72 00 	lds	r20, 0x0072	; 0x800072 <g_setDate+0x5>
+    1a36:	50 e0       	ldi	r21, 0x00	; 0
+    1a38:	50 93 77 01 	sts	0x0177, r21	; 0x800177 <g_previousFieldValue+0x1>
+    1a3c:	40 93 76 01 	sts	0x0176, r20	; 0x800176 <g_previousFieldValue>
+
+00001a40 <.L401>:
+    1a40:	90 93 72 00 	sts	0x0072, r25	; 0x800072 <g_setDate+0x5>
+    1a44:	97 cf       	rjmp	.-210    	; 0x1974 <.L208>
+
+00001a46 <.L212>:
+    1a46:	40 91 73 00 	lds	r20, 0x0073	; 0x800073 <g_setDate+0x6>
+    1a4a:	50 91 74 00 	lds	r21, 0x0074	; 0x800074 <g_setDate+0x7>
+    1a4e:	50 93 77 01 	sts	0x0177, r21	; 0x800177 <g_previousFieldValue+0x1>
+    1a52:	40 93 76 01 	sts	0x0176, r20	; 0x800176 <g_previousFieldValue>
+
+00001a56 <.LM552>:
+    1a56:	49 2f       	mov	r20, r25
+    1a58:	50 e0       	ldi	r21, 0x00	; 0
+
+00001a5a <.L402>:
+    1a5a:	50 93 74 00 	sts	0x0074, r21	; 0x800074 <g_setDate+0x7>
+    1a5e:	40 93 73 00 	sts	0x0073, r20	; 0x800073 <g_setDate+0x6>
+    1a62:	88 cf       	rjmp	.-240    	; 0x1974 <.L208>
+
+00001a64 <.L210>:
+    1a64:	06 30       	cpi	r16, 0x06	; 6
+    1a66:	b1 f4       	brne	.+44     	; 0x1a94 <.L213>
+
+00001a68 <.LM555>:
+    1a68:	11 11       	cpse	r17, r1
+    1a6a:	0a c0       	rjmp	.+20     	; 0x1a80 <.L214>
+
+00001a6c <.LM556>:
+    1a6c:	40 91 69 00 	lds	r20, 0x0069	; 0x800069 <g_alarmEdit>
+    1a70:	50 e0       	ldi	r21, 0x00	; 0
+    1a72:	50 93 77 01 	sts	0x0177, r21	; 0x800177 <g_previousFieldValue+0x1>
+    1a76:	40 93 76 01 	sts	0x0176, r20	; 0x800176 <g_previousFieldValue>
+
+00001a7a <.L403>:
+    1a7a:	90 93 69 00 	sts	0x0069, r25	; 0x800069 <g_alarmEdit>
+    1a7e:	7a cf       	rjmp	.-268    	; 0x1974 <.L208>
+
+00001a80 <.L214>:
+    1a80:	40 91 6a 00 	lds	r20, 0x006A	; 0x80006a <g_alarmEdit+0x1>
+    1a84:	50 e0       	ldi	r21, 0x00	; 0
+    1a86:	50 93 77 01 	sts	0x0177, r21	; 0x800177 <g_previousFieldValue+0x1>
+    1a8a:	40 93 76 01 	sts	0x0176, r20	; 0x800176 <g_previousFieldValue>
+
+00001a8e <.L404>:
+    1a8e:	90 93 6a 00 	sts	0x006A, r25	; 0x80006a <g_alarmEdit+0x1>
+    1a92:	70 cf       	rjmp	.-288    	; 0x1974 <.L208>
+
+00001a94 <.L213>:
+    1a94:	11 11       	cpse	r17, r1
+    1a96:	0a c0       	rjmp	.+20     	; 0x1aac <.L215>
+
+00001a98 <.LM561>:
+    1a98:	40 91 63 00 	lds	r20, 0x0063	; 0x800063 <g_countdownEdit>
+    1a9c:	50 e0       	ldi	r21, 0x00	; 0
+    1a9e:	50 93 77 01 	sts	0x0177, r21	; 0x800177 <g_previousFieldValue+0x1>
+    1aa2:	40 93 76 01 	sts	0x0176, r20	; 0x800176 <g_previousFieldValue>
+
+00001aa6 <.L405>:
+    1aa6:	90 93 63 00 	sts	0x0063, r25	; 0x800063 <g_countdownEdit>
+    1aaa:	64 cf       	rjmp	.-312    	; 0x1974 <.L208>
+
+00001aac <.L215>:
+    1aac:	11 30       	cpi	r17, 0x01	; 1
+    1aae:	51 f4       	brne	.+20     	; 0x1ac4 <.L216>
+
+00001ab0 <.LM564>:
+    1ab0:	40 91 64 00 	lds	r20, 0x0064	; 0x800064 <g_countdownEdit+0x1>
+    1ab4:	50 e0       	ldi	r21, 0x00	; 0
+    1ab6:	50 93 77 01 	sts	0x0177, r21	; 0x800177 <g_previousFieldValue+0x1>
+    1aba:	40 93 76 01 	sts	0x0176, r20	; 0x800176 <g_previousFieldValue>
+
+00001abe <.L406>:
+    1abe:	90 93 64 00 	sts	0x0064, r25	; 0x800064 <g_countdownEdit+0x1>
+    1ac2:	58 cf       	rjmp	.-336    	; 0x1974 <.L208>
+
+00001ac4 <.L216>:
+    1ac4:	40 91 65 00 	lds	r20, 0x0065	; 0x800065 <g_countdownEdit+0x2>
+    1ac8:	50 e0       	ldi	r21, 0x00	; 0
+    1aca:	50 93 77 01 	sts	0x0177, r21	; 0x800177 <g_previousFieldValue+0x1>
+    1ace:	40 93 76 01 	sts	0x0176, r20	; 0x800176 <g_previousFieldValue>
+
+00001ad2 <.L407>:
+    1ad2:	90 93 65 00 	sts	0x0065, r25	; 0x800065 <g_countdownEdit+0x2>
+    1ad6:	4e cf       	rjmp	.-356    	; 0x1974 <.L208>
+
+00001ad8 <.L205>:
+    1ad8:	04 30       	cpi	r16, 0x04	; 4
+    1ada:	c9 f4       	brne	.+50     	; 0x1b0e <.L217>
+
+00001adc <.LM569>:
+    1adc:	11 11       	cpse	r17, r1
+    1ade:	07 c0       	rjmp	.+14     	; 0x1aee <.L218>
+
+00001ae0 <.LM570>:
+    1ae0:	30 91 77 00 	lds	r19, 0x0077	; 0x800077 <g_setTime+0x2>
+
+00001ae4 <.LM571>:
+    1ae4:	5a e0       	ldi	r21, 0x0A	; 10
+    1ae6:	35 9f       	mul	r19, r21
+    1ae8:	90 0d       	add	r25, r0
+    1aea:	11 24       	eor	r1, r1
+    1aec:	41 cf       	rjmp	.-382    	; 0x1970 <.L397>
+
+00001aee <.L218>:
+    1aee:	11 30       	cpi	r17, 0x01	; 1
+    1af0:	39 f4       	brne	.+14     	; 0x1b00 <.L219>
+
+00001af2 <.LM573>:
+    1af2:	30 91 76 00 	lds	r19, 0x0076	; 0x800076 <g_setTime+0x1>
+
+00001af6 <.LM574>:
+    1af6:	aa e0       	ldi	r26, 0x0A	; 10
+    1af8:	3a 9f       	mul	r19, r26
+    1afa:	90 0d       	add	r25, r0
+    1afc:	11 24       	eor	r1, r1
+    1afe:	7c cf       	rjmp	.-264    	; 0x19f8 <.L398>
+
+00001b00 <.L219>:
+    1b00:	30 91 75 00 	lds	r19, 0x0075	; 0x800075 <g_setTime>
+
+00001b04 <.LM576>:
+    1b04:	ba e0       	ldi	r27, 0x0A	; 10
+    1b06:	3b 9f       	mul	r19, r27
+    1b08:	90 0d       	add	r25, r0
+    1b0a:	11 24       	eor	r1, r1
+    1b0c:	7f cf       	rjmp	.-258    	; 0x1a0c <.L399>
+
+00001b0e <.L217>:
+    1b0e:	05 30       	cpi	r16, 0x05	; 5
+    1b10:	f9 f4       	brne	.+62     	; 0x1b50 <.L220>
+
+00001b12 <.LM578>:
+    1b12:	11 11       	cpse	r17, r1
+    1b14:	07 c0       	rjmp	.+14     	; 0x1b24 <.L221>
+
+00001b16 <.LM579>:
+    1b16:	30 91 71 00 	lds	r19, 0x0071	; 0x800071 <g_setDate+0x4>
+
+00001b1a <.LM580>:
+    1b1a:	4a e0       	ldi	r20, 0x0A	; 10
+    1b1c:	34 9f       	mul	r19, r20
+    1b1e:	90 0d       	add	r25, r0
+    1b20:	11 24       	eor	r1, r1
+    1b22:	82 cf       	rjmp	.-252    	; 0x1a28 <.L400>
+
+00001b24 <.L221>:
+    1b24:	11 30       	cpi	r17, 0x01	; 1
+    1b26:	39 f4       	brne	.+14     	; 0x1b36 <.L222>
+
+00001b28 <.LM582>:
+    1b28:	30 91 72 00 	lds	r19, 0x0072	; 0x800072 <g_setDate+0x5>
+
+00001b2c <.LM583>:
+    1b2c:	5a e0       	ldi	r21, 0x0A	; 10
+    1b2e:	35 9f       	mul	r19, r21
+    1b30:	90 0d       	add	r25, r0
+    1b32:	11 24       	eor	r1, r1
+    1b34:	85 cf       	rjmp	.-246    	; 0x1a40 <.L401>
+
+00001b36 <.L222>:
+    1b36:	60 91 73 00 	lds	r22, 0x0073	; 0x800073 <g_setDate+0x6>
+    1b3a:	70 91 74 00 	lds	r23, 0x0074	; 0x800074 <g_setDate+0x7>
+    1b3e:	3a e0       	ldi	r19, 0x0A	; 10
+    1b40:	36 9f       	mul	r19, r22
+    1b42:	a0 01       	movw	r20, r0
+    1b44:	37 9f       	mul	r19, r23
+    1b46:	50 0d       	add	r21, r0
+    1b48:	11 24       	eor	r1, r1
+
+00001b4a <.LM585>:
+    1b4a:	49 0f       	add	r20, r25
+    1b4c:	51 1d       	adc	r21, r1
+    1b4e:	85 cf       	rjmp	.-246    	; 0x1a5a <.L402>
+
+00001b50 <.L220>:
+    1b50:	06 30       	cpi	r16, 0x06	; 6
+    1b52:	81 f4       	brne	.+32     	; 0x1b74 <.L223>
+
+00001b54 <.LM587>:
+    1b54:	11 11       	cpse	r17, r1
+    1b56:	07 c0       	rjmp	.+14     	; 0x1b66 <.L224>
+
+00001b58 <.LM588>:
+    1b58:	30 91 69 00 	lds	r19, 0x0069	; 0x800069 <g_alarmEdit>
+
+00001b5c <.LM589>:
+    1b5c:	aa e0       	ldi	r26, 0x0A	; 10
+    1b5e:	3a 9f       	mul	r19, r26
+    1b60:	90 0d       	add	r25, r0
+    1b62:	11 24       	eor	r1, r1
+    1b64:	8a cf       	rjmp	.-236    	; 0x1a7a <.L403>
+
+00001b66 <.L224>:
+    1b66:	30 91 6a 00 	lds	r19, 0x006A	; 0x80006a <g_alarmEdit+0x1>
+
+00001b6a <.LM591>:
+    1b6a:	ba e0       	ldi	r27, 0x0A	; 10
+    1b6c:	3b 9f       	mul	r19, r27
+    1b6e:	90 0d       	add	r25, r0
+    1b70:	11 24       	eor	r1, r1
+    1b72:	8d cf       	rjmp	.-230    	; 0x1a8e <.L404>
+
+00001b74 <.L223>:
+    1b74:	11 11       	cpse	r17, r1
+    1b76:	07 c0       	rjmp	.+14     	; 0x1b86 <.L225>
+
+00001b78 <.LM593>:
+    1b78:	30 91 63 00 	lds	r19, 0x0063	; 0x800063 <g_countdownEdit>
+
+00001b7c <.LM594>:
+    1b7c:	4a e0       	ldi	r20, 0x0A	; 10
+    1b7e:	34 9f       	mul	r19, r20
+    1b80:	90 0d       	add	r25, r0
+    1b82:	11 24       	eor	r1, r1
+    1b84:	90 cf       	rjmp	.-224    	; 0x1aa6 <.L405>
+
+00001b86 <.L225>:
+    1b86:	11 30       	cpi	r17, 0x01	; 1
+    1b88:	39 f4       	brne	.+14     	; 0x1b98 <.L226>
+
+00001b8a <.LM596>:
+    1b8a:	30 91 64 00 	lds	r19, 0x0064	; 0x800064 <g_countdownEdit+0x1>
+
+00001b8e <.LM597>:
+    1b8e:	5a e0       	ldi	r21, 0x0A	; 10
+    1b90:	35 9f       	mul	r19, r21
+    1b92:	90 0d       	add	r25, r0
+    1b94:	11 24       	eor	r1, r1
+    1b96:	93 cf       	rjmp	.-218    	; 0x1abe <.L406>
+
+00001b98 <.L226>:
+    1b98:	30 91 65 00 	lds	r19, 0x0065	; 0x800065 <g_countdownEdit+0x2>
+
+00001b9c <.LM599>:
+    1b9c:	aa e0       	ldi	r26, 0x0A	; 10
+    1b9e:	3a 9f       	mul	r19, r26
+    1ba0:	90 0d       	add	r25, r0
+    1ba2:	11 24       	eor	r1, r1
+    1ba4:	96 cf       	rjmp	.-212    	; 0x1ad2 <.L407>
+
+00001ba6 <.L228>:
+    1ba6:	80 91 76 00 	lds	r24, 0x0076	; 0x800076 <g_setTime+0x1>
+
+00001baa <.LM601>:
+    1baa:	11 30       	cpi	r17, 0x01	; 1
+    1bac:	11 f0       	breq	.+4      	; 0x1bb2 <.L410>
+
+00001bae <.LM602>:
+    1bae:	80 91 75 00 	lds	r24, 0x0075	; 0x800075 <g_setTime>
+
+00001bb2 <.L410>:
+    1bb2:	8c 33       	cpi	r24, 0x3C	; 60
+    1bb4:	08 f0       	brcs	.+2      	; 0x1bb8 <.L229>
+
+00001bb6 <L0^A>:
+    1bb6:	ee ce       	rjmp	.-548    	; 0x1994 <.L230>
+
+00001bb8 <.L229>:
+    1bb8:	10 92 78 01 	sts	0x0178, r1	; 0x800178 <g_numericDigits>
+
+00001bbc <.LM604>:
+    1bbc:	81 e0       	ldi	r24, 0x01	; 1
+    1bbe:	81 0f       	add	r24, r17
+    1bc0:	81 70       	andi	r24, 0x01	; 1
+
+00001bc2 <.LM605>:
+    1bc2:	06 30       	cpi	r16, 0x06	; 6
+    1bc4:	39 f0       	breq	.+14     	; 0x1bd4 <.L396>
+
+00001bc6 <.LM606>:
+    1bc6:	81 2f       	mov	r24, r17
+    1bc8:	90 e0       	ldi	r25, 0x00	; 0
+    1bca:	01 96       	adiw	r24, 0x01	; 1
+
+00001bcc <.LM607>:
+    1bcc:	63 e0       	ldi	r22, 0x03	; 3
+    1bce:	70 e0       	ldi	r23, 0x00	; 0
+    1bd0:	0e 94 20 10 	call	0x2040	; 0x2040 <__udivmodhi4>
+
+00001bd4 <.L396>:
+    1bd4:	80 93 79 01 	sts	0x0179, r24	; 0x800179 <g_editField>
+    1bd8:	1d c2       	rjmp	.+1082   	; 0x2014 <.L270>
+
+00001bda <.L227>:
+    1bda:	05 30       	cpi	r16, 0x05	; 5
+    1bdc:	69 f5       	brne	.+90     	; 0x1c38 <.L232>
+
+00001bde <.LM610>:
+    1bde:	11 11       	cpse	r17, r1
+    1be0:	17 c0       	rjmp	.+46     	; 0x1c10 <.L233>
+
+00001be2 <.L426>:
+    1be2:	80 91 72 00 	lds	r24, 0x0072	; 0x800072 <g_setDate+0x5>
+
+00001be6 <.LM612>:
+    1be6:	9f ef       	ldi	r25, 0xFF	; 255
+    1be8:	98 0f       	add	r25, r24
+
+00001bea <.LM613>:
+    1bea:	9c 30       	cpi	r25, 0x0C	; 12
+    1bec:	e0 f4       	brcc	.+56     	; 0x1c26 <.L234>
+
+00001bee <.LM614>:
+    1bee:	f0 90 71 00 	lds	r15, 0x0071	; 0x800071 <g_setDate+0x4>
+
+00001bf2 <.LM615>:
+    1bf2:	ff 20       	and	r15, r15
+    1bf4:	49 f0       	breq	.+18     	; 0x1c08 <.L314>
+
+00001bf6 <.LM616>:
+    1bf6:	60 91 73 00 	lds	r22, 0x0073	; 0x800073 <g_setDate+0x6>
+    1bfa:	70 91 74 00 	lds	r23, 0x0074	; 0x800074 <g_setDate+0x7>
+    1bfe:	0e 94 d6 04 	call	0x9ac	; 0x9ac <App_daysInMonth>
+
+00001c02 <.LM617>:
+    1c02:	91 e0       	ldi	r25, 0x01	; 1
+    1c04:	8f 15       	cp	r24, r15
+    1c06:	08 f4       	brcc	.+2      	; 0x1c0a <.L237>
+
+00001c08 <.L314>:
+    1c08:	90 e0       	ldi	r25, 0x00	; 0
+
+00001c0a <.L237>:
+    1c0a:	91 11       	cpse	r25, r1
+    1c0c:	d5 cf       	rjmp	.-86     	; 0x1bb8 <.L229>
+    1c0e:	0b c0       	rjmp	.+22     	; 0x1c26 <.L234>
+
+00001c10 <.L233>:
+    1c10:	11 30       	cpi	r17, 0x01	; 1
+    1c12:	39 f3       	breq	.-50     	; 0x1be2 <.L426>
+
+00001c14 <.LM620>:
+    1c14:	80 91 73 00 	lds	r24, 0x0073	; 0x800073 <g_setDate+0x6>
+    1c18:	90 91 74 00 	lds	r25, 0x0074	; 0x800074 <g_setDate+0x7>
+    1c1c:	80 5d       	subi	r24, 0xD0	; 208
+    1c1e:	97 40       	sbci	r25, 0x07	; 7
+    1c20:	84 36       	cpi	r24, 0x64	; 100
+    1c22:	91 05       	cpc	r25, r1
+    1c24:	48 f2       	brcs	.-110    	; 0x1bb8 <.L229>
+
+00001c26 <.L234>:
+    1c26:	80 91 76 01 	lds	r24, 0x0176	; 0x800176 <g_previousFieldValue>
+    1c2a:	90 91 77 01 	lds	r25, 0x0177	; 0x800177 <g_previousFieldValue+0x1>
+
+00001c2e <.LM621>:
+    1c2e:	11 11       	cpse	r17, r1
+    1c30:	39 c0       	rjmp	.+114    	; 0x1ca4 <.L251>
+
+00001c32 <.LM622>:
+    1c32:	80 93 71 00 	sts	0x0071, r24	; 0x800071 <g_setDate+0x4>
+    1c36:	b4 ce       	rjmp	.-664    	; 0x19a0 <.L249>
+
+00001c38 <.L232>:
+    1c38:	06 30       	cpi	r16, 0x06	; 6
+    1c3a:	a1 f4       	brne	.+40     	; 0x1c64 <.L242>
+
+00001c3c <.LM624>:
+    1c3c:	11 11       	cpse	r17, r1
+    1c3e:	0c c0       	rjmp	.+24     	; 0x1c58 <.L243>
+
+00001c40 <.LM625>:
+    1c40:	80 91 69 00 	lds	r24, 0x0069	; 0x800069 <g_alarmEdit>
+    1c44:	88 31       	cpi	r24, 0x18	; 24
+    1c46:	08 f4       	brcc	.+2      	; 0x1c4a <.L244>
+
+00001c48 <L0^A>:
+    1c48:	b7 cf       	rjmp	.-146    	; 0x1bb8 <.L229>
+
+00001c4a <.L244>:
+    1c4a:	80 91 76 01 	lds	r24, 0x0176	; 0x800176 <g_previousFieldValue>
+
+00001c4e <.LM626>:
+    1c4e:	11 11       	cpse	r17, r1
+    1c50:	33 c0       	rjmp	.+102    	; 0x1cb8 <.L253>
+
+00001c52 <.LM627>:
+    1c52:	80 93 69 00 	sts	0x0069, r24	; 0x800069 <g_alarmEdit>
+    1c56:	a4 ce       	rjmp	.-696    	; 0x19a0 <.L249>
+
+00001c58 <.L243>:
+    1c58:	80 91 6a 00 	lds	r24, 0x006A	; 0x80006a <g_alarmEdit+0x1>
+    1c5c:	8c 33       	cpi	r24, 0x3C	; 60
+    1c5e:	08 f4       	brcc	.+2      	; 0x1c62 <L0^A+0x2>
+
+00001c60 <L0^A>:
+    1c60:	ab cf       	rjmp	.-170    	; 0x1bb8 <.L229>
+    1c62:	f3 cf       	rjmp	.-26     	; 0x1c4a <.L244>
+
+00001c64 <.L242>:
+    1c64:	11 11       	cpse	r17, r1
+    1c66:	0c c0       	rjmp	.+24     	; 0x1c80 <.L245>
+
+00001c68 <.LM630>:
+    1c68:	80 91 63 00 	lds	r24, 0x0063	; 0x800063 <g_countdownEdit>
+    1c6c:	84 36       	cpi	r24, 0x64	; 100
+    1c6e:	08 f4       	brcc	.+2      	; 0x1c72 <.L246>
+
+00001c70 <L0^A>:
+    1c70:	a3 cf       	rjmp	.-186    	; 0x1bb8 <.L229>
+
+00001c72 <.L246>:
+    1c72:	80 91 76 01 	lds	r24, 0x0176	; 0x800176 <g_previousFieldValue>
+
+00001c76 <.LM631>:
+    1c76:	11 11       	cpse	r17, r1
+    1c78:	22 c0       	rjmp	.+68     	; 0x1cbe <.L254>
+
+00001c7a <.LM632>:
+    1c7a:	80 93 63 00 	sts	0x0063, r24	; 0x800063 <g_countdownEdit>
+    1c7e:	90 ce       	rjmp	.-736    	; 0x19a0 <.L249>
+
+00001c80 <.L245>:
+    1c80:	80 91 64 00 	lds	r24, 0x0064	; 0x800064 <g_countdownEdit+0x1>
+
+00001c84 <.LM634>:
+    1c84:	11 30       	cpi	r17, 0x01	; 1
+    1c86:	11 f0       	breq	.+4      	; 0x1c8c <.L412>
+
+00001c88 <.LM635>:
+    1c88:	80 91 65 00 	lds	r24, 0x0065	; 0x800065 <g_countdownEdit+0x2>
+
+00001c8c <.L412>:
+    1c8c:	8c 33       	cpi	r24, 0x3C	; 60
+    1c8e:	08 f4       	brcc	.+2      	; 0x1c92 <L0^A+0x2>
+
+00001c90 <L0^A>:
+    1c90:	93 cf       	rjmp	.-218    	; 0x1bb8 <.L229>
+    1c92:	ef cf       	rjmp	.-34     	; 0x1c72 <.L246>
+
+00001c94 <.L248>:
+    1c94:	11 30       	cpi	r17, 0x01	; 1
+    1c96:	19 f4       	brne	.+6      	; 0x1c9e <.L250>
+
+00001c98 <.LM637>:
+    1c98:	80 93 76 00 	sts	0x0076, r24	; 0x800076 <g_setTime+0x1>
+    1c9c:	81 ce       	rjmp	.-766    	; 0x19a0 <.L249>
+
+00001c9e <.L250>:
+    1c9e:	80 93 75 00 	sts	0x0075, r24	; 0x800075 <g_setTime>
+    1ca2:	7e ce       	rjmp	.-772    	; 0x19a0 <.L249>
+
+00001ca4 <.L251>:
+    1ca4:	11 30       	cpi	r17, 0x01	; 1
+    1ca6:	19 f4       	brne	.+6      	; 0x1cae <.L252>
+
+00001ca8 <.LM640>:
+    1ca8:	80 93 72 00 	sts	0x0072, r24	; 0x800072 <g_setDate+0x5>
+    1cac:	79 ce       	rjmp	.-782    	; 0x19a0 <.L249>
+
+00001cae <.L252>:
+    1cae:	80 93 73 00 	sts	0x0073, r24	; 0x800073 <g_setDate+0x6>
+    1cb2:	90 93 74 00 	sts	0x0074, r25	; 0x800074 <g_setDate+0x7>
+    1cb6:	74 ce       	rjmp	.-792    	; 0x19a0 <.L249>
+
+00001cb8 <.L253>:
+    1cb8:	80 93 6a 00 	sts	0x006A, r24	; 0x80006a <g_alarmEdit+0x1>
+    1cbc:	71 ce       	rjmp	.-798    	; 0x19a0 <.L249>
+
+00001cbe <.L254>:
+    1cbe:	11 30       	cpi	r17, 0x01	; 1
+    1cc0:	19 f4       	brne	.+6      	; 0x1cc8 <.L255>
+
+00001cc2 <.LM644>:
+    1cc2:	80 93 64 00 	sts	0x0064, r24	; 0x800064 <g_countdownEdit+0x1>
+    1cc6:	6c ce       	rjmp	.-808    	; 0x19a0 <.L249>
+
+00001cc8 <.L255>:
+    1cc8:	80 93 65 00 	sts	0x0065, r24	; 0x800065 <g_countdownEdit+0x2>
+    1ccc:	69 ce       	rjmp	.-814    	; 0x19a0 <.L249>
+
+00001cce <.L160>:
+    1cce:	08 30       	cpi	r16, 0x08	; 8
+    1cd0:	08 f0       	brcs	.+2      	; 0x1cd4 <L0^A+0x2>
+
+00001cd2 <L0^A>:
+    1cd2:	8d c1       	rjmp	.+794    	; 0x1fee <.L257>
+    1cd4:	e0 2f       	mov	r30, r16
+    1cd6:	f0 e0       	ldi	r31, 0x00	; 0
+    1cd8:	eb 58       	subi	r30, 0x8B	; 139
+    1cda:	ff 4e       	sbci	r31, 0xEF	; 239
+    1cdc:	0c 94 56 10 	jmp	0x20ac	; 0x20ac <__tablejump2__>
+
+00001ce0 <.L266>:
+    1ce0:	11 34       	cpi	r17, 0x41	; 65
+    1ce2:	19 f4       	brne	.+6      	; 0x1cea <.L267>
+
+00001ce4 <.L274>:
+    1ce4:	0e 94 db 05 	call	0xbb6	; 0xbb6 <App_cycleMode>
+    1ce8:	5d ce       	rjmp	.-838    	; 0x19a4 <.L167>
+
+00001cea <.L267>:
+    1cea:	12 34       	cpi	r17, 0x42	; 66
+    1cec:	99 f4       	brne	.+38     	; 0x1d14 <.L268>
+
+00001cee <.L423>:
+    1cee:	90 91 75 01 	lds	r25, 0x0175	; 0x800175 <g_alarmEnabled>
+    1cf2:	81 e0       	ldi	r24, 0x01	; 1
+    1cf4:	89 27       	eor	r24, r25
+    1cf6:	80 93 75 01 	sts	0x0175, r24	; 0x800175 <g_alarmEnabled>
+
+00001cfa <.LM651>:
+    1cfa:	91 30       	cpi	r25, 0x01	; 1
+    1cfc:	09 f0       	breq	.+2      	; 0x1d00 <.LM652>
+
+00001cfe <L0^A>:
+    1cfe:	8a c1       	rjmp	.+788    	; 0x2014 <.L270>
+
+00001d00 <.LM652>:
+    1d00:	10 92 74 01 	sts	0x0174, r1	; 0x800174 <g_alarmTriggeredToday>
+
+00001d04 <.LM653>:
+    1d04:	80 91 73 01 	lds	r24, 0x0173	; 0x800173 <g_buzzerSource>
+    1d08:	81 30       	cpi	r24, 0x01	; 1
+    1d0a:	09 f0       	breq	.+2      	; 0x1d0e <.L276>
+
+00001d0c <L0^A>:
+    1d0c:	83 c1       	rjmp	.+774    	; 0x2014 <.L270>
+
+00001d0e <.L276>:
+    1d0e:	0e 94 87 05 	call	0xb0e	; 0xb0e <App_stopBuzzer>
+    1d12:	80 c1       	rjmp	.+768    	; 0x2014 <.L270>
+
+00001d14 <.L268>:
+    1d14:	14 34       	cpi	r17, 0x44	; 68
+    1d16:	c1 f4       	brne	.+48     	; 0x1d48 <.L272>
+
+00001d18 <.LM656>:
+    1d18:	10 92 7a 01 	sts	0x017A, r1	; 0x80017a <g_returnMode>
+
+00001d1c <.LM657>:
+    1d1c:	88 e0       	ldi	r24, 0x08	; 8
+    1d1e:	ed e7       	ldi	r30, 0x7D	; 125
+    1d20:	f0 e0       	ldi	r31, 0x00	; 0
+    1d22:	a5 e7       	ldi	r26, 0x75	; 117
+    1d24:	b0 e0       	ldi	r27, 0x00	; 0
+
+00001d26 <.L0^B5>:
+    1d26:	01 90       	ld	r0, Z+
+    1d28:	0d 92       	st	X+, r0
+    1d2a:	8a 95       	dec	r24
+    1d2c:	e1 f7       	brne	.-8      	; 0x1d26 <.L0^B5>
+
+00001d2e <.LM658>:
+    1d2e:	10 92 59 01 	sts	0x0159, r1	; 0x800159 <g_rtcError>
+
+00001d32 <.LM659>:
+    1d32:	84 e0       	ldi	r24, 0x04	; 4
+
+00001d34 <.L416>:
+    1d34:	0e 94 c1 05 	call	0xb82	; 0xb82 <App_enterMode>
+
+00001d38 <.L273>:
+    1d38:	80 91 73 01 	lds	r24, 0x0173	; 0x800173 <g_buzzerSource>
+    1d3c:	88 23       	and	r24, r24
+    1d3e:	09 f4       	brne	.+2      	; 0x1d42 <.LM662>
+
+00001d40 <L0^A>:
+    1d40:	31 ce       	rjmp	.-926    	; 0x19a4 <.L167>
+
+00001d42 <.LM662>:
+    1d42:	0e 94 87 05 	call	0xb0e	; 0xb0e <App_stopBuzzer>
+    1d46:	2e ce       	rjmp	.-932    	; 0x19a4 <.L167>
+
+00001d48 <.L272>:
+    1d48:	13 32       	cpi	r17, 0x23	; 35
+    1d4a:	09 f0       	breq	.+2      	; 0x1d4e <.LM664>
+
+00001d4c <L0^A>:
+    1d4c:	2b ce       	rjmp	.-938    	; 0x19a4 <.L167>
+
+00001d4e <.LM664>:
+    1d4e:	10 92 7a 01 	sts	0x017A, r1	; 0x80017a <g_returnMode>
+
+00001d52 <.LM665>:
+    1d52:	88 e0       	ldi	r24, 0x08	; 8
+    1d54:	ed e7       	ldi	r30, 0x7D	; 125
+    1d56:	f0 e0       	ldi	r31, 0x00	; 0
+    1d58:	ad e6       	ldi	r26, 0x6D	; 109
+    1d5a:	b0 e0       	ldi	r27, 0x00	; 0
+
+00001d5c <.L0^B6>:
+    1d5c:	01 90       	ld	r0, Z+
+    1d5e:	0d 92       	st	X+, r0
+    1d60:	8a 95       	dec	r24
+    1d62:	e1 f7       	brne	.-8      	; 0x1d5c <.L0^B6>
+
+00001d64 <.LM666>:
+    1d64:	10 92 59 01 	sts	0x0159, r1	; 0x800159 <g_rtcError>
+
+00001d68 <.LM667>:
+    1d68:	85 e0       	ldi	r24, 0x05	; 5
+
+00001d6a <.L415>:
+    1d6a:	0e 94 c1 05 	call	0xb82	; 0xb82 <App_enterMode>
+    1d6e:	1a ce       	rjmp	.-972    	; 0x19a4 <.L167>
+
+00001d70 <.L265>:
+    1d70:	11 34       	cpi	r17, 0x41	; 65
+    1d72:	09 f4       	brne	.+2      	; 0x1d76 <.LM670>
+
+00001d74 <L0^A>:
+    1d74:	b7 cf       	rjmp	.-146    	; 0x1ce4 <.L274>
+
+00001d76 <.LM670>:
+    1d76:	12 34       	cpi	r17, 0x42	; 66
+    1d78:	09 f4       	brne	.+2      	; 0x1d7c <.LM671>
+
+00001d7a <L0^A>:
+    1d7a:	b9 cf       	rjmp	.-142    	; 0x1cee <.L423>
+
+00001d7c <.LM671>:
+    1d7c:	14 34       	cpi	r17, 0x44	; 68
+    1d7e:	09 f0       	breq	.+2      	; 0x1d82 <.LM672>
+
+00001d80 <L0^A>:
+    1d80:	11 ce       	rjmp	.-990    	; 0x19a4 <.L167>
+
+00001d82 <.LM672>:
+    1d82:	81 e0       	ldi	r24, 0x01	; 1
+    1d84:	80 93 7a 01 	sts	0x017A, r24	; 0x80017a <g_returnMode>
+
+00001d88 <.LM673>:
+    1d88:	80 91 6b 00 	lds	r24, 0x006B	; 0x80006b <g_alarm>
+    1d8c:	90 91 6c 00 	lds	r25, 0x006C	; 0x80006c <g_alarm+0x1>
+    1d90:	90 93 6a 00 	sts	0x006A, r25	; 0x80006a <g_alarmEdit+0x1>
+    1d94:	80 93 69 00 	sts	0x0069, r24	; 0x800069 <g_alarmEdit>
+
+00001d98 <.LM674>:
+    1d98:	86 e0       	ldi	r24, 0x06	; 6
+    1d9a:	cc cf       	rjmp	.-104    	; 0x1d34 <.L416>
+
+00001d9c <.L264>:
+    1d9c:	11 34       	cpi	r17, 0x41	; 65
+    1d9e:	09 f4       	brne	.+2      	; 0x1da2 <.LM676>
+
+00001da0 <L0^A>:
+    1da0:	a1 cf       	rjmp	.-190    	; 0x1ce4 <.L274>
+
+00001da2 <.LM676>:
+    1da2:	12 34       	cpi	r17, 0x42	; 66
+    1da4:	a9 f4       	brne	.+42     	; 0x1dd0 <.L277>
+
+00001da6 <.LM677>:
+    1da6:	80 91 67 01 	lds	r24, 0x0167	; 0x800167 <g_stopwatchRunning>
+    1daa:	81 11       	cpse	r24, r1
+    1dac:	0e c0       	rjmp	.+28     	; 0x1dca <.L278>
+
+00001dae <.LM678>:
+    1dae:	81 e0       	ldi	r24, 0x01	; 1
+    1db0:	80 93 67 01 	sts	0x0167, r24	; 0x800167 <g_stopwatchRunning>
+
+00001db4 <.LM679>:
+    1db4:	0e 94 03 01 	call	0x206	; 0x206 <Timer0_getMillis>
+    1db8:	60 93 6c 01 	sts	0x016C, r22	; 0x80016c <g_stopwatchBaseMs>
+    1dbc:	70 93 6d 01 	sts	0x016D, r23	; 0x80016d <g_stopwatchBaseMs+0x1>
+    1dc0:	80 93 6e 01 	sts	0x016E, r24	; 0x80016e <g_stopwatchBaseMs+0x2>
+    1dc4:	90 93 6f 01 	sts	0x016F, r25	; 0x80016f <g_stopwatchBaseMs+0x3>
+    1dc8:	25 c1       	rjmp	.+586    	; 0x2014 <.L270>
+
+00001dca <.L278>:
+    1dca:	10 92 67 01 	sts	0x0167, r1	; 0x800167 <g_stopwatchRunning>
+    1dce:	22 c1       	rjmp	.+580    	; 0x2014 <.L270>
+
+00001dd0 <.L277>:
+    1dd0:	14 34       	cpi	r17, 0x44	; 68
+    1dd2:	09 f0       	breq	.+2      	; 0x1dd6 <.LM682>
+
+00001dd4 <L0^A>:
+    1dd4:	e7 cd       	rjmp	.-1074   	; 0x19a4 <.L167>
+
+00001dd6 <.LM682>:
+    1dd6:	10 92 67 01 	sts	0x0167, r1	; 0x800167 <g_stopwatchRunning>
+
+00001dda <.LM683>:
+    1dda:	10 92 70 01 	sts	0x0170, r1	; 0x800170 <g_stopwatch>
+
+00001dde <.LM684>:
+    1dde:	10 92 71 01 	sts	0x0171, r1	; 0x800171 <g_stopwatch+0x1>
+
+00001de2 <.LM685>:
+    1de2:	10 92 72 01 	sts	0x0172, r1	; 0x800172 <g_stopwatch+0x2>
+
+00001de6 <.L282>:
+    1de6:	81 e0       	ldi	r24, 0x01	; 1
+
+00001de8 <.L417>:
+    1de8:	80 93 61 00 	sts	0x0061, r24	; 0x800061 <g_screenDirty>
+
+00001dec <.LM687>:
+    1dec:	a5 cf       	rjmp	.-182    	; 0x1d38 <.L273>
+
+00001dee <.L263>:
+    1dee:	11 34       	cpi	r17, 0x41	; 65
+    1df0:	09 f4       	brne	.+2      	; 0x1df4 <.LM689>
+
+00001df2 <L0^A>:
+    1df2:	78 cf       	rjmp	.-272    	; 0x1ce4 <.L274>
+
+00001df4 <.LM689>:
+    1df4:	12 34       	cpi	r17, 0x42	; 66
+    1df6:	09 f0       	breq	.+2      	; 0x1dfa <.LM690>
+
+00001df8 <L0^A>:
+    1df8:	41 c0       	rjmp	.+130    	; 0x1e7c <.L279>
+
+00001dfa <.LM690>:
+    1dfa:	80 91 66 01 	lds	r24, 0x0166	; 0x800166 <g_countdownRunning>
+    1dfe:	81 11       	cpse	r24, r1
+    1e00:	3a c0       	rjmp	.+116    	; 0x1e76 <.L280>
+
+00001e02 <.LM691>:
+    1e02:	20 91 66 00 	lds	r18, 0x0066	; 0x800066 <g_countdownPreset>
+
+00001e06 <.LM692>:
+    1e06:	30 e0       	ldi	r19, 0x00	; 0
+    1e08:	a0 e1       	ldi	r26, 0x10	; 16
+    1e0a:	be e0       	ldi	r27, 0x0E	; 14
+    1e0c:	0e 94 5c 10 	call	0x20b8	; 0x20b8 <__umulhisi3>
+    1e10:	69 87       	std	Y+9, r22	; 0x09
+    1e12:	7a 87       	std	Y+10, r23	; 0x0a
+    1e14:	8b 87       	std	Y+11, r24	; 0x0b
+    1e16:	9c 87       	std	Y+12, r25	; 0x0c
+
+00001e18 <.LM693>:
+    1e18:	20 91 67 00 	lds	r18, 0x0067	; 0x800067 <g_countdownPreset+0x1>
+    1e1c:	30 e0       	ldi	r19, 0x00	; 0
+    1e1e:	ac e3       	ldi	r26, 0x3C	; 60
+    1e20:	b0 e0       	ldi	r27, 0x00	; 0
+    1e22:	0e 94 5c 10 	call	0x20b8	; 0x20b8 <__umulhisi3>
+    1e26:	9b 01       	movw	r18, r22
+    1e28:	ac 01       	movw	r20, r24
+
+00001e2a <.LM694>:
+    1e2a:	89 85       	ldd	r24, Y+9	; 0x09
+    1e2c:	9a 85       	ldd	r25, Y+10	; 0x0a
+    1e2e:	ab 85       	ldd	r26, Y+11	; 0x0b
+    1e30:	bc 85       	ldd	r27, Y+12	; 0x0c
+    1e32:	82 0f       	add	r24, r18
+    1e34:	93 1f       	adc	r25, r19
+    1e36:	a4 1f       	adc	r26, r20
+    1e38:	b5 1f       	adc	r27, r21
+
+00001e3a <.LM695>:
+    1e3a:	20 91 68 00 	lds	r18, 0x0068	; 0x800068 <g_countdownPreset+0x2>
+
+00001e3e <.LM696>:
+    1e3e:	82 0f       	add	r24, r18
+    1e40:	91 1d       	adc	r25, r1
+    1e42:	a1 1d       	adc	r26, r1
+    1e44:	b1 1d       	adc	r27, r1
+
+00001e46 <.LM697>:
+    1e46:	89 2b       	or	r24, r25
+    1e48:	8a 2b       	or	r24, r26
+    1e4a:	8b 2b       	or	r24, r27
+    1e4c:	09 f4       	brne	.+2      	; 0x1e50 <.LM698>
+
+00001e4e <L0^A>:
+    1e4e:	e2 c0       	rjmp	.+452    	; 0x2014 <.L270>
+
+00001e50 <.LM698>:
+    1e50:	81 e0       	ldi	r24, 0x01	; 1
+    1e52:	80 93 66 01 	sts	0x0166, r24	; 0x800166 <g_countdownRunning>
+
+00001e56 <.LM699>:
+    1e56:	0e 94 03 01 	call	0x206	; 0x206 <Timer0_getMillis>
+    1e5a:	60 93 68 01 	sts	0x0168, r22	; 0x800168 <g_countdownBaseMs>
+    1e5e:	70 93 69 01 	sts	0x0169, r23	; 0x800169 <g_countdownBaseMs+0x1>
+    1e62:	80 93 6a 01 	sts	0x016A, r24	; 0x80016a <g_countdownBaseMs+0x2>
+    1e66:	90 93 6b 01 	sts	0x016B, r25	; 0x80016b <g_countdownBaseMs+0x3>
+
+00001e6a <.LM700>:
+    1e6a:	80 91 73 01 	lds	r24, 0x0173	; 0x800173 <g_buzzerSource>
+    1e6e:	82 30       	cpi	r24, 0x02	; 2
+    1e70:	09 f0       	breq	.+2      	; 0x1e74 <L0^A+0x2>
+
+00001e72 <L0^A>:
+    1e72:	d0 c0       	rjmp	.+416    	; 0x2014 <.L270>
+    1e74:	4c cf       	rjmp	.-360    	; 0x1d0e <.L276>
+
+00001e76 <.L280>:
+    1e76:	10 92 66 01 	sts	0x0166, r1	; 0x800166 <g_countdownRunning>
+    1e7a:	cc c0       	rjmp	.+408    	; 0x2014 <.L270>
+
+00001e7c <.L279>:
+    1e7c:	14 34       	cpi	r17, 0x44	; 68
+    1e7e:	89 f4       	brne	.+34     	; 0x1ea2 <.L281>
+
+00001e80 <.LM703>:
+    1e80:	10 92 66 01 	sts	0x0166, r1	; 0x800166 <g_countdownRunning>
+
+00001e84 <.LM704>:
+    1e84:	10 92 66 00 	sts	0x0066, r1	; 0x800066 <g_countdownPreset>
+
+00001e88 <.LM705>:
+    1e88:	81 e0       	ldi	r24, 0x01	; 1
+    1e8a:	80 93 67 00 	sts	0x0067, r24	; 0x800067 <g_countdownPreset+0x1>
+
+00001e8e <.LM706>:
+    1e8e:	10 92 68 00 	sts	0x0068, r1	; 0x800068 <g_countdownPreset+0x2>
+
+00001e92 <.LM707>:
+    1e92:	80 91 73 01 	lds	r24, 0x0173	; 0x800173 <g_buzzerSource>
+    1e96:	82 30       	cpi	r24, 0x02	; 2
+    1e98:	09 f0       	breq	.+2      	; 0x1e9c <.LM708>
+
+00001e9a <L0^A>:
+    1e9a:	a5 cf       	rjmp	.-182    	; 0x1de6 <.L282>
+
+00001e9c <.LM708>:
+    1e9c:	0e 94 87 05 	call	0xb0e	; 0xb0e <App_stopBuzzer>
+    1ea0:	a2 cf       	rjmp	.-188    	; 0x1de6 <.L282>
+
+00001ea2 <.L281>:
+    1ea2:	13 32       	cpi	r17, 0x23	; 35
+    1ea4:	09 f0       	breq	.+2      	; 0x1ea8 <.LM710>
+
+00001ea6 <L0^A>:
+    1ea6:	7e cd       	rjmp	.-1284   	; 0x19a4 <.L167>
+
+00001ea8 <.LM710>:
+    1ea8:	83 e0       	ldi	r24, 0x03	; 3
+    1eaa:	80 93 7a 01 	sts	0x017A, r24	; 0x80017a <g_returnMode>
+
+00001eae <.LM711>:
+    1eae:	80 91 66 00 	lds	r24, 0x0066	; 0x800066 <g_countdownPreset>
+    1eb2:	90 91 67 00 	lds	r25, 0x0067	; 0x800067 <g_countdownPreset+0x1>
+    1eb6:	a0 91 68 00 	lds	r26, 0x0068	; 0x800068 <g_countdownPreset+0x2>
+    1eba:	80 93 63 00 	sts	0x0063, r24	; 0x800063 <g_countdownEdit>
+    1ebe:	90 93 64 00 	sts	0x0064, r25	; 0x800064 <g_countdownEdit+0x1>
+    1ec2:	a0 93 65 00 	sts	0x0065, r26	; 0x800065 <g_countdownEdit+0x2>
+
+00001ec6 <.LM712>:
+    1ec6:	87 e0       	ldi	r24, 0x07	; 7
+    1ec8:	50 cf       	rjmp	.-352    	; 0x1d6a <.L415>
+
+00001eca <.L262>:
+    1eca:	11 34       	cpi	r17, 0x41	; 65
+    1ecc:	19 f4       	brne	.+6      	; 0x1ed4 <.L283>
+
+00001ece <.L286>:
+    1ece:	0e 94 7b 05 	call	0xaf6	; 0xaf6 <App_exitEditMode>
+    1ed2:	68 cd       	rjmp	.-1328   	; 0x19a4 <.L167>
+
+00001ed4 <.L283>:
+    1ed4:	14 34       	cpi	r17, 0x44	; 68
+    1ed6:	09 f0       	breq	.+2      	; 0x1eda <.LM716>
+
+00001ed8 <L0^A>:
+    1ed8:	65 cd       	rjmp	.-1334   	; 0x19a4 <.L167>
+
+00001eda <.LM716>:
+    1eda:	0e 94 38 06 	call	0xc70	; 0xc70 <App_isEditedValueValid>
+
+00001ede <.LM717>:
+    1ede:	81 11       	cpse	r24, r1
+    1ee0:	03 c0       	rjmp	.+6      	; 0x1ee8 <.L284>
+
+00001ee2 <.L287>:
+    1ee2:	0e 94 ef 05 	call	0xbde	; 0xbde <App_setInputError>
+    1ee6:	28 cf       	rjmp	.-432    	; 0x1d38 <.L273>
+
+00001ee8 <.L284>:
+    1ee8:	40 91 79 00 	lds	r20, 0x0079	; 0x800079 <g_setTime+0x4>
+    1eec:	60 91 7a 00 	lds	r22, 0x007A	; 0x80007a <g_setTime+0x5>
+    1ef0:	80 91 7b 00 	lds	r24, 0x007B	; 0x80007b <g_setTime+0x6>
+    1ef4:	90 91 7c 00 	lds	r25, 0x007C	; 0x80007c <g_setTime+0x7>
+    1ef8:	0e 94 f9 04 	call	0x9f2	; 0x9f2 <App_dayOfWeek>
+
+00001efc <.LM720>:
+    1efc:	80 93 78 00 	sts	0x0078, r24	; 0x800078 <g_setTime+0x3>
+
+00001f00 <.LM721>:
+    1f00:	85 e7       	ldi	r24, 0x75	; 117
+    1f02:	90 e0       	ldi	r25, 0x00	; 0
+    1f04:	0e 94 92 02 	call	0x524	; 0x524 <Ds3231_setDateTime>
+
+00001f08 <.LM722>:
+    1f08:	81 11       	cpse	r24, r1
+    1f0a:	04 c0       	rjmp	.+8      	; 0x1f14 <.L285>
+
+00001f0c <.L288>:
+    1f0c:	81 e0       	ldi	r24, 0x01	; 1
+    1f0e:	80 93 59 01 	sts	0x0159, r24	; 0x800159 <g_rtcError>
+    1f12:	6a cf       	rjmp	.-300    	; 0x1de8 <.L417>
+
+00001f14 <.L285>:
+    1f14:	88 e0       	ldi	r24, 0x08	; 8
+    1f16:	e5 e7       	ldi	r30, 0x75	; 117
+    1f18:	f0 e0       	ldi	r31, 0x00	; 0
+
+00001f1a <.L424>:
+    1f1a:	ad e7       	ldi	r26, 0x7D	; 125
+    1f1c:	b0 e0       	ldi	r27, 0x00	; 0
+
+00001f1e <.L0^B7>:
+    1f1e:	01 90       	ld	r0, Z+
+    1f20:	0d 92       	st	X+, r0
+    1f22:	8a 95       	dec	r24
+    1f24:	e1 f7       	brne	.-8      	; 0x1f1e <.L0^B7>
+
+00001f26 <.LM726>:
+    1f26:	10 92 59 01 	sts	0x0159, r1	; 0x800159 <g_rtcError>
+
+00001f2a <.L290>:
+    1f2a:	0e 94 7b 05 	call	0xaf6	; 0xaf6 <App_exitEditMode>
+    1f2e:	04 cf       	rjmp	.-504    	; 0x1d38 <.L273>
+
+00001f30 <.L261>:
+    1f30:	11 34       	cpi	r17, 0x41	; 65
+    1f32:	69 f2       	breq	.-102    	; 0x1ece <.L286>
+
+00001f34 <.LM729>:
+    1f34:	14 34       	cpi	r17, 0x44	; 68
+    1f36:	09 f0       	breq	.+2      	; 0x1f3a <.LM730>
+
+00001f38 <L0^A>:
+    1f38:	35 cd       	rjmp	.-1430   	; 0x19a4 <.L167>
+
+00001f3a <.LM730>:
+    1f3a:	0e 94 38 06 	call	0xc70	; 0xc70 <App_isEditedValueValid>
+
+00001f3e <.LM731>:
+    1f3e:	88 23       	and	r24, r24
+    1f40:	81 f2       	breq	.-96     	; 0x1ee2 <.L287>
+
+00001f42 <.LM732>:
+    1f42:	40 91 71 00 	lds	r20, 0x0071	; 0x800071 <g_setDate+0x4>
+    1f46:	60 91 72 00 	lds	r22, 0x0072	; 0x800072 <g_setDate+0x5>
+    1f4a:	80 91 73 00 	lds	r24, 0x0073	; 0x800073 <g_setDate+0x6>
+    1f4e:	90 91 74 00 	lds	r25, 0x0074	; 0x800074 <g_setDate+0x7>
+    1f52:	0e 94 f9 04 	call	0x9f2	; 0x9f2 <App_dayOfWeek>
+
+00001f56 <.LM733>:
+    1f56:	80 93 70 00 	sts	0x0070, r24	; 0x800070 <g_setDate+0x3>
+
+00001f5a <.LM734>:
+    1f5a:	8d e6       	ldi	r24, 0x6D	; 109
+    1f5c:	90 e0       	ldi	r25, 0x00	; 0
+    1f5e:	0e 94 92 02 	call	0x524	; 0x524 <Ds3231_setDateTime>
+
+00001f62 <.LM735>:
+    1f62:	88 23       	and	r24, r24
+    1f64:	99 f2       	breq	.-90     	; 0x1f0c <.L288>
+
+00001f66 <.LM736>:
+    1f66:	88 e0       	ldi	r24, 0x08	; 8
+    1f68:	ed e6       	ldi	r30, 0x6D	; 109
+    1f6a:	f0 e0       	ldi	r31, 0x00	; 0
+    1f6c:	d6 cf       	rjmp	.-84     	; 0x1f1a <.L424>
+
+00001f6e <.L260>:
+    1f6e:	11 34       	cpi	r17, 0x41	; 65
+    1f70:	09 f4       	brne	.+2      	; 0x1f74 <.LM738>
+
+00001f72 <L0^A>:
+    1f72:	ad cf       	rjmp	.-166    	; 0x1ece <.L286>
+
+00001f74 <.LM738>:
+    1f74:	14 34       	cpi	r17, 0x44	; 68
+    1f76:	09 f0       	breq	.+2      	; 0x1f7a <.LM739>
+
+00001f78 <L0^A>:
+    1f78:	15 cd       	rjmp	.-1494   	; 0x19a4 <.L167>
+
+00001f7a <.LM739>:
+    1f7a:	0e 94 38 06 	call	0xc70	; 0xc70 <App_isEditedValueValid>
+
+00001f7e <.LM740>:
+    1f7e:	88 23       	and	r24, r24
+    1f80:	09 f4       	brne	.+2      	; 0x1f84 <.LM741>
+
+00001f82 <L0^A>:
+    1f82:	af cf       	rjmp	.-162    	; 0x1ee2 <.L287>
+
+00001f84 <.LM741>:
+    1f84:	80 91 69 00 	lds	r24, 0x0069	; 0x800069 <g_alarmEdit>
+    1f88:	90 91 6a 00 	lds	r25, 0x006A	; 0x80006a <g_alarmEdit+0x1>
+    1f8c:	90 93 6c 00 	sts	0x006C, r25	; 0x80006c <g_alarm+0x1>
+    1f90:	80 93 6b 00 	sts	0x006B, r24	; 0x80006b <g_alarm>
+
+00001f94 <.LM742>:
+    1f94:	80 91 73 01 	lds	r24, 0x0173	; 0x800173 <g_buzzerSource>
+    1f98:	81 30       	cpi	r24, 0x01	; 1
+    1f9a:	11 f4       	brne	.+4      	; 0x1fa0 <.L289>
+
+00001f9c <.LM743>:
+    1f9c:	0e 94 87 05 	call	0xb0e	; 0xb0e <App_stopBuzzer>
+
+00001fa0 <.L289>:
+    1fa0:	81 e0       	ldi	r24, 0x01	; 1
+    1fa2:	80 93 75 01 	sts	0x0175, r24	; 0x800175 <g_alarmEnabled>
+
+00001fa6 <.LM745>:
+    1fa6:	10 92 74 01 	sts	0x0174, r1	; 0x800174 <g_alarmTriggeredToday>
+    1faa:	bf cf       	rjmp	.-130    	; 0x1f2a <.L290>
+
+00001fac <.L258>:
+    1fac:	11 34       	cpi	r17, 0x41	; 65
+    1fae:	09 f4       	brne	.+2      	; 0x1fb2 <.LM747>
+
+00001fb0 <L0^A>:
+    1fb0:	8e cf       	rjmp	.-228    	; 0x1ece <.L286>
+
+00001fb2 <.LM747>:
+    1fb2:	14 34       	cpi	r17, 0x44	; 68
+    1fb4:	09 f0       	breq	.+2      	; 0x1fb8 <.LM748>
+
+00001fb6 <L0^A>:
+    1fb6:	f6 cc       	rjmp	.-1556   	; 0x19a4 <.L167>
+
+00001fb8 <.LM748>:
+    1fb8:	0e 94 38 06 	call	0xc70	; 0xc70 <App_isEditedValueValid>
+
+00001fbc <.LM749>:
+    1fbc:	88 23       	and	r24, r24
+    1fbe:	09 f4       	brne	.+2      	; 0x1fc2 <.LM750>
+
+00001fc0 <L0^A>:
+    1fc0:	90 cf       	rjmp	.-224    	; 0x1ee2 <.L287>
+
+00001fc2 <.LM750>:
+    1fc2:	80 91 63 00 	lds	r24, 0x0063	; 0x800063 <g_countdownEdit>
+    1fc6:	90 91 64 00 	lds	r25, 0x0064	; 0x800064 <g_countdownEdit+0x1>
+    1fca:	a0 91 65 00 	lds	r26, 0x0065	; 0x800065 <g_countdownEdit+0x2>
+    1fce:	80 93 66 00 	sts	0x0066, r24	; 0x800066 <g_countdownPreset>
+    1fd2:	90 93 67 00 	sts	0x0067, r25	; 0x800067 <g_countdownPreset+0x1>
+    1fd6:	a0 93 68 00 	sts	0x0068, r26	; 0x800068 <g_countdownPreset+0x2>
+
+00001fda <.LM751>:
+    1fda:	10 92 66 01 	sts	0x0166, r1	; 0x800166 <g_countdownRunning>
+
+00001fde <.LM752>:
+    1fde:	80 91 73 01 	lds	r24, 0x0173	; 0x800173 <g_buzzerSource>
+    1fe2:	82 30       	cpi	r24, 0x02	; 2
+    1fe4:	09 f0       	breq	.+2      	; 0x1fe8 <.LM753>
+
+00001fe6 <L0^A>:
+    1fe6:	a1 cf       	rjmp	.-190    	; 0x1f2a <.L290>
+
+00001fe8 <.LM753>:
+    1fe8:	0e 94 87 05 	call	0xb0e	; 0xb0e <App_stopBuzzer>
+    1fec:	9e cf       	rjmp	.-196    	; 0x1f2a <.L290>
+
+00001fee <.L257>:
+    1fee:	14 34       	cpi	r17, 0x44	; 68
+    1ff0:	09 f4       	brne	.+2      	; 0x1ff4 <L0^A+0x2>
+
+00001ff2 <L0^A>:
+    1ff2:	a2 ce       	rjmp	.-700    	; 0x1d38 <.L273>
+    1ff4:	d7 cc       	rjmp	.-1618   	; 0x19a4 <.L167>
+
+00001ff6 <.L161>:
+    1ff6:	63 e0       	ldi	r22, 0x03	; 3
+    1ff8:	06 30       	cpi	r16, 0x06	; 6
+    1ffa:	09 f4       	brne	.+2      	; 0x1ffe <.L295>
+    1ffc:	62 e0       	ldi	r22, 0x02	; 2
+
+00001ffe <.L295>:
+    1ffe:	80 91 79 01 	lds	r24, 0x0179	; 0x800179 <g_editField>
+    2002:	90 e0       	ldi	r25, 0x00	; 0
+    2004:	01 96       	adiw	r24, 0x01	; 1
+
+00002006 <.LM757>:
+    2006:	70 e0       	ldi	r23, 0x00	; 0
+    2008:	0e 94 20 10 	call	0x2040	; 0x2040 <__udivmodhi4>
+
+0000200c <.L166>:
+    200c:	80 93 79 01 	sts	0x0179, r24	; 0x800179 <g_editField>
+
+00002010 <.LM759>:
+    2010:	10 92 78 01 	sts	0x0178, r1	; 0x800178 <g_numericDigits>
+
+00002014 <.L270>:
+    2014:	81 e0       	ldi	r24, 0x01	; 1
+    2016:	80 93 61 00 	sts	0x0061, r24	; 0x800061 <g_screenDirty>
+
+0000201a <.LM761>:
+    201a:	c4 cc       	rjmp	.-1656   	; 0x19a4 <.L167>
+
+0000201c <main>:
+    201c:	0e 94 ad 08 	call	0x115a	; 0x115a <RTC_APP_init>
+
+00002020 <.LM2>:
+    2020:	78 94       	sei
+
+00002022 <.L2>:
+    2022:	0e 94 50 09 	call	0x12a0	; 0x12a0 <RTC_APP_task>
+    2026:	fd cf       	rjmp	.-6      	; 0x2022 <.L2>
+
+00002028 <__udivmodqi4>:
+    2028:	99 1b       	sub	r25, r25
+
+0000202a <.Loc.1>:
+    202a:	79 e0       	ldi	r23, 0x09	; 9
+
+0000202c <.Loc.2>:
+    202c:	04 c0       	rjmp	.+8      	; 0x2036 <__udivmodqi4_ep>
+
+0000202e <__udivmodqi4_loop>:
+    202e:	99 1f       	adc	r25, r25
+
+00002030 <.Loc.4>:
+    2030:	96 17       	cp	r25, r22
+
+00002032 <.Loc.5>:
+    2032:	08 f0       	brcs	.+2      	; 0x2036 <__udivmodqi4_ep>
+
+00002034 <.Loc.6>:
+    2034:	96 1b       	sub	r25, r22
+
+00002036 <__udivmodqi4_ep>:
+    2036:	88 1f       	adc	r24, r24
+
+00002038 <.Loc.8>:
+    2038:	7a 95       	dec	r23
+
+0000203a <.Loc.9>:
+    203a:	c9 f7       	brne	.-14     	; 0x202e <__udivmodqi4_loop>
+
+0000203c <.Loc.10>:
+    203c:	80 95       	com	r24
+
+0000203e <.Loc.11>:
+    203e:	08 95       	ret
+
+00002040 <__udivmodhi4>:
+    2040:	aa 1b       	sub	r26, r26
+
+00002042 <.Loc.1>:
+    2042:	bb 1b       	sub	r27, r27
+
+00002044 <.Loc.2>:
+    2044:	51 e1       	ldi	r21, 0x11	; 17
+
+00002046 <.Loc.3>:
+    2046:	07 c0       	rjmp	.+14     	; 0x2056 <__udivmodhi4_ep>
+
+00002048 <__udivmodhi4_loop>:
+    2048:	aa 1f       	adc	r26, r26
+
+0000204a <.Loc.5>:
+    204a:	bb 1f       	adc	r27, r27
+
+0000204c <.Loc.6>:
+    204c:	a6 17       	cp	r26, r22
+
+0000204e <.Loc.7>:
+    204e:	b7 07       	cpc	r27, r23
+
+00002050 <.Loc.8>:
+    2050:	10 f0       	brcs	.+4      	; 0x2056 <__udivmodhi4_ep>
+
+00002052 <.Loc.9>:
+    2052:	a6 1b       	sub	r26, r22
+
+00002054 <.Loc.10>:
+    2054:	b7 0b       	sbc	r27, r23
+
+00002056 <__udivmodhi4_ep>:
+    2056:	88 1f       	adc	r24, r24
+
+00002058 <.Loc.12>:
+    2058:	99 1f       	adc	r25, r25
+
+0000205a <.Loc.13>:
+    205a:	5a 95       	dec	r21
+
+0000205c <.Loc.14>:
+    205c:	a9 f7       	brne	.-22     	; 0x2048 <__udivmodhi4_loop>
+
+0000205e <.Loc.15>:
+    205e:	80 95       	com	r24
+
+00002060 <.Loc.16>:
+    2060:	90 95       	com	r25
+
+00002062 <.Loc.17>:
+    2062:	bc 01       	movw	r22, r24
+
+00002064 <.Loc.18>:
+    2064:	cd 01       	movw	r24, r26
+
+00002066 <.Loc.19>:
+    2066:	08 95       	ret
+
+00002068 <__udivmodsi4>:
+    2068:	a1 e2       	ldi	r26, 0x21	; 33
+
+0000206a <.Loc.1>:
+    206a:	1a 2e       	mov	r1, r26
+
+0000206c <.Loc.2>:
+    206c:	aa 1b       	sub	r26, r26
+
+0000206e <.Loc.3>:
+    206e:	bb 1b       	sub	r27, r27
+
+00002070 <.Loc.4>:
+    2070:	fd 01       	movw	r30, r26
+
+00002072 <.Loc.5>:
+    2072:	0d c0       	rjmp	.+26     	; 0x208e <__udivmodsi4_ep>
+
+00002074 <__udivmodsi4_loop>:
+    2074:	aa 1f       	adc	r26, r26
+
+00002076 <.Loc.7>:
+    2076:	bb 1f       	adc	r27, r27
+
+00002078 <.Loc.8>:
+    2078:	ee 1f       	adc	r30, r30
+
+0000207a <.Loc.9>:
+    207a:	ff 1f       	adc	r31, r31
+
+0000207c <.Loc.10>:
+    207c:	a2 17       	cp	r26, r18
+
+0000207e <.Loc.11>:
+    207e:	b3 07       	cpc	r27, r19
+
+00002080 <.Loc.12>:
+    2080:	e4 07       	cpc	r30, r20
+
+00002082 <.Loc.13>:
+    2082:	f5 07       	cpc	r31, r21
+
+00002084 <.Loc.14>:
+    2084:	20 f0       	brcs	.+8      	; 0x208e <__udivmodsi4_ep>
+
+00002086 <.Loc.15>:
+    2086:	a2 1b       	sub	r26, r18
+
+00002088 <.Loc.16>:
+    2088:	b3 0b       	sbc	r27, r19
+
+0000208a <.Loc.17>:
+    208a:	e4 0b       	sbc	r30, r20
+
+0000208c <.Loc.18>:
+    208c:	f5 0b       	sbc	r31, r21
+
+0000208e <__udivmodsi4_ep>:
+    208e:	66 1f       	adc	r22, r22
+
+00002090 <.Loc.20>:
+    2090:	77 1f       	adc	r23, r23
+
+00002092 <.Loc.21>:
+    2092:	88 1f       	adc	r24, r24
+
+00002094 <.Loc.22>:
+    2094:	99 1f       	adc	r25, r25
+
+00002096 <.Loc.23>:
+    2096:	1a 94       	dec	r1
+
+00002098 <.Loc.24>:
+    2098:	69 f7       	brne	.-38     	; 0x2074 <__udivmodsi4_loop>
+
+0000209a <.Loc.25>:
+    209a:	60 95       	com	r22
+
+0000209c <.Loc.26>:
+    209c:	70 95       	com	r23
+
+0000209e <.Loc.27>:
+    209e:	80 95       	com	r24
+
+000020a0 <.Loc.28>:
+    20a0:	90 95       	com	r25
+
+000020a2 <.Loc.29>:
+    20a2:	9b 01       	movw	r18, r22
+
+000020a4 <.Loc.30>:
+    20a4:	ac 01       	movw	r20, r24
+
+000020a6 <.Loc.31>:
+    20a6:	bd 01       	movw	r22, r26
+
+000020a8 <.Loc.32>:
+    20a8:	cf 01       	movw	r24, r30
+
+000020aa <.Loc.33>:
+    20aa:	08 95       	ret
+
+000020ac <__tablejump2__>:
+    20ac:	ee 0f       	add	r30, r30
+
+000020ae <.Loc.1>:
+    20ae:	ff 1f       	adc	r31, r31
+
+000020b0 <.Loc.2>:
+    20b0:	05 90       	lpm	r0, Z+
+
+000020b2 <.Loc.3>:
+    20b2:	f4 91       	lpm	r31, Z
+
+000020b4 <.Loc.4>:
+    20b4:	e0 2d       	mov	r30, r0
+
+000020b6 <.Loc.5>:
+    20b6:	09 94       	ijmp
+
+000020b8 <__umulhisi3>:
+    20b8:	a2 9f       	mul	r26, r18
+
+000020ba <.Loc.1>:
+    20ba:	b0 01       	movw	r22, r0
+
+000020bc <.Loc.2>:
+    20bc:	b3 9f       	mul	r27, r19
+
+000020be <.Loc.3>:
+    20be:	c0 01       	movw	r24, r0
+
+000020c0 <.Loc.4>:
+    20c0:	a3 9f       	mul	r26, r19
+
+000020c2 <.Loc.5>:
+    20c2:	70 0d       	add	r23, r0
+
+000020c4 <.Loc.6>:
+    20c4:	81 1d       	adc	r24, r1
+
+000020c6 <.Loc.7>:
+    20c6:	11 24       	eor	r1, r1
+
+000020c8 <.Loc.8>:
+    20c8:	91 1d       	adc	r25, r1
+
+000020ca <.Loc.9>:
+    20ca:	b2 9f       	mul	r27, r18
+
+000020cc <.Loc.10>:
+    20cc:	70 0d       	add	r23, r0
+
+000020ce <.Loc.11>:
+    20ce:	81 1d       	adc	r24, r1
+
+000020d0 <.Loc.12>:
+    20d0:	11 24       	eor	r1, r1
+
+000020d2 <.Loc.13>:
+    20d2:	91 1d       	adc	r25, r1
+
+000020d4 <.Loc.14>:
+    20d4:	08 95       	ret
+
+000020d6 <_exit>:
+    20d6:	f8 94       	cli
+
+000020d8 <__stop_program>:
+    20d8:	ff cf       	rjmp	.-2      	; 0x20d8 <__stop_program>
+
+000020da <L0^A>:
+    20da:	2e 07       	cpc	r18, r30
+    20dc:	91 07       	cpc	r25, r17
+    20de:	f3 07       	cpc	r31, r19
+    20e0:	45 08       	sbc	r4, r5
+    20e2:	58 08       	sbc	r5, r8
+    20e4:	5f 08       	sbc	r5, r15
+    20e6:	64 08       	sbc	r6, r4
+    20e8:	92 08       	sbc	r9, r2
+
+000020ea <.L259>:
+    20ea:	70 0e       	add	r7, r16
+    20ec:	b8 0e       	add	r11, r24
+    20ee:	ce 0e       	add	r12, r30
+    20f0:	f7 0e       	add	r15, r23
+    20f2:	65 0f       	add	r22, r21
+    20f4:	98 0f       	add	r25, r24
+    20f6:	b7 0f       	add	r27, r23
+    20f8:	d6 0f       	add	r29, r22

@@ -1,0 +1,934 @@
+Archive member included to satisfy reference by file (symbol)
+
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodqi4.o)
+                              ./hal/rtc/ds3231_program.o (__udivmodqi4)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+                              ./hal/rtc/ds3231_program.o (__udivmodhi4)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+                              ./mcal/twi/twi_program.o (__udivmodsi4)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+                              /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/crtatmega32.o (exit)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+                              ./app/rtc_app.o (__tablejump2__)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+                              ./hal/keypad/keypad_program.o (__do_copy_data)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+                              ./mcal/timer0/timer0_program.o (__do_clear_bss)
+/opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+                              ./app/rtc_app.o (__umulhisi3)
+
+Merging object attributes
+
+
+There are no discarded input sections
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+text             0x00000000         0x00020000         xr
+data             0x00800060         0x0000ffa0         rw!x
+eeprom           0x00810000         0x00010000         rw!x
+fuse             0x00820000         0x00000002         rw!x
+lock             0x00830000         0x00000400         rw!x
+signature        0x00840000         0x00000400         rw!x
+user_signatures  0x00850000         0x00000400         rw!x
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/crtatmega32.o
+LOAD ./mcal/twi/twi_program.o
+LOAD ./mcal/timer0/timer0_program.o
+LOAD ./mcal/dio/dio_program.o
+LOAD ./hal/rtc/ds3231_program.o
+LOAD ./hal/lcd/lcd_program.o
+LOAD ./hal/keypad/keypad_program.o
+LOAD ./hal/buzzer/buzzer_program.o
+LOAD ./app/rtc_app.o
+LOAD ./main.o
+START GROUP
+LOAD /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a
+LOAD /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libm.a
+LOAD /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libc.a
+LOAD /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/libatmega32.a
+END GROUP
+                0x00000000                        __TEXT_REGION_ORIGIN__ = DEFINED (__TEXT_REGION_ORIGIN__)?__TEXT_REGION_ORIGIN__:0x0
+                0x00020000                        __TEXT_REGION_LENGTH__ = DEFINED (__TEXT_REGION_LENGTH__)?__TEXT_REGION_LENGTH__:0x20000
+                0x00800060                        __DATA_REGION_ORIGIN__ = DEFINED (__DATA_REGION_ORIGIN__)?__DATA_REGION_ORIGIN__:0x800060
+                0x0000ffa0                        __DATA_REGION_LENGTH__ = DEFINED (__DATA_REGION_LENGTH__)?__DATA_REGION_LENGTH__:0xffa0
+                0x00010000                        __EEPROM_REGION_LENGTH__ = DEFINED (__EEPROM_REGION_LENGTH__)?__EEPROM_REGION_LENGTH__:0x10000
+                [0x00000002]                      __FUSE_REGION_LENGTH__ = DEFINED (__FUSE_REGION_LENGTH__)?__FUSE_REGION_LENGTH__:0x400
+                0x00000400                        __LOCK_REGION_LENGTH__ = DEFINED (__LOCK_REGION_LENGTH__)?__LOCK_REGION_LENGTH__:0x400
+                0x00000400                        __SIGNATURE_REGION_LENGTH__ = DEFINED (__SIGNATURE_REGION_LENGTH__)?__SIGNATURE_REGION_LENGTH__:0x400
+                0x00000400                        __USER_SIGNATURE_REGION_LENGTH__ = DEFINED (__USER_SIGNATURE_REGION_LENGTH__)?__USER_SIGNATURE_REGION_LENGTH__:0x400
+
+.hash
+ *(.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rela.init
+ *(.rela.init)
+
+.rel.text
+ *(.rel.text)
+ *(.rel.text.*)
+ *(.rel.gnu.linkonce.t*)
+
+.rela.text
+ *(.rela.text)
+ *(.rela.text.*)
+ *(.rela.gnu.linkonce.t*)
+
+.rel.fini
+ *(.rel.fini)
+
+.rela.fini
+ *(.rela.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+ *(.rel.rodata.*)
+ *(.rel.gnu.linkonce.r*)
+
+.rela.rodata
+ *(.rela.rodata)
+ *(.rela.rodata.*)
+ *(.rela.gnu.linkonce.r*)
+
+.rel.data
+ *(.rel.data)
+ *(.rel.data.*)
+ *(.rel.gnu.linkonce.d*)
+
+.rela.data
+ *(.rela.data)
+ *(.rela.data.*)
+ *(.rela.gnu.linkonce.d*)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rela.ctors
+ *(.rela.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rela.dtors
+ *(.rela.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rela.got
+ *(.rela.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rela.bss
+ *(.rela.bss)
+
+.rel.plt
+ *(.rel.plt)
+
+.rela.plt
+ *(.rela.plt)
+
+.text           0x00000000     0x20fa
+ *(.vectors)
+ .vectors       0x00000000       0x54 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/crtatmega32.o
+                0x00000000                __vectors
+ *(.vectors)
+                0x00000054                        __progmem_start = .
+ *(.progmem)
+ *(.progmem.*)
+                0x00000054                        __progmem_end = .
+                0x00000001                        ASSERT (((__progmem_start == __progmem_end) || (__progmem_end <= 0x10000)), .progmem section exceeds 0x10000)
+                0x00000054                        . = ALIGN (0x2)
+                0x00000054                        __trampolines_start = .
+ *(.trampolines)
+ .trampolines   0x00000054        0x0 linker stubs
+ *(.trampolines*)
+                0x00000054                        __trampolines_end = .
+                0x00000054                        . = ALIGN (0x2)
+ *(.lowtext)
+ *(.lowtext*)
+                0x00000054                        __ctors_start = .
+ *(.ctors)
+                0x00000054                        __ctors_end = .
+                0x00000054                        __dtors_start = .
+ *(.dtors)
+                0x00000054                        __dtors_end = .
+ SORT_BY_NAME(*)(.ctors)
+ SORT_BY_NAME(*)(.dtors)
+ *(.init0)
+ .init0         0x00000054        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/crtatmega32.o
+                0x00000054                __init
+ *(.init0)
+ *(.init1)
+ *(.init1)
+ *(.init2)
+ .init2         0x00000054        0xc /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/crtatmega32.o
+ *(.init2)
+ *(.init3)
+ *(.init3)
+ *(.init4)
+ .init4         0x00000060       0x16 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+                0x00000060                __do_copy_data
+ .init4         0x00000076       0x10 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+                0x00000076                __do_clear_bss
+ *(.init4)
+ *(.init5)
+ *(.init5)
+ *(.init6)
+ *(.init6)
+ *(.init7)
+ *(.init7)
+ *(.init8)
+ *(.init8)
+ *(.init9)
+ .init9         0x00000086        0x8 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/crtatmega32.o
+ *(.init9)
+ *(.text)
+ .text          0x0000008e        0x4 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/crtatmega32.o
+                0x0000008e                __vector_20
+                0x0000008e                __vector_12
+                0x0000008e                __bad_interrupt
+                0x0000008e                __vector_6
+                0x0000008e                __vector_3
+                0x0000008e                __vector_11
+                0x0000008e                __vector_13
+                0x0000008e                __vector_17
+                0x0000008e                __vector_19
+                0x0000008e                __vector_7
+                0x0000008e                __vector_5
+                0x0000008e                __vector_4
+                0x0000008e                __vector_9
+                0x0000008e                __vector_2
+                0x0000008e                __vector_15
+                0x0000008e                __vector_8
+                0x0000008e                __vector_14
+                0x0000008e                __vector_16
+                0x0000008e                __vector_18
+                0x0000008e                __vector_1
+ .text          0x00000092        0x0 ./mcal/twi/twi_program.o
+ .text          0x00000092        0x0 ./mcal/timer0/timer0_program.o
+ .text          0x00000092        0x0 ./mcal/dio/dio_program.o
+ .text          0x00000092        0x0 ./hal/rtc/ds3231_program.o
+ .text          0x00000092        0x0 ./hal/lcd/lcd_program.o
+ .text          0x00000092        0x0 ./hal/keypad/keypad_program.o
+ .text          0x00000092        0x0 ./hal/buzzer/buzzer_program.o
+ .text          0x00000092        0x0 ./app/rtc_app.o
+ .text          0x00000092        0x0 ./main.o
+ .text          0x00000092        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodqi4.o)
+ .text          0x00000092        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .text          0x00000092        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .text          0x00000092        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .text          0x00000092        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .text          0x00000092        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .text          0x00000092        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .text          0x00000092        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+                0x00000092                        . = ALIGN (0x2)
+ *(.text.*)
+ .text.TWI_waitForInterrupt
+                0x00000092       0x2a ./mcal/twi/twi_program.o
+ .text.TWI_init
+                0x000000bc       0x5a ./mcal/twi/twi_program.o
+                0x000000bc                TWI_init
+ .text.TWI_start
+                0x00000116       0x58 ./mcal/twi/twi_program.o
+                0x00000116                TWI_start
+ .text.TWI_stop
+                0x0000016e        0x6 ./mcal/twi/twi_program.o
+                0x0000016e                TWI_stop
+ .text.TWI_write
+                0x00000174       0x1c ./mcal/twi/twi_program.o
+                0x00000174                TWI_write
+ .text.TWI_readAck
+                0x00000190       0x28 ./mcal/twi/twi_program.o
+                0x00000190                TWI_readAck
+ .text.TWI_readNack
+                0x000001b8       0x28 ./mcal/twi/twi_program.o
+                0x000001b8                TWI_readNack
+ .text.Timer0_init1ms
+                0x000001e0       0x26 ./mcal/timer0/timer0_program.o
+                0x000001e0                Timer0_init1ms
+ .text.Timer0_getMillis
+                0x00000206       0x3e ./mcal/timer0/timer0_program.o
+                0x00000206                Timer0_getMillis
+ .text.__vector_default
+                0x00000244        0x2 ./mcal/timer0/timer0_program.o
+                0x00000244                __vector_default
+ .text.__vector_10
+                0x00000246       0x46 ./mcal/timer0/timer0_program.o
+                0x00000246                __vector_10
+ .text.DIO_getPORT
+                0x0000028c       0x1c ./mcal/dio/dio_program.o
+ .text.DIO_setPinDirection
+                0x000002a8       0x56 ./mcal/dio/dio_program.o
+                0x000002a8                DIO_setPinDirection
+ .text.DIO_setPinValue
+                0x000002fe       0x32 ./mcal/dio/dio_program.o
+                0x000002fe                DIO_setPinValue
+ .text.DIO_getPinValue
+                0x00000330       0x2e ./mcal/dio/dio_program.o
+                0x00000330                DIO_getPinValue
+ .text.DIO_togglePinValue
+                0x0000035e       0x20 ./mcal/dio/dio_program.o
+                0x0000035e                DIO_togglePinValue
+ .text.DIO_activePullUpResistance
+                0x0000037e       0x20 ./mcal/dio/dio_program.o
+                0x0000037e                DIO_activePullUpResistance
+ .text.DIO_setPortDirection
+                0x0000039e       0x1c ./mcal/dio/dio_program.o
+                0x0000039e                DIO_setPortDirection
+ .text.DIO_setPortValue
+                0x000003ba       0x10 ./mcal/dio/dio_program.o
+                0x000003ba                DIO_setPortValue
+ .text.DIO_getPortValue
+                0x000003ca       0x20 ./mcal/dio/dio_program.o
+                0x000003ca                DIO_getPortValue
+ .text.DIO_togglePortValue
+                0x000003ea        0xe ./mcal/dio/dio_program.o
+                0x000003ea                DIO_togglePortValue
+ .text.Ds3231_bcdToDecimal
+                0x000003f8       0x12 ./hal/rtc/ds3231_program.o
+ .text.Ds3231_init
+                0x0000040a        0xc ./hal/rtc/ds3231_program.o
+                0x0000040a                Ds3231_init
+ .text.Ds3231_getDateTime
+                0x00000416      0x10e ./hal/rtc/ds3231_program.o
+                0x00000416                Ds3231_getDateTime
+ .text.Ds3231_setDateTime
+                0x00000524       0xe6 ./hal/rtc/ds3231_program.o
+                0x00000524                Ds3231_setDateTime
+ .text.Ds3231_isOscillatorStopped
+                0x0000060a       0x60 ./hal/rtc/ds3231_program.o
+                0x0000060a                Ds3231_isOscillatorStopped
+ .text.Ds3231_clearOscillatorStop
+                0x0000066a       0x74 ./hal/rtc/ds3231_program.o
+                0x0000066a                Ds3231_clearOscillatorStop
+ .text.LCD_sendNibble
+                0x000006de       0x68 ./hal/lcd/lcd_program.o
+ .text.LCD_sendCommand
+                0x00000746       0x40 ./hal/lcd/lcd_program.o
+                0x00000746                LCD_sendCommand
+ .text.LCD_displayCharacter
+                0x00000786       0x2c ./hal/lcd/lcd_program.o
+                0x00000786                LCD_displayCharacter
+ .text.LCD_displayString
+                0x000007b2       0x18 ./hal/lcd/lcd_program.o
+                0x000007b2                LCD_displayString
+ .text.LCD_goToRowColumn
+                0x000007ca       0x10 ./hal/lcd/lcd_program.o
+                0x000007ca                LCD_goToRowColumn
+ .text.LCD_displayStringRowColumn
+                0x000007da       0x18 ./hal/lcd/lcd_program.o
+                0x000007da                LCD_displayStringRowColumn
+ .text.LCD_clear
+                0x000007f2        0x6 ./hal/lcd/lcd_program.o
+                0x000007f2                LCD_clear
+ .text.LCD_home
+                0x000007f8        0x6 ./hal/lcd/lcd_program.o
+                0x000007f8                LCD_home
+ .text.LCD_init
+                0x000007fe       0xba ./hal/lcd/lcd_program.o
+                0x000007fe                LCD_init
+ .text.Keypad_init
+                0x000008b8       0x10 ./hal/keypad/keypad_program.o
+                0x000008b8                Keypad_init
+ .text.Keypad_getKey
+                0x000008c8       0xc4 ./hal/keypad/keypad_program.o
+                0x000008c8                Keypad_getKey
+ .text.Buzzer_init
+                0x0000098c        0x6 ./hal/buzzer/buzzer_program.o
+                0x0000098c                Buzzer_init
+ .text.Buzzer_start
+                0x00000992        0xc ./hal/buzzer/buzzer_program.o
+                0x00000992                Buzzer_start
+ .text.Buzzer_stop
+                0x0000099e        0x8 ./hal/buzzer/buzzer_program.o
+                0x0000099e                Buzzer_stop
+ .text.Buzzer_isOn
+                0x000009a6        0x6 ./hal/buzzer/buzzer_program.o
+                0x000009a6                Buzzer_isOn
+ .text.App_daysInMonth
+                0x000009ac       0x46 ./app/rtc_app.o
+ .text.App_dayOfWeek
+                0x000009f2       0x54 ./app/rtc_app.o
+ .text.App_formatTime
+                0x00000a46       0x3a ./app/rtc_app.o
+ .text.App_formatDate
+                0x00000a80       0x76 ./app/rtc_app.o
+ .text.App_exitEditMode
+                0x00000af6       0x18 ./app/rtc_app.o
+ .text.App_stopBuzzer
+                0x00000b0e       0x18 ./app/rtc_app.o
+ .text.App_isInputErrorActive
+                0x00000b26       0x5c ./app/rtc_app.o
+ .text.App_enterMode
+                0x00000b82       0x34 ./app/rtc_app.o
+ .text.App_cycleMode
+                0x00000bb6       0x28 ./app/rtc_app.o
+ .text.App_setInputError
+                0x00000bde       0x28 ./app/rtc_app.o
+ .text.App_applyBlinkMask
+                0x00000c06       0x1e ./app/rtc_app.o
+ .text.App_isValidDateTime
+                0x00000c24       0x4c ./app/rtc_app.o
+ .text.App_isEditedValueValid
+                0x00000c70       0x66 ./app/rtc_app.o
+ .text.App_padLine.constprop.0
+                0x00000cd6       0x38 ./app/rtc_app.o
+ .text.App_writeLine
+                0x00000d0e       0x42 ./app/rtc_app.o
+ .text.App_renderEditMode
+                0x00000d50       0xd2 ./app/rtc_app.o
+ .text.App_showCurrentScreen
+                0x00000e22      0x338 ./app/rtc_app.o
+ .text.RTC_APP_init
+                0x0000115a      0x146 ./app/rtc_app.o
+                0x0000115a                RTC_APP_init
+ .text.RTC_APP_task
+                0x000012a0      0xd7c ./app/rtc_app.o
+                0x000012a0                RTC_APP_task
+ .text.startup.main
+                0x0000201c        0xc ./main.o
+                0x0000201c                main
+ .text.libgcc.mul
+                0x00002028        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodqi4.o)
+ .text.libgcc.div
+                0x00002028       0x18 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodqi4.o)
+                0x00002028                __udivmodqi4
+ .text.libgcc   0x00002040        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodqi4.o)
+ .text.libgcc.prologue
+                0x00002040        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodqi4.o)
+ .text.libgcc.builtins
+                0x00002040        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodqi4.o)
+ .text.libgcc.fmul
+                0x00002040        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodqi4.o)
+ .text.libgcc.fixed
+                0x00002040        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodqi4.o)
+ .text.libgcc.mul
+                0x00002040        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .text.libgcc.div
+                0x00002040       0x28 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+                0x00002040                __udivmodhi4
+ .text.libgcc   0x00002068        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .text.libgcc.prologue
+                0x00002068        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .text.libgcc.builtins
+                0x00002068        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .text.libgcc.fmul
+                0x00002068        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .text.libgcc.fixed
+                0x00002068        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .text.libgcc.mul
+                0x00002068        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .text.libgcc.div
+                0x00002068       0x44 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+                0x00002068                __udivmodsi4
+ .text.libgcc   0x000020ac        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .text.libgcc.prologue
+                0x000020ac        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .text.libgcc.builtins
+                0x000020ac        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .text.libgcc.fmul
+                0x000020ac        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .text.libgcc.fixed
+                0x000020ac        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .text.libgcc.mul
+                0x000020ac        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .text.libgcc.div
+                0x000020ac        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .text.libgcc   0x000020ac        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .text.libgcc.prologue
+                0x000020ac        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .text.libgcc.builtins
+                0x000020ac        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .text.libgcc.fmul
+                0x000020ac        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .text.libgcc.fixed
+                0x000020ac        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .text.libgcc.mul
+                0x000020ac        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .text.libgcc.div
+                0x000020ac        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .text.libgcc   0x000020ac        0xc /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+                0x000020ac                __tablejump2__
+ .text.libgcc.prologue
+                0x000020b8        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .text.libgcc.builtins
+                0x000020b8        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .text.libgcc.fmul
+                0x000020b8        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .text.libgcc.fixed
+                0x000020b8        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .text.libgcc.mul
+                0x000020b8        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .text.libgcc.div
+                0x000020b8        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .text.libgcc   0x000020b8        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .text.libgcc.prologue
+                0x000020b8        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .text.libgcc.builtins
+                0x000020b8        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .text.libgcc.fmul
+                0x000020b8        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .text.libgcc.fixed
+                0x000020b8        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .text.libgcc.mul
+                0x000020b8        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .text.libgcc.div
+                0x000020b8        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .text.libgcc   0x000020b8        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .text.libgcc.prologue
+                0x000020b8        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .text.libgcc.builtins
+                0x000020b8        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .text.libgcc.fmul
+                0x000020b8        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .text.libgcc.fixed
+                0x000020b8        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .text.libgcc.mul
+                0x000020b8       0x1e /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+                0x000020b8                __umulhisi3
+ .text.libgcc.div
+                0x000020d6        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+ .text.libgcc   0x000020d6        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+ .text.libgcc.prologue
+                0x000020d6        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+ .text.libgcc.builtins
+                0x000020d6        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+ .text.libgcc.fmul
+                0x000020d6        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+ .text.libgcc.fixed
+                0x000020d6        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+                0x000020d6                        . = ALIGN (0x2)
+ *(.fini9)
+ .fini9         0x000020d6        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+                0x000020d6                exit
+                0x000020d6                _exit
+ *(.fini9)
+ *(.fini8)
+ *(.fini8)
+ *(.fini7)
+ *(.fini7)
+ *(.fini6)
+ *(.fini6)
+ *(.fini5)
+ *(.fini5)
+ *(.fini4)
+ *(.fini4)
+ *(.fini3)
+ *(.fini3)
+ *(.fini2)
+ *(.fini2)
+ *(.fini1)
+ *(.fini1)
+ *(.fini0)
+ .fini0         0x000020d6        0x4 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ *(.fini0)
+ *(.hightext)
+ *(.hightext*)
+ *(.progmemx)
+ *(.progmemx.*)
+                0x000020da                        . = ALIGN (0x2)
+ *(.jumptables)
+ *(.jumptables*)
+ .jumptables.gcc.App_showCurrentScreen
+                0x000020da       0x10 ./app/rtc_app.o
+ .jumptables.gcc.RTC_APP_task
+                0x000020ea       0x10 ./app/rtc_app.o
+                0x000020fa                        _etext = .
+
+.data           0x00800060       0xec load address 0x000020fa
+                0x00800060                        PROVIDE (__data_start = .)
+ *(.data)
+ .data          0x00800060        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/crtatmega32.o
+ .data          0x00800060        0x0 ./mcal/twi/twi_program.o
+ .data          0x00800060        0x0 ./mcal/timer0/timer0_program.o
+ .data          0x00800060        0x0 ./mcal/dio/dio_program.o
+ .data          0x00800060        0x0 ./hal/rtc/ds3231_program.o
+ .data          0x00800060        0x0 ./hal/lcd/lcd_program.o
+ .data          0x00800060        0x0 ./hal/keypad/keypad_program.o
+ .data          0x00800060        0x0 ./hal/buzzer/buzzer_program.o
+ .data          0x00800060        0x0 ./app/rtc_app.o
+ .data          0x00800060        0x0 ./main.o
+ .data          0x00800060        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodqi4.o)
+ .data          0x00800060        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .data          0x00800060        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .data          0x00800060        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .data          0x00800060        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .data          0x00800060        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .data          0x00800060        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .data          0x00800060        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+ *(.data*)
+ .data.g_cursorVisible
+                0x00800060        0x1 ./app/rtc_app.o
+ .data.g_screenDirty
+                0x00800061        0x1 ./app/rtc_app.o
+ .data.g_lastShownMode
+                0x00800062        0x1 ./app/rtc_app.o
+ .data.g_countdownEdit
+                0x00800063        0x3 ./app/rtc_app.o
+ .data.g_countdownPreset
+                0x00800066        0x3 ./app/rtc_app.o
+ .data.g_alarmEdit
+                0x00800069        0x2 ./app/rtc_app.o
+ .data.g_alarm  0x0080006b        0x2 ./app/rtc_app.o
+ .data.g_setDate
+                0x0080006d        0x8 ./app/rtc_app.o
+ .data.g_setTime
+                0x00800075        0x8 ./app/rtc_app.o
+ .data.g_currentTime
+                0x0080007d        0x8 ./app/rtc_app.o
+ *(.gnu.linkonce.d*)
+ *(.rodata)
+ *(.rodata*)
+ .rodata.keyMap.1751
+                0x00800085       0x10 ./hal/keypad/keypad_program.o
+ .rodata.columnPins.1753
+                0x00800095        0x4 ./hal/keypad/keypad_program.o
+ .rodata.rowPins.1752
+                0x00800099        0x4 ./hal/keypad/keypad_program.o
+ .rodata.App_renderEditMode.str1.1
+                0x0080009d       0x97 ./app/rtc_app.o
+                                 0x1e (size before relaxing)
+ .rodata.App_showCurrentScreen.str1.1
+                0x00800134        0x0 ./app/rtc_app.o
+                                 0x79 (size before relaxing)
+ .rodata.days.1696
+                0x00800134        0xc ./app/rtc_app.o
+ .rodata.offset.1705
+                0x00800140        0xc ./app/rtc_app.o
+ *(.gnu.linkonce.r*)
+                0x0080014c                        . = ALIGN (0x2)
+                0x0080014c                        _edata = .
+                0x0080014c                        PROVIDE (__data_end = .)
+
+.bss            0x0080014c       0x30
+                0x0080014c                        PROVIDE (__bss_start = .)
+ *(.bss)
+ .bss           0x0080014c        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/crtatmega32.o
+ .bss           0x0080014c        0x0 ./mcal/twi/twi_program.o
+ .bss           0x0080014c        0x0 ./mcal/timer0/timer0_program.o
+ .bss           0x0080014c        0x0 ./mcal/dio/dio_program.o
+ .bss           0x0080014c        0x0 ./hal/rtc/ds3231_program.o
+ .bss           0x0080014c        0x0 ./hal/lcd/lcd_program.o
+ .bss           0x0080014c        0x0 ./hal/keypad/keypad_program.o
+ .bss           0x0080014c        0x0 ./hal/buzzer/buzzer_program.o
+ .bss           0x0080014c        0x0 ./app/rtc_app.o
+ .bss           0x0080014c        0x0 ./main.o
+ .bss           0x0080014c        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodqi4.o)
+ .bss           0x0080014c        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .bss           0x0080014c        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .bss           0x0080014c        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .bss           0x0080014c        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .bss           0x0080014c        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .bss           0x0080014c        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .bss           0x0080014c        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+ *(.bss*)
+ .bss.g_millis  0x0080014c        0x4 ./mcal/timer0/timer0_program.o
+ .bss.lockedKey.1769
+                0x00800150        0x1 ./hal/keypad/keypad_program.o
+ .bss.stableCount.1770
+                0x00800151        0x1 ./hal/keypad/keypad_program.o
+ .bss.lastSample.1768
+                0x00800152        0x1 ./hal/keypad/keypad_program.o
+ .bss.g_buzzerActive
+                0x00800153        0x1 ./hal/buzzer/buzzer_program.o
+ .bss.g_inputErrorStartedAtMs
+                0x00800154        0x4 ./app/rtc_app.o
+ .bss.g_inputError
+                0x00800158        0x1 ./app/rtc_app.o
+ .bss.g_rtcError
+                0x00800159        0x1 ./app/rtc_app.o
+ .bss.g_lastCursorBlinkMs
+                0x0080015a        0x4 ./app/rtc_app.o
+ .bss.g_lastRtcReadMs
+                0x0080015e        0x4 ./app/rtc_app.o
+ .bss.g_buzzerStopAtMs
+                0x00800162        0x4 ./app/rtc_app.o
+ .bss.g_countdownRunning
+                0x00800166        0x1 ./app/rtc_app.o
+ .bss.g_stopwatchRunning
+                0x00800167        0x1 ./app/rtc_app.o
+ .bss.g_countdownBaseMs
+                0x00800168        0x4 ./app/rtc_app.o
+ .bss.g_stopwatchBaseMs
+                0x0080016c        0x4 ./app/rtc_app.o
+ .bss.g_stopwatch
+                0x00800170        0x3 ./app/rtc_app.o
+ .bss.g_buzzerSource
+                0x00800173        0x1 ./app/rtc_app.o
+ .bss.g_alarmTriggeredToday
+                0x00800174        0x1 ./app/rtc_app.o
+ .bss.g_alarmEnabled
+                0x00800175        0x1 ./app/rtc_app.o
+ .bss.g_previousFieldValue
+                0x00800176        0x2 ./app/rtc_app.o
+ .bss.g_numericDigits
+                0x00800178        0x1 ./app/rtc_app.o
+ .bss.g_editField
+                0x00800179        0x1 ./app/rtc_app.o
+ .bss.g_returnMode
+                0x0080017a        0x1 ./app/rtc_app.o
+ .bss.g_mode    0x0080017b        0x1 ./app/rtc_app.o
+ *(COMMON)
+                0x0080017c                        PROVIDE (__bss_end = .)
+                0x000020fa                        __data_load_start = LOADADDR (.data)
+                0x000021e6                        __data_load_end = (__data_load_start + SIZEOF (.data))
+
+.noinit         0x0080017c        0x0
+                [!provide]                        PROVIDE (__noinit_start = .)
+ *(.noinit .noinit.* .gnu.linkonce.n.*)
+                [!provide]                        PROVIDE (__noinit_end = .)
+                0x0080017c                        _end = .
+                [!provide]                        PROVIDE (__heap_start = .)
+                0x00000000                        __flmap_init_label = DEFINED (__flmap_noinit_start)?__flmap_noinit_start:0x0
+                0x00000000                        __flmap = DEFINED (__flmap)?__flmap:0x0
+
+.eeprom         0x00810000        0x0
+ *(.eeprom*)
+                0x00810000                        __eeprom_end = .
+
+.fuse
+ *(.fuse)
+ *(.lfuse)
+ *(.hfuse)
+ *(.efuse)
+
+.lock
+ *(.lock*)
+
+.signature
+ *(.signature*)
+
+.stab           0x00000000     0x63cc
+ *(.stab)
+ .stab          0x00000000      0x954 ./mcal/twi/twi_program.o
+ .stab          0x00000954      0x4bc ./mcal/timer0/timer0_program.o
+                                0x684 (size before relaxing)
+ .stab          0x00000e10      0x654 ./mcal/dio/dio_program.o
+                                0x81c (size before relaxing)
+ .stab          0x00001464      0xac8 ./hal/rtc/ds3231_program.o
+                                0xc90 (size before relaxing)
+ .stab          0x00001f2c      0x840 ./hal/lcd/lcd_program.o
+                                0xa08 (size before relaxing)
+ .stab          0x0000276c      0x5e8 ./hal/keypad/keypad_program.o
+                                0x7b0 (size before relaxing)
+ .stab          0x00002d54      0x468 ./hal/buzzer/buzzer_program.o
+                                0x630 (size before relaxing)
+ .stab          0x000031bc     0x2f04 ./app/rtc_app.o
+                               0x30d8 (size before relaxing)
+ .stab          0x000060c0      0x30c ./main.o
+                                0x4e0 (size before relaxing)
+
+.stabstr        0x00000000     0x23a6
+ *(.stabstr)
+ .stabstr       0x00000000     0x23a6 ./mcal/twi/twi_program.o
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x00000000       0x24
+ *(.comment)
+ .comment       0x00000000       0x24 ./mcal/twi/twi_program.o
+                                 0x25 (size before relaxing)
+ .comment       0x00000024        0x0 ./mcal/timer0/timer0_program.o
+                                 0x25 (size before relaxing)
+ .comment       0x00000024        0x0 ./mcal/dio/dio_program.o
+                                 0x25 (size before relaxing)
+ .comment       0x00000024        0x0 ./hal/rtc/ds3231_program.o
+                                 0x25 (size before relaxing)
+ .comment       0x00000024        0x0 ./hal/lcd/lcd_program.o
+                                 0x25 (size before relaxing)
+ .comment       0x00000024        0x0 ./hal/keypad/keypad_program.o
+                                 0x25 (size before relaxing)
+ .comment       0x00000024        0x0 ./hal/buzzer/buzzer_program.o
+                                 0x25 (size before relaxing)
+ .comment       0x00000024        0x0 ./app/rtc_app.o
+                                 0x25 (size before relaxing)
+ .comment       0x00000024        0x0 ./main.o
+                                 0x25 (size before relaxing)
+
+.note.gnu.avr.deviceinfo
+                0x00000000       0x3c
+ .note.gnu.avr.deviceinfo
+                0x00000000       0x3c /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/crtatmega32.o
+
+.gnu.build.attributes
+ *(.gnu.build.attributes .gnu.build.attributes.*)
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000      0x100
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodqi4.o)
+ .debug_aranges
+                0x00000020       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .debug_aranges
+                0x00000040       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .debug_aranges
+                0x00000060       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .debug_aranges
+                0x00000080       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .debug_aranges
+                0x000000a0       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .debug_aranges
+                0x000000c0       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .debug_aranges
+                0x000000e0       0x20 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x00000000      0x616
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x00000000      0x4e6 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/crtatmega32.o
+ .debug_info    0x000004e6       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodqi4.o)
+ .debug_info    0x0000050c       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .debug_info    0x00000532       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .debug_info    0x00000558       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .debug_info    0x0000057e       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .debug_info    0x000005a4       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .debug_info    0x000005ca       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .debug_info    0x000005f0       0x26 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+
+.debug_abbrev   0x00000000      0x543
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000      0x4a3 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/crtatmega32.o
+ .debug_abbrev  0x000004a3       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodqi4.o)
+ .debug_abbrev  0x000004b7       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .debug_abbrev  0x000004cb       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .debug_abbrev  0x000004df       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .debug_abbrev  0x000004f3       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .debug_abbrev  0x00000507       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .debug_abbrev  0x0000051b       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .debug_abbrev  0x0000052f       0x14 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+
+.debug_line     0x00000000      0x535
+ *(.debug_line .debug_line.* .debug_line_end)
+ .debug_line    0x00000000       0x1d /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/crtatmega32.o
+ .debug_line    0x0000001d       0x9a /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodqi4.o)
+ .debug_line    0x000000b7       0xca /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+ .debug_line    0x00000181      0x11e /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+ .debug_line    0x0000029f       0x5e /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+ .debug_line    0x000002fd       0x76 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+ .debug_line    0x00000373       0x94 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+ .debug_line    0x00000407       0x82 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+ .debug_line    0x00000489       0xac /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+
+.debug_frame
+ *(.debug_frame)
+
+.debug_str      0x00000000      0x21b
+ *(.debug_str)
+ .debug_str     0x00000000      0x196 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/../../../../../../avr/lib/avr5/crtatmega32.o
+ .debug_str     0x00000196       0x85 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodqi4.o)
+ .debug_str     0x0000021b        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodhi4.o)
+                                 0x85 (size before relaxing)
+ .debug_str     0x0000021b        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_udivmodsi4.o)
+                                 0x85 (size before relaxing)
+ .debug_str     0x0000021b        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_exit.o)
+                                 0x85 (size before relaxing)
+ .debug_str     0x0000021b        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_tablejump2.o)
+                                 0x85 (size before relaxing)
+ .debug_str     0x0000021b        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_copy_data.o)
+                                 0x85 (size before relaxing)
+ .debug_str     0x0000021b        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_clear_bss.o)
+                                 0x85 (size before relaxing)
+ .debug_str     0x0000021b        0x0 /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/avr5/libgcc.a(_umulhisi3.o)
+                                 0x85 (size before relaxing)
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges
+ *(.debug_ranges)
+
+.debug_addr
+ *(.debug_addr)
+
+.debug_line_str
+ *(.debug_line_str)
+
+.debug_loclists
+ *(.debug_loclists)
+
+.debug_macro
+ *(.debug_macro)
+
+.debug_names
+ *(.debug_names)
+
+.debug_rnglists
+ *(.debug_rnglists)
+
+.debug_str_offsets
+ *(.debug_str_offsets)
+
+.debug_sup
+ *(.debug_sup)
+OUTPUT(ourRTCproject.elf elf32-avr)
+LOAD linker stubs
