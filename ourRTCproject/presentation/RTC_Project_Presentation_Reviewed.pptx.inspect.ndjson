@@ -1,0 +1,337 @@
+{"kind":"deck","id":"pr/cov3y1","name":"Deck"}
+{"kind":"layout","layoutId":"/ppt/slideMasters/slideMaster1.xml","name":"","type":"master","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"body","type":"body","textPreview":"Click to edit Master text styles | Second level | Third level | Fourth level | Fifth level"},{"name":"dateTime","type":"dateTime","textPreview":"8/9/26"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout1.xml","name":"Title Slide","type":"title","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"subtitle","type":"subtitle","textPreview":"Click to edit Master subtitle style"},{"name":"dateTime","type":"dateTime","textPreview":"8/9/26"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout2.xml","name":"Title and Content","type":"obj","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"content placeholder 2","textPreview":"Click to edit Master text styles | Second level | Third level | Fourth level | Fifth level"},{"name":"dateTime","type":"dateTime","textPreview":"8/9/26"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout3.xml","name":"Section Header","type":"secHead","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"body","type":"body","textPreview":"Click to edit Master text styles"},{"name":"dateTime","type":"dateTime","textPreview":"8/9/26"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout4.xml","name":"Two Content","type":"twoObj","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"content placeholder 2","textPreview":"Click to edit Master text styles | Second level | Third level | Fourth level | Fifth level"},{"name":"content placeholder 3","textPreview":"Click to edit Master text styles | Second level | Third level | Fourth level | Fifth level"},{"name":"dateTime","type":"dateTime","textPreview":"8/9/26"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout5.xml","name":"Comparison","type":"twoTxTwoObj","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"body","type":"body","textPreview":"Click to edit Master text styles"},{"name":"content placeholder 3","textPreview":"Click to edit Master text styles | Second level | Third level | Fourth level | Fifth level"},{"name":"body","type":"body","textPreview":"Click to edit Master text styles"},{"name":"content placeholder 5","textPreview":"Click to edit Master text styles | Second level | Third level | Fourth level | Fifth level"},{"name":"dateTime","type":"dateTime","textPreview":"8/9/26"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout6.xml","name":"Title Only","type":"titleOnly","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"dateTime","type":"dateTime","textPreview":"8/9/26"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout7.xml","name":"Blank","type":"blank","placeholders":[{"name":"dateTime","type":"dateTime","textPreview":"8/9/26"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout8.xml","name":"Content with Caption","type":"objTx","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"content placeholder 2","textPreview":"Click to edit Master text styles | Second level | Third level | Fourth level | Fifth level"},{"name":"body","type":"body","textPreview":"Click to edit Master text styles"},{"name":"dateTime","type":"dateTime","textPreview":"8/9/26"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout9.xml","name":"Picture with Caption","type":"picTx","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"picture","type":"picture"},{"name":"body","type":"body","textPreview":"Click to edit Master text styles"},{"name":"dateTime","type":"dateTime","textPreview":"8/9/26"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout10.xml","name":"Title and Vertical Text","type":"vertTx","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"body","type":"body","textPreview":"Click to edit Master text styles | Second level | Third level | Fourth level | Fifth level"},{"name":"dateTime","type":"dateTime","textPreview":"8/9/26"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout11.xml","name":"Vertical Title and Text","type":"vertTitleAndTx","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"body","type":"body","textPreview":"Click to edit Master text styles | Second level | Third level | Fourth level | Fifth level"},{"name":"dateTime","type":"dateTime","textPreview":"8/9/26"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"slide","id":"sl/y90nupkv","slide":1,"title":"Digital Real-Time Clock","textShapes":8}
+{"kind":"shape","id":"sh/547294r6","slide":1,"name":"Rectangle 1","bbox":[0,0,19.2,720]}
+{"kind":"shape","id":"sh/k3yl0zql","slide":1,"name":"Rectangle 2","bbox":[1222.37,28.8,14.4,14.4]}
+{"kind":"shape","id":"sh/7qp4be9c","slide":1,"name":"Rectangle 3","bbox":[1198.37,86.4,14.4,14.4]}
+{"kind":"shape","id":"sh/65g3298r","slide":1,"name":"Rectangle 4","bbox":[1174.37,144,14.4,14.4]}
+{"kind":"shape","id":"sh/ts7md4r2","slide":1,"name":"Rectangle 5","bbox":[1150.37,201.6,14.4,14.4]}
+{"kind":"shape","id":"sh/sryl4zqx","slide":1,"name":"Rectangle 6","bbox":[1126.37,259.2,14.4,14.4]}
+{"kind":"textbox","id":"sh/utg3698n","slide":1,"name":"TextBox 8","text":"Digital Real-Time Clock\n& Time Management System","textPreview":"Digital Real-Time Clock | & Time Management System","textChars":48,"textLines":2,"bbox":[115.2,211.2,960,144]}
+{"kind":"textbox","id":"sh/wn6dc7eh","slide":1,"name":"TextBox 9","text":"Embedded Systems Track  •  Information Technology Institute, Egypt","textPreview":"Embedded Systems Track  •  Information Technology Institute, Egypt","textChars":66,"textLines":1,"bbox":[115.2,364.8,960,38.4]}
+{"kind":"textbox","id":"sh/hofulsf2","slide":1,"name":"Rounded Rectangle 10","text":"ATmega32","textPreview":"ATmega32","textChars":8,"textLines":1,"bbox":[115.2,432,182.4,38.4]}
+{"kind":"textbox","id":"sh/ul4vaxgb","slide":1,"name":"Rounded Rectangle 11","text":"DS3232 RTC","textPreview":"DS3232 RTC","textChars":10,"textLines":1,"bbox":[326.4,432,182.4,38.4]}
+{"kind":"textbox","id":"sh/vmdcj2xw","slide":1,"name":"Rounded Rectangle 12","text":"TWI/I²C","textPreview":"TWI/I²C","textChars":7,"textLines":1,"bbox":[537.6,432,182.4,38.4]}
+{"kind":"textbox","id":"sh/4r6dg7et","slide":1,"name":"Rounded Rectangle 13","text":"Timer0","textPreview":"Timer0","textChars":6,"textLines":1,"bbox":[748.8,432,182.4,38.4]}
+{"kind":"textbox","id":"sh/5sfepcfe","slide":1,"name":"TextBox 14","text":"Presented by the RTC Project Team","textPreview":"Presented by the RTC Project Team","textChars":33,"textLines":1,"bbox":[115.2,518.4,768,33.6]}
+{"kind":"textbox","id":"sh/ipovexwn","slide":1,"name":"TextBox 15","text":"2026","textPreview":"2026","textChars":4,"textLines":1,"bbox":[115.2,566.4,192,28.8]}
+{"kind":"shape","id":"sh/3qxwn2x8","slide":1,"name":"Rectangle 16","bbox":[0,704.88,1279.97,15.12]}
+{"kind":"image","id":"im/nidwzydc","slide":1,"name":"Picture 7","bbox":[115.2,57.6,240,106.41]}
+{"kind":"notes","id":"nt/y90nupkv","slide":1,"text":""}
+{"kind":"slide","id":"sl/hwbqtkby","slide":2,"title":"Project Overview","textShapes":21}
+{"kind":"textbox","id":"sh/9072xkry","slide":2,"name":"TextBox 1","text":"Project Overview","textPreview":"Project Overview","textChars":16,"textLines":1,"bbox":[76.8,38.4,960,67.2]}
+{"kind":"shape","id":"sh/ozy1ofad","slide":2,"name":"Rectangle 2","bbox":[76.8,100.8,240,4]}
+{"kind":"shape","id":"sh/a10jqpsj","slide":2,"name":"Rectangle 4","bbox":[0,704.88,1279.97,15.12]}
+{"kind":"textbox","id":"sh/x4r21kru","slide":2,"name":"TextBox 5","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[1203.17,689.76,57.6,18.9]}
+{"kind":"textbox","id":"sh/w3i1sfa9","slide":2,"name":"TextBox 6","text":"An embedded time-management system built around the ATmega32 microcontroller and a DS3232 real-time clock module.","textPreview":"An embedded time-management system built around the ATmega32 microcontroller and a DS3232 real-time clock module.","textChars":113,"textLines":1,"bbox":[76.8,124.8,1056,57.6]}
+{"kind":"shape","id":"sh/r65knqtk","slide":2,"name":"Rounded Rectangle 7","bbox":[76.8,201.6,518.4,129.6]}
+{"kind":"textbox","id":"sh/q5wjelsz","slide":2,"name":"Rounded Rectangle 8","text":"🕐","textPreview":"🕐","textChars":2,"textLines":1,"bbox":[96,225.6,67.2,67.2]}
+{"kind":"textbox","id":"sh/ove9o7yd","slide":2,"name":"TextBox 9","text":"Real-Time Clock","textPreview":"Real-Time Clock","textChars":15,"textLines":1,"bbox":[182.4,216,336,33.6]}
+{"kind":"textbox","id":"sh/9wnqhczy","slide":2,"name":"TextBox 10","text":"Accurate timekeeping via DS3232\nI²C communication at 100 kHz","textPreview":"Accurate timekeeping via DS3232 | I²C communication at 100 kHz","textChars":60,"textLines":2,"bbox":[182.4,251.52,384,67.2]}
+{"kind":"shape","id":"sh/mtwrmxg7","slide":2,"name":"Rounded Rectangle 11","bbox":[76.8,350.4,518.4,129.6]}
+{"kind":"textbox","id":"sh/nu58f2hs","slide":2,"name":"Rounded Rectangle 12","text":"📅","textPreview":"📅","textChars":2,"textLines":1,"bbox":[96,374.4,67.2,67.2]}
+{"kind":"textbox","id":"sh/wjy9sry9","slide":2,"name":"TextBox 13","text":"Date Display","textPreview":"Date Display","textChars":12,"textLines":1,"bbox":[182.4,364.8,336,33.6]}
+{"kind":"textbox","id":"sh/xk7qlczu","slide":2,"name":"TextBox 14","text":"Full date; day-of-week\ncalculated for the RTC","textPreview":"Full date; day-of-week | calculated for the RTC","textChars":45,"textLines":2,"bbox":[182.4,400.32,384,67.2]}
+{"kind":"shape","id":"sh/ahwrqhgj","slide":2,"name":"Rounded Rectangle 15","bbox":[76.8,499.2,518.4,129.6]}
+{"kind":"textbox","id":"sh/bip8jmho","slide":2,"name":"Rounded Rectangle 16","text":"⏱️","textPreview":"⏱️","textChars":2,"textLines":1,"bbox":[96,523.2,67.2,67.2]}
+{"kind":"textbox","id":"sh/cnupgny5","slide":2,"name":"TextBox 17","text":"Stopwatch","textPreview":"Stopwatch","textChars":9,"textLines":1,"bbox":[182.4,513.6,336,33.6]}
+{"kind":"textbox","id":"sh/do3q9szq","slide":2,"name":"TextBox 18","text":"Start, pause, resume, reset\nUp to 99:59:59","textPreview":"Start, pause, resume, reset | Up to 99:59:59","textChars":42,"textLines":2,"bbox":[182.4,549.12,384,67.2]}
+{"kind":"shape","id":"sh/t8byxkn2","slide":2,"name":"Rounded Rectangle 19","bbox":[652.8,201.6,518.4,129.6]}
+{"kind":"textbox","id":"sh/s72xofmh","slide":2,"name":"Rounded Rectangle 20","text":"⏰","textPreview":"⏰","textChars":1,"textLines":1,"bbox":[672,225.6,67.2,67.2]}
+{"kind":"textbox","id":"sh/76twva5c","slide":2,"name":"TextBox 21","text":"Alarm System","textPreview":"Alarm System","textChars":12,"textLines":1,"bbox":[758.4,216,336,33.6]}
+{"kind":"textbox","id":"sh/65kfmpor","slide":2,"name":"TextBox 22","text":"Set hour/minute alarm\n3-second buzzer notification","textPreview":"Set hour/minute alarm | 3-second buzzer notification","textChars":50,"textLines":2,"bbox":[758.4,251.52,384,67.2]}
+{"kind":"shape","id":"sh/hcvy14ne","slide":2,"name":"Rounded Rectangle 23","bbox":[652.8,350.4,518.4,129.6]}
+{"kind":"textbox","id":"sh/gbmxszmt","slide":2,"name":"Rounded Rectangle 24","text":"⏳","textPreview":"⏳","textChars":1,"textLines":1,"bbox":[672,374.4,67.2,67.2]}
+{"kind":"textbox","id":"sh/fadgzu58","slide":2,"name":"TextBox 25","text":"Down Counter","textPreview":"Down Counter","textChars":12,"textLines":1,"bbox":[758.4,364.8,336,33.6]}
+{"kind":"textbox","id":"sh/u94fqp4n","slide":2,"name":"TextBox 26","text":"Configurable countdown timer\nBuzzer at zero","textPreview":"Configurable countdown timer | Buzzer at zero","textChars":43,"textLines":2,"bbox":[758.4,400.32,384,67.2]}
+{"kind":"shape","id":"sh/p0vy54na","slide":2,"name":"Rounded Rectangle 27","bbox":[652.8,499.2,518.4,129.6]}
+{"kind":"textbox","id":"sh/4zmxwzmp","slide":2,"name":"Rounded Rectangle 28","text":"✅","textPreview":"✅","textChars":1,"textLines":1,"bbox":[672,523.2,67.2,67.2]}
+{"kind":"textbox","id":"sh/mlgvq147","slide":2,"name":"TextBox 29","text":"Input Validation","textPreview":"Input Validation","textChars":16,"textLines":1,"bbox":[758.4,513.6,336,33.6]}
+{"kind":"textbox","id":"sh/nmpcj6ls","slide":2,"name":"TextBox 30","text":"Rejects invalid dates/times\nLeap year awareness","textPreview":"Rejects invalid dates/times | Leap year awareness","textChars":47,"textLines":2,"bbox":[758.4,549.12,384,67.2]}
+{"kind":"image","id":"im/vmp0ju58","slide":2,"name":"Picture 3","bbox":[1075.2,28.8,172.8,76.61]}
+{"kind":"notes","id":"nt/hwbqtkby","slide":2,"text":""}
+{"kind":"slide","id":"sl/ofy9wn61","slide":3,"title":"System Architecture","textShapes":13}
+{"kind":"textbox","id":"sh/cza94vmx","slide":3,"name":"TextBox 1","text":"System Architecture","textPreview":"System Architecture","textChars":19,"textLines":1,"bbox":[76.8,38.4,960,67.2]}
+{"kind":"shape","id":"sh/d0jax03i","slide":3,"name":"Rectangle 2","bbox":[76.8,100.8,240,4]}
+{"kind":"shape","id":"sh/3ah8rqlg","slide":3,"name":"Rectangle 4","bbox":[0,704.88,1279.97,15.12]}
+{"kind":"textbox","id":"sh/obq90bml","slide":3,"name":"TextBox 5","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[1203.17,689.76,57.6,18.9]}
+{"kind":"shape","id":"sh/pcjqtg36","slide":3,"name":"Rounded Rectangle 6","bbox":[384,192,508.8,345.6]}
+{"kind":"textbox","id":"sh/m5cra54z","slide":3,"name":"TextBox 7","text":"ATmega32 Microcontroller","textPreview":"ATmega32 Microcontroller","textChars":24,"textLines":1,"bbox":[384,201.6,508.8,38.4]}
+{"kind":"textbox","id":"sh/n6ls3alk","slide":3,"name":"Rounded Rectangle 8","text":"GPIO: PA0-2, PB0-7, PC4-7, PD7","textPreview":"GPIO: PA0-2, PB0-7, PC4-7, PD7","textChars":30,"textLines":1,"bbox":[422.4,249.6,432,48]}
+{"kind":"textbox","id":"sh/n2l4fq98","slide":3,"name":"Rounded Rectangle 9","text":"Timer0 (CTC 1ms Tick)","textPreview":"Timer0 (CTC 1ms Tick)","textChars":21,"textLines":1,"bbox":[422.4,316.8,432,48]}
+{"kind":"textbox","id":"sh/m1c3mlsn","slide":3,"name":"Rounded Rectangle 10","text":"TWI / I²C Interface","textPreview":"TWI / I²C Interface","textChars":19,"textLines":1,"bbox":[422.4,384,432,48]}
+{"kind":"textbox","id":"sh/943mhgre","slide":3,"name":"Rounded Rectangle 11","text":"Interrupts (Timer0 ISR)","textPreview":"Interrupts (Timer0 ISR)","textChars":23,"textLines":1,"bbox":[422.4,451.2,432,48]}
+{"kind":"textbox","id":"sh/83ulovat","slide":3,"name":"Rounded Rectangle 12","text":"4×4 Matrix Keypad\n(PORTB)","textPreview":"4×4 Matrix Keypad | (PORTB)","textChars":25,"textLines":2,"bbox":[48,307.2,220.8,86.4]}
+{"kind":"shape","id":"sh/v6l4jq94","slide":3,"name":"Right Arrow 13","bbox":[278.4,331.2,96,38.4]}
+{"kind":"textbox","id":"sh/a5c3ql8z","slide":3,"name":"Rounded Rectangle 14","text":"DS3232 RTC\n(Time/Calendar)","textPreview":"DS3232 RTC | (Time/Calendar)","textChars":26,"textLines":2,"bbox":[1008,192,220.8,86.4]}
+{"kind":"shape","id":"sh/x8nml0ra","slide":3,"name":"Right Arrow 15","bbox":[902.4,216,96,38.4]}
+{"kind":"textbox","id":"sh/w7ulsvqp","slide":3,"name":"TextBox 16","text":"I²C (100kHz)","textPreview":"I²C (100kHz)","textChars":12,"textLines":1,"bbox":[892.8,182.4,115.2,28.8]}
+{"kind":"textbox","id":"sh/ja54na9g","slide":3,"name":"Rounded Rectangle 17","text":"16×2 LCD Display\n(4-bit, PORTC)","textPreview":"16×2 LCD Display | (4-bit, PORTC)","textChars":31,"textLines":2,"bbox":[48,528,220.8,86.4]}
+{"kind":"shape","id":"sh/i9w3u58v","slide":3,"name":"Right Arrow 18","bbox":[268,552,106,38]}
+{"kind":"textbox","id":"sh/e10f2twf","slide":3,"name":"Rounded Rectangle 19","text":"Active Buzzer\n(PD7)","textPreview":"Active Buzzer | (PD7)","textChars":19,"textLines":2,"bbox":[1008,528,220.8,86.4]}
+{"kind":"shape","id":"sh/f29gbyx0","slide":3,"name":"Right Arrow 20","bbox":[902,552,96,38]}
+{"kind":"textbox","id":"sh/03ix43e5","slide":3,"name":"TextBox 21","text":"4.7kΩ Pull-ups on SCL/SDA","textPreview":"4.7kΩ Pull-ups on SCL/SDA","textChars":25,"textLines":1,"bbox":[1008,288,240,28.8]}
+{"kind":"image","id":"im/21kvutkb","slide":3,"name":"Picture 3","bbox":[1075.2,28.8,172.8,76.61]}
+{"kind":"notes","id":"nt/ofy9wn61","slide":3,"text":"The MCU is the center of every signal path. The keypad, LCD, RTC, and buzzer never control one another directly.\n\n[Sources]\n- Project config.h and driver source files."}
+{"kind":"slide","id":"sl/jyx0ra1s","slide":4,"title":"Hardware Components & Connections","textShapes":3}
+{"kind":"textbox","id":"sh/1cj2d8b6","slide":4,"name":"TextBox 1","text":"Hardware Components & Connections","textPreview":"Hardware Components & Connections","textChars":33,"textLines":1,"bbox":[76.8,38.4,960,67.2]}
+{"kind":"shape","id":"sh/0ba143al","slide":4,"name":"Rectangle 2","bbox":[76.8,100.8,240,4]}
+{"kind":"shape","id":"sh/ql8jytsj","slide":4,"name":"Rectangle 4","bbox":[0,704.88,1279.97,15.12]}
+{"kind":"textbox","id":"sh/doj29oba","slide":4,"name":"TextBox 5","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[1203.17,689.76,57.6,18.9]}
+{"kind":"textbox","id":"sh/3ihk3et8","slide":4,"name":"TextBox 7","text":"▸ Proteus Simulation Circuit","textPreview":"▸ Proteus Simulation Circuit","textChars":28,"textLines":1,"bbox":[28.8,585.6,480,28.8]}
+{"kind":"table","id":"tb/etsvmp0j","slide":4,"name":"Table 8","rows":7,"cols":3,"preview":"Component | Role | Interface","bbox":[652.8,144,595.2,336]}
+{"kind":"image","id":"im/z6lc7q1o","slide":4,"name":"Picture 3","bbox":[1075.2,28.8,172.8,76.61]}
+{"kind":"image","id":"im/fed47q18","slide":4,"name":"Picture 6","bbox":[28.8,144,598.53,432]}
+{"kind":"notes","id":"nt/jyx0ra1s","slide":4,"text":""}
+{"kind":"slide","id":"sl/i107q5of","slide":5,"title":"ATmega32 — Key Features Used","textShapes":8}
+{"kind":"textbox","id":"sh/dgbulwnm","slide":5,"name":"TextBox 1","text":"ATmega32 — Key Features Used","textPreview":"ATmega32 — Key Features Used","textChars":28,"textLines":1,"bbox":[76.8,38.4,960,67.2]}
+{"kind":"shape","id":"sh/cf2tcr61","slide":5,"name":"Rectangle 2","bbox":[76.8,100.8,240,4]}
+{"kind":"shape","id":"sh/yhkbe1o7","slide":5,"name":"Rectangle 4","bbox":[0,704.88,1279.97,15.12]}
+{"kind":"textbox","id":"sh/l4bupwny","slide":5,"name":"TextBox 5","text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[1203.17,689.76,57.6,18.9]}
+{"kind":"textbox","id":"sh/032tgr6d","slide":5,"name":"TextBox 6","text":"Peripherals & Interfaces","textPreview":"Peripherals & Interfaces","textChars":24,"textLines":1,"bbox":[76.8,124.8,480,33.6]}
+{"kind":"textbox","id":"sh/n6dcr65o","slide":5,"name":"TextBox 7","text":"TWI/I²C — Hardware I²C at 100 kHz for DS3232\nTimer0 — CTC, /64, OCR0=124 → 1 ms compare ISR\nGPIO — Digital I/O for LCD, keypad, and buzzer\nInterrupts — Timer0 ISR advances the ms counter","textPreview":"TWI/I²C — Hardware I²C at 100 kHz for DS3232 | Timer0 — CTC, /64, OCR0=124 → 1 ms compare ISR | GPIO — Digital I/O for LCD, keypad, and b...","textChars":186,"textLines":4,"bbox":[76.8,172.8,528,288]}
+{"kind":"textbox","id":"sh/m5kbi1oj","slide":5,"name":"TextBox 8","text":"Design Approach","textPreview":"Design Approach","textChars":15,"textLines":1,"bbox":[672,124.8,480,33.6]}
+{"kind":"textbox","id":"sh/w32dkbuh","slide":5,"name":"TextBox 9","text":"▸ Cooperative, non-blocking task loop\n▸ Interrupt-driven time base (not busy-wait timing)\n▸ DS3232 read once per second via I²C\n▸ Timer0 provides ms resolution for app features","textPreview":"▸ Cooperative, non-blocking task loop | ▸ Interrupt-driven time base (not busy-wait timing) | ▸ DS3232 read once per second via I²C | ▸ T...","textChars":176,"textLines":4,"bbox":[672,172.8,528,240]}
+{"kind":"shape","id":"sh/x4vedgvm","slide":5,"name":"Rounded Rectangle 10","bbox":[76.8,480,1104,124.8]}
+{"kind":"textbox","id":"sh/ahkvi1cb","slide":5,"name":"TextBox 11","text":"⚡ Key Distinction","textPreview":"⚡ Key Distinction","textChars":17,"textLines":1,"bbox":[105.6,489.6,288,33.6]}
+{"kind":"textbox","id":"sh/v2twb6dw","slide":5,"name":"TextBox 12","text":"DS3232 RTC → wall-clock time/calendar (battery-backed)     |     Timer0 → app timing (stopwatch, countdown, UI blink)","textPreview":"DS3232 RTC → wall-clock time/calendar (battery-backed)     |     Timer0 → app timing (stopwatch, countdown, UI blink)","textChars":117,"textLines":1,"bbox":[105.6,528,1008,57.6]}
+{"kind":"image","id":"im/jmdw3qlg","slide":5,"name":"Picture 3","bbox":[1075.2,28.8,172.8,76.61]}
+{"kind":"notes","id":"nt/i107q5of","slide":5,"text":"At 8 MHz, Timer0 with prescaler 64 receives 125 kHz. OCR0=124 gives 125 counts per compare match, therefore 1 ms. The DS3232 preserves wall-clock time; Timer0 schedules software events.\n\n[Sources]\n- mcal/timer0/timer0_program.c; config.h."}
+{"kind":"slide","id":"sl/x8f69ofe","slide":6,"title":"User Interface — 4×4 Matrix Keypad","textShapes":21}
+{"kind":"textbox","id":"sh/yhg7epsj","slide":6,"name":"TextBox 1","text":"User Interface — 4×4 Matrix Keypad","textPreview":"User Interface — 4×4 Matrix Keypad","textChars":34,"textLines":1,"bbox":[76.8,38.4,960,67.2]}
+{"kind":"shape","id":"sh/zi98nu94","slide":6,"name":"Rectangle 2","bbox":[76.8,100.8,240,4]}
+{"kind":"shape","id":"sh/98rqt4r6","slide":6,"name":"Rectangle 4","bbox":[0,704.88,1279.97,15.12]}
+{"kind":"textbox","id":"sh/ml07i9sv","slide":6,"name":"TextBox 5","text":"6","textPreview":"6","textChars":1,"textLines":1,"bbox":[1203.17,689.76,57.6,18.9]}
+{"kind":"textbox","id":"sh/7m98ru9g","slide":6,"name":"Rounded Rectangle 6","text":"7","textPreview":"7","textChars":1,"textLines":1,"bbox":[76.8,144,81.6,81.6]}
+{"kind":"textbox","id":"sh/oryp8fah","slide":6,"name":"Rounded Rectangle 7","text":"8","textPreview":"8","textChars":1,"textLines":1,"bbox":[166.08,144,81.6,81.6]}
+{"kind":"textbox","id":"sh/pc76hkr2","slide":6,"name":"Rounded Rectangle 8","text":"9","textPreview":"9","textChars":1,"textLines":1,"bbox":[255.36,144,81.6,81.6]}
+{"kind":"textbox","id":"sh/h4bupgn6","slide":6,"name":"Rounded Rectangle 9","text":"A","textPreview":"A","textChars":1,"textLines":1,"bbox":[344.64,144,81.6,81.6]}
+{"kind":"textbox","id":"sh/w32twb6l","slide":6,"name":"Rounded Rectangle 10","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[76.8,233.28,81.6,81.6]}
+{"kind":"textbox","id":"sh/v2tcn650","slide":6,"name":"Rounded Rectangle 11","text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[166.08,233.28,81.6,81.6]}
+{"kind":"textbox","id":"sh/u1kbu1ov","slide":6,"name":"Rounded Rectangle 12","text":"6","textPreview":"6","textChars":1,"textLines":1,"bbox":[255.36,233.28,81.6,81.6]}
+{"kind":"textbox","id":"sh/5svutgni","slide":6,"name":"Rounded Rectangle 13","text":"B","textPreview":"B","textChars":1,"textLines":1,"bbox":[344.64,233.28,81.6,81.6]}
+{"kind":"textbox","id":"sh/47mt0b6x","slide":6,"name":"Rounded Rectangle 14","text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[76.8,322.56,81.6,81.6]}
+{"kind":"textbox","id":"sh/j6dcr65c","slide":6,"name":"Rounded Rectangle 15","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[166.08,322.56,81.6,81.6]}
+{"kind":"textbox","id":"sh/i54bylor","slide":6,"name":"Rounded Rectangle 16","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[255.36,322.56,81.6,81.6]}
+{"kind":"textbox","id":"sh/twfux0ne","slide":6,"name":"Rounded Rectangle 17","text":"C","textPreview":"C","textChars":1,"textLines":1,"bbox":[344.64,322.56,81.6,81.6]}
+{"kind":"textbox","id":"sh/svmt4v6t","slide":6,"name":"Rounded Rectangle 18","text":"*","textPreview":"*","textChars":1,"textLines":1,"bbox":[76.8,411.84,81.6,81.6]}
+{"kind":"textbox","id":"sh/cbe5g3ih","slide":6,"name":"Rounded Rectangle 19","text":"0","textPreview":"0","textChars":1,"textLines":1,"bbox":[166.08,411.84,81.6,81.6]}
+{"kind":"textbox","id":"sh/dcnm98zm","slide":6,"name":"Rounded Rectangle 20","text":"#","textPreview":"#","textChars":1,"textLines":1,"bbox":[255.36,411.84,81.6,81.6]}
+{"kind":"textbox","id":"sh/qpwnet0b","slide":6,"name":"Rounded Rectangle 21","text":"D","textPreview":"D","textChars":1,"textLines":1,"bbox":[344.64,411.84,81.6,81.6]}
+{"kind":"textbox","id":"sh/bq547yhw","slide":6,"name":"TextBox 22","text":"Button Functions","textPreview":"Button Functions","textChars":16,"textLines":1,"bbox":[480,124.8,480,33.6]}
+{"kind":"textbox","id":"sh/0fy5k3id","slide":6,"name":"TextBox 23","text":"A  Cycle modes: Clock → Alarm → Stopwatch → Countdown\nB  Start/Pause • Toggle Alarm • Increment (in edit)\nC  Decrement field value (in edit)\nD  Enter edit / Save changes / Stop Buzzer / Reset\n#  Set Date / Edit Countdown / Next Field\n*  Previous Field (in edit modes)\n0-9  Direct digit entry in edit modes","textPreview":"A  Cycle modes: Clock → Alarm → Stopwatch → Countdown | B  Start/Pause • Toggle Alarm • Increment (in edit) | C  Decrement field value (i...","textChars":305,"textLines":7,"bbox":[480,172.8,720,432]}
+{"kind":"shape","id":"sh/lg76d8zy","slide":6,"name":"Rounded Rectangle 24","bbox":[480,528,720,67.2]}
+{"kind":"textbox","id":"sh/ydgnit07","slide":6,"name":"TextBox 25","text":"💡 Editing Values: You can use numeric keys (0-9) to type values directly OR use the B / C keys to increment / decrement the selected field.","textPreview":"💡 Editing Values: You can use numeric keys (0-9) to type values directly OR use the B / C keys to increment / decrement the selected field.","textChars":140,"textLines":1,"bbox":[499.2,537.6,681.6,48]}
+{"kind":"image","id":"im/ofq9wfal","slide":6,"name":"Picture 3","bbox":[1075.2,28.8,172.8,76.61]}
+{"kind":"notes","id":"nt/x8f69ofe","slide":6,"text":""}
+{"kind":"slide","id":"sl/gnmp4jqx","slide":7,"title":"Main Menu & Navigation","textShapes":14}
+{"kind":"textbox","id":"sh/cb2tkvap","slide":7,"name":"TextBox 1","text":"Main Menu & Navigation","textPreview":"Main Menu & Navigation","textChars":22,"textLines":1,"bbox":[76.8,38.4,960,67.2]}
+{"kind":"shape","id":"sh/dcbud0ra","slide":7,"name":"Rectangle 2","bbox":[76.8,100.8,240,4]}
+{"kind":"shape","id":"sh/zedcfa9g","slide":7,"name":"Rectangle 4","bbox":[0,704.88,1279.97,15.12]}
+{"kind":"textbox","id":"sh/kzmdova1","slide":7,"name":"TextBox 5","text":"7","textPreview":"7","textChars":1,"textLines":1,"bbox":[1203.17,689.76,57.6,18.9]}
+{"kind":"textbox","id":"sh/l0vuh0rm","slide":7,"name":"Rounded Rectangle 6","text":"CLOCK","textPreview":"CLOCK","textChars":5,"textLines":1,"bbox":[57.6,144,249.6,57.6]}
+{"kind":"textbox","id":"sh/eh0ba1sr","slide":7,"name":"TextBox 7","text":"View time/date\nD=Set Time\n#=Set Date","textPreview":"View time/date | D=Set Time | #=Set Date","textChars":36,"textLines":3,"bbox":[72,216,230.4,115.2]}
+{"kind":"shape","id":"sh/fi9c369c","slide":7,"name":"Left-Right Arrow 8","bbox":[312,158.4,38.4,24]}
+{"kind":"textbox","id":"sh/baxkjqlk","slide":7,"name":"Rounded Rectangle 9","text":"ALARM","textPreview":"ALARM","textChars":5,"textLines":1,"bbox":[355.2,144,249.6,57.6]}
+{"kind":"textbox","id":"sh/a9ojq5kz","slide":7,"name":"TextBox 10","text":"View alarm\nB=Toggle ON/OFF\nD=Edit Alarm","textPreview":"View alarm | B=Toggle ON/OFF | D=Edit Alarm","textChars":39,"textLines":3,"bbox":[369.6,216,230.4,115.2]}
+{"kind":"shape","id":"sh/xcz2l03q","slide":7,"name":"Left-Right Arrow 11","bbox":[609.6,158.4,38.4,24]}
+{"kind":"textbox","id":"sh/cbq1sv25","slide":7,"name":"Rounded Rectangle 12","text":"STOPWATCH","textPreview":"STOPWATCH","textChars":9,"textLines":1,"bbox":[652.8,144,249.6,57.6]}
+{"kind":"textbox","id":"sh/n6x0fqlo","slide":7,"name":"TextBox 13","text":"B=Start/Pause\nD=Reset","textPreview":"B=Start/Pause | D=Reset","textChars":21,"textLines":2,"bbox":[667.2,216,230.4,115.2]}
+{"kind":"shape","id":"sh/25ojml43","slide":7,"name":"Left-Right Arrow 14","bbox":[907.2,158.4,38.4,24]}
+{"kind":"textbox","id":"sh/p8fih03e","slide":7,"name":"Rounded Rectangle 15","text":"COUNTDOWN","textPreview":"COUNTDOWN","textChars":9,"textLines":1,"bbox":[950.4,144,249.6,57.6]}
+{"kind":"textbox","id":"sh/o761ov2t","slide":7,"name":"TextBox 16","text":"B=Start/Pause\nD=Reset\n#=Edit","textPreview":"B=Start/Pause | D=Reset | #=Edit","textChars":28,"textLines":3,"bbox":[964.8,216,230.4,115.2]}
+{"kind":"textbox","id":"sh/f2d0b6lc","slide":7,"name":"TextBox 17","text":"Press A to cycle between modes →","textPreview":"Press A to cycle between modes →","textChars":32,"textLines":1,"bbox":[57.6,336,768,28.8]}
+{"kind":"textbox","id":"sh/id4ju1oz","slide":7,"name":"TextBox 19","text":"SET TIME mode — Proteus simulation","textPreview":"SET TIME mode — Proteus simulation","textChars":34,"textLines":1,"bbox":[57.6,604.8,480,28.8]}
+{"kind":"textbox","id":"sh/jedkn654","slide":7,"name":"TextBox 20","text":"Edit Mode Options","textPreview":"Edit Mode Options","textChars":17,"textLines":1,"bbox":[556.8,384,480,28.8]}
+{"kind":"textbox","id":"sh/4fm1wb6p","slide":7,"name":"TextBox 21","text":"▸ Input Method 1: Use 0-9 keys for direct digit entry\n▸ Input Method 2: Use B / C to increment / decrement\n▸ # = Move to next field\n▸ * = Move to previous field\n▸ D = Save and exit edit mode\n▸ A = Cancel without saving\n▸ Active field blinks (500ms interval)","textPreview":"▸ Input Method 1: Use 0-9 keys for direct digit entry | ▸ Input Method 2: Use B / C to increment / decrement | ▸ # = Move to next field |...","textChars":257,"textLines":7,"bbox":[556.8,422.4,624,240]}
+{"kind":"image","id":"im/u9knu9o3","slide":7,"name":"Picture 3","bbox":[1075.2,28.8,172.8,76.61]}
+{"kind":"image","id":"im/50v6tonq","slide":7,"name":"Picture 18","bbox":[27.2,369.6,432,213.01]}
+{"kind":"notes","id":"nt/gnmp4jqx","slide":7,"text":""}
+{"kind":"slide","id":"sl/fu1gfa1s","slide":8,"title":"Clock & Date Mode","textShapes":6}
+{"kind":"textbox","id":"sh/18byd4zy","slide":8,"name":"TextBox 1","text":"Clock & Date Mode","textPreview":"Clock & Date Mode","textChars":17,"textLines":1,"bbox":[76.8,38.4,960,67.2]}
+{"kind":"shape","id":"sh/g72x4zyd","slide":8,"name":"Rectangle 2","bbox":[76.8,100.8,240,4]}
+{"kind":"shape","id":"sh/6h0fypgb","slide":8,"name":"Rectangle 4","bbox":[0,704.88,1279.97,15.12]}
+{"kind":"textbox","id":"sh/tkby9kzm","slide":8,"name":"TextBox 5","text":"8","textPreview":"8","textChars":1,"textLines":1,"bbox":[1203.17,689.76,57.6,18.9]}
+{"kind":"textbox","id":"sh/je9g3ahk","slide":8,"name":"TextBox 7","text":"Proteus — SET DATE Menu","textPreview":"Proteus — SET DATE Menu","textChars":23,"textLines":1,"bbox":[57.6,432,480,28.8]}
+{"kind":"textbox","id":"sh/id0fu50z","slide":8,"name":"TextBox 8","text":"Features","textPreview":"Features","textChars":8,"textLines":1,"bbox":[691.2,124.8,480,28.8]}
+{"kind":"textbox","id":"sh/o7ydoret","slide":8,"name":"TextBox 9","text":"▸ Displays HH:MM:SS time and DD/MM/YYYY date\n▸ Time read from DS3232 every 1 second via I²C\n▸ Day-of-week calculated with Sakamoto's algorithm\n▸ OSF check seeds build time if oscillator stopped\n▸ Press D → Enter SET TIME mode\n▸ Press # → Enter SET DATE mode\n▸ In edit: type digits OR use B/C to change values\n▸ Blinking cursor indicates active edit field","textPreview":"▸ Displays HH:MM:SS time and DD/MM/YYYY date | ▸ Time read from DS3232 every 1 second via I²C | ▸ Day-of-week calculated with Sakamoto's ...","textChars":354,"textLines":8,"bbox":[691.2,163.2,528,336]}
+{"kind":"shape","id":"sh/98rehwve","slide":8,"name":"Rounded Rectangle 10","bbox":[691.2,528,528,67.2]}
+{"kind":"textbox","id":"sh/m5gvmhwn","slide":8,"name":"TextBox 11","text":"Controls:  D = Set Time   |   # = Set Date   |   A = Switch Mode","textPreview":"Controls:  D = Set Time   |   # = Set Date   |   A = Switch Mode","textChars":64,"textLines":1,"bbox":[710.4,532.8,508.8,48]}
+{"kind":"image","id":"im/c32pkj2x","slide":8,"name":"Picture 3","bbox":[1075.2,28.8,172.8,76.61]}
+{"kind":"image","id":"im/zqd8fe18","slide":8,"name":"Picture 6","bbox":[57.6,144,528,277.42]}
+{"kind":"notes","id":"nt/fu1gfa1s","slide":8,"text":"The code's day-of-week function is the compact Sakamoto/Tomohiko Gregorian calendar algorithm, not Zeller's congruence.\n\n[Sources]\n- app/rtc_app.c."}
+{"kind":"slide","id":"sl/udsvah03","slide":9,"title":"Alarm Mode","textShapes":5}
+{"kind":"textbox","id":"sh/1cfmhgne","slide":9,"name":"TextBox 1","text":"Alarm Mode","textPreview":"Alarm Mode","textChars":10,"textLines":1,"bbox":[76.8,38.4,960,67.2]}
+{"kind":"shape","id":"sh/0b65obm9","slide":9,"name":"Rectangle 2","bbox":[76.8,100.8,240,4]}
+{"kind":"shape","id":"sh/mdonql4z","slide":9,"name":"Rectangle 4","bbox":[0,704.88,1279.97,15.12]}
+{"kind":"textbox","id":"sh/9gzml0nq","slide":9,"name":"TextBox 5","text":"9","textPreview":"9","textChars":1,"textLines":1,"bbox":[1203.17,689.76,57.6,18.9]}
+{"kind":"textbox","id":"sh/bih4na5w","slide":9,"name":"TextBox 7","text":"Features","textPreview":"Features","textChars":8,"textLines":1,"bbox":[672,124.8,480,28.8]}
+{"kind":"textbox","id":"sh/ah8nu54b","slide":9,"name":"TextBox 8","text":"▸ Set alarm hour and minute (numbers or B/C)\n▸ Toggle alarm ON/OFF with B\n▸ Alarm checks DS3232 time once per second\n▸ Matching hour/minute → buzzer for 3 seconds\n▸ One trigger while the matching minute is observed\n▸ Press D to stop buzzer immediately\n▸ Press D to enter alarm edit mode","textPreview":"▸ Set alarm hour and minute (numbers or B/C) | ▸ Toggle alarm ON/OFF with B | ▸ Alarm checks DS3232 time once per second | ▸ Matching hou...","textChars":286,"textLines":7,"bbox":[672,163.2,528,288]}
+{"kind":"shape","id":"sh/oza1gfyh","slide":9,"name":"Rounded Rectangle 9","bbox":[672,499.2,528,67.2]}
+{"kind":"textbox","id":"sh/p0ji9kf2","slide":9,"name":"TextBox 10","text":"Controls:  B = Toggle ON/OFF  |  D = Edit / Stop Buzzer  |  A = Back","textPreview":"Controls:  B = Toggle ON/OFF  |  D = Edit / Stop Buzzer  |  A = Back","textChars":68,"textLines":1,"bbox":[691.2,504,508.8,48]}
+{"kind":"image","id":"im/hcz65kbq","slide":9,"name":"Picture 3","bbox":[1075.2,28.8,172.8,76.61]}
+{"kind":"image","id":"im/gbqpwful","slide":9,"name":"Picture 12","bbox":[45.47,145.24,584.63,305.96]}
+{"kind":"notes","id":"nt/udsvah03","slide":9,"text":""}
+{"kind":"slide","id":"sl/m90b6t0r","slide":10,"title":"Stopwatch Mode","textShapes":12}
+{"kind":"textbox","id":"sh/xc3mho32","slide":10,"name":"TextBox 1","text":"Stopwatch Mode","textPreview":"Stopwatch Mode","textChars":14,"textLines":1,"bbox":[76.8,38.4,960,67.2]}
+{"kind":"shape","id":"sh/cbu58j2h","slide":10,"name":"Rectangle 2","bbox":[76.8,100.8,240,4]}
+{"kind":"shape","id":"sh/ydcnatkn","slide":10,"name":"Rectangle 4","bbox":[0,704.88,1279.97,15.12]}
+{"kind":"textbox","id":"sh/l036l83y","slide":10,"name":"TextBox 5","text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1203.17,689.76,57.6,18.9]}
+{"kind":"textbox","id":"sh/725onyl4","slide":10,"name":"TextBox 7","text":"Proteus — Stopwatch (Stopped, 00:00:00)","textPreview":"Proteus — Stopwatch (Stopped, 00:00:00)","textChars":39,"textLines":1,"bbox":[57.6,480,480,28.8]}
+{"kind":"textbox","id":"sh/m1cnetkj","slide":10,"name":"TextBox 8","text":"Features","textPreview":"Features","textChars":8,"textLines":1,"bbox":[672,124.8,480,28.8]}
+{"kind":"textbox","id":"sh/s7yt4b21","slide":10,"name":"TextBox 9","text":"▸ Displays elapsed time in HH:MM:SS\n▸ Maximum 99:59:59\n▸ Driven by Timer0 millisecond tick (not RTC)\n▸ Non-blocking operation\n▸ B = Start / Pause\n▸ D = Reset to 00:00:00","textPreview":"▸ Displays elapsed time in HH:MM:SS | ▸ Maximum 99:59:59 | ▸ Driven by Timer0 millisecond tick (not RTC) | ▸ Non-blocking operation | ▸ B...","textChars":169,"textLines":6,"bbox":[672,163.2,528,240]}
+{"kind":"textbox","id":"sh/d87uxg3m","slide":10,"name":"Rounded Rectangle 10","text":"STOPPED","textPreview":"STOPPED","textChars":7,"textLines":1,"bbox":[672,412.8,153.6,48]}
+{"kind":"shape","id":"sh/q5gb21kb","slide":10,"name":"Right Arrow 11","bbox":[830.4,424.32,28.8,19.2]}
+{"kind":"textbox","id":"sh/r6pcv6lw","slide":10,"name":"Rounded Rectangle 12","text":"RUNNING","textPreview":"RUNNING","textChars":7,"textLines":1,"bbox":[864,412.8,153.6,48]}
+{"kind":"shape","id":"sh/0bit8b2d","slide":10,"name":"Right Arrow 13","bbox":[1022.4,424.32,28.8,19.2]}
+{"kind":"textbox","id":"sh/1cru1g3y","slide":10,"name":"Rounded Rectangle 14","text":"PAUSED","textPreview":"PAUSED","textChars":6,"textLines":1,"bbox":[1056,412.8,153.6,48]}
+{"kind":"textbox","id":"sh/e9gb61k7","slide":10,"name":"TextBox 15","text":"[B]","textPreview":"[B]","textChars":3,"textLines":1,"bbox":[734.4,388.8,48,19.2]}
+{"kind":"textbox","id":"sh/fapcz6ls","slide":10,"name":"TextBox 16","text":"[B]","textPreview":"[B]","textChars":3,"textLines":1,"bbox":[926.4,388.8,48,19.2]}
+{"kind":"textbox","id":"sh/ozitcv29","slide":10,"name":"TextBox 17","text":"[D] = Reset","textPreview":"[D] = Reset","textChars":11,"textLines":1,"bbox":[816,470.4,144,19.2]}
+{"kind":"shape","id":"sh/p0ru503u","slide":10,"name":"Rounded Rectangle 18","bbox":[672,528,528,67.2]}
+{"kind":"textbox","id":"sh/xwnupgvy","slide":10,"name":"TextBox 19","text":"Controls:  B = Start/Pause  |  D = Reset  |  A = Switch Mode","textPreview":"Controls:  B = Start/Pause  |  D = Reset  |  A = Switch Mode","textChars":60,"textLines":1,"bbox":[691.2,532.8,508.8,48]}
+{"kind":"image","id":"im/nidcv6po","slide":10,"name":"Picture 3","bbox":[1075.2,28.8,172.8,76.61]}
+{"kind":"image","id":"im/8jmtobq9","slide":10,"name":"Picture 6","bbox":[17.6,129.6,572.8,302.02]}
+{"kind":"notes","id":"nt/m90b6t0r","slide":10,"text":""}
+{"kind":"slide","id":"sl/jetc3ut0","slide":11,"title":"Down Counter Mode","textShapes":5}
+{"kind":"textbox","id":"sh/xcryxg7y","slide":11,"name":"TextBox 1","text":"Down Counter Mode","textPreview":"Down Counter Mode","textChars":17,"textLines":1,"bbox":[76.8,38.4,960,67.2]}
+{"kind":"shape","id":"sh/wbih4b6d","slide":11,"name":"Rectangle 2","bbox":[76.8,100.8,240,4]}
+{"kind":"shape","id":"sh/250zy18b","slide":11,"name":"Rectangle 4","bbox":[0,704.88,1279.97,15.12]}
+{"kind":"textbox","id":"sh/98rytw72","slide":11,"name":"TextBox 5","text":"11","textPreview":"11","textChars":2,"textLines":1,"bbox":[1203.17,689.76,57.6,18.9]}
+{"kind":"textbox","id":"sh/72t03qp0","slide":11,"name":"TextBox 7","text":"Features","textPreview":"Features","textChars":8,"textLines":1,"bbox":[672,124.8,480,28.8]}
+{"kind":"textbox","id":"sh/61kzalof","slide":11,"name":"TextBox 8","text":"▸ Set countdown duration (numbers or B/C)\n▸ Maximum 99:59:59\n▸ Press # to enter duration edit mode\n▸ B = Start / Pause countdown\n▸ D = Reset to default (00:01:00)\n▸ Countdown driven by Timer0 millisecond tick\n▸ At 00:00:00 → buzzer for 2 seconds","textPreview":"▸ Set countdown duration (numbers or B/C) | ▸ Maximum 99:59:59 | ▸ Press # to enter duration edit mode | ▸ B = Start / Pause countdown | ...","textChars":245,"textLines":7,"bbox":[672,163.2,528,288]}
+{"kind":"shape","id":"sh/ofqtgnyt","slide":11,"name":"Rounded Rectangle 9","bbox":[672,499.2,528,67.2]}
+{"kind":"textbox","id":"sh/9gza9sze","slide":11,"name":"TextBox 10","text":"Controls:  B = Start/Pause  |  D = Reset  |  # = Edit  |  A = Back","textPreview":"Controls:  B = Start/Pause  |  D = Reset  |  # = Edit  |  A = Back","textChars":66,"textLines":1,"bbox":[691.2,504,508.8,48]}
+{"kind":"image","id":"im/dsn6xw32","slide":11,"name":"Picture 3","bbox":[1075.2,28.8,172.8,76.61]}
+{"kind":"image","id":"im/cre5or2h","slide":11,"name":"Picture 12","bbox":[28.8,153.6,589.19,299.99]}
+{"kind":"notes","id":"nt/jetc3ut0","slide":11,"text":""}
+{"kind":"slide","id":"sl/8f2psfyx","slide":12,"title":"Input Validation & Error Handling","textShapes":10}
+{"kind":"textbox","id":"sh/1gbm9s3a","slide":12,"name":"TextBox 1","text":"Input Validation & Error Handling","textPreview":"Input Validation & Error Handling","textChars":33,"textLines":1,"bbox":[76.8,38.4,960,67.2]}
+{"kind":"shape","id":"sh/0f2lgnmp","slide":12,"name":"Rectangle 2","bbox":[76.8,100.8,240,4]}
+{"kind":"shape","id":"sh/q903ad4n","slide":12,"name":"Rectangle 4","bbox":[0,704.88,1279.97,15.12]}
+{"kind":"textbox","id":"sh/dcbm583y","slide":12,"name":"TextBox 5","text":"12","textPreview":"12","textChars":2,"textLines":1,"bbox":[1203.17,689.76,57.6,18.9]}
+{"kind":"textbox","id":"sh/b6d4f2lc","slide":12,"name":"TextBox 7","text":"Validation Rules","textPreview":"Validation Rules","textChars":16,"textLines":1,"bbox":[672,124.8,480,28.8]}
+{"kind":"textbox","id":"sh/a543mx4r","slide":12,"name":"TextBox 8","text":"Time: Hours < 24, Minutes < 60, Seconds < 60\nMonth: Valid range 1–12\nDay: Checked per month (28/29/30/31)\nFebruary: 28 days, 29 in leap years\nLeap Year: Divisible by 4, except centuries unless ÷400\nYear: Range 2000–2099","textPreview":"Time: Hours < 24, Minutes < 60, Seconds < 60 | Month: Valid range 1–12 | Day: Checked per month (28/29/30/31) | February: 28 days, 29 in ...","textChars":219,"textLines":6,"bbox":[672,172.8,528,240]}
+{"kind":"textbox","id":"sh/wvupgz6t","slide":12,"name":"Rounded Rectangle 9","text":"User\nInput","textPreview":"User | Input","textChars":10,"textLines":2,"bbox":[672,432,144,67.2]}
+{"kind":"shape","id":"sh/xw3q94ne","slide":12,"name":"Right Arrow 10","bbox":[820.8,451.2,38.4,24]}
+{"kind":"textbox","id":"sh/atc7epon","slide":12,"name":"Rounded Rectangle 11","text":"Validation\nCheck","textPreview":"Validation | Check","textChars":16,"textLines":2,"bbox":[864,432,144,67.2]}
+{"kind":"shape","id":"sh/bulo7u58","slide":12,"name":"Right Arrow 12","bbox":[1012.8,451.2,38.4,24]}
+{"kind":"textbox","id":"sh/orapcf6h","slide":12,"name":"Rounded Rectangle 13","text":"Valid?","textPreview":"Valid?","textChars":6,"textLines":1,"bbox":[1056,432,144,67.2]}
+{"kind":"textbox","id":"sh/9sj65kn2","slide":12,"name":"TextBox 14","text":"✓ Accept & Save","textPreview":"✓ Accept & Save","textChars":15,"textLines":1,"bbox":[1084.8,417.6,172.8,28.8]}
+{"kind":"textbox","id":"sh/mps7a5or","slide":12,"name":"TextBox 15","text":"✗ Error Popup","textPreview":"✗ Error Popup","textChars":13,"textLines":1,"bbox":[1084.8,446.4,172.8,28.8]}
+{"kind":"shape","id":"sh/nq1o3a5w","slide":12,"name":"Rounded Rectangle 16","bbox":[672,528,528,76.8]}
+{"kind":"textbox","id":"sh/0nap8f6l","slide":12,"name":"TextBox 17","text":"Examples:  31/02/2026 → Rejected  •  25:00:00 → Rejected  •  29/02/2026 → Rejected (not leap)","textPreview":"Examples:  31/02/2026 → Rejected  •  25:00:00 → Rejected  •  29/02/2026 → Rejected (not leap)","textChars":93,"textLines":1,"bbox":[691.2,537.6,499.2,48]}
+{"kind":"image","id":"im/uxknq14z","slide":12,"name":"Picture 3","bbox":[1075.2,28.8,172.8,76.61]}
+{"kind":"image","id":"im/yt8ry9on","slide":12,"name":"Picture 19","bbox":[32.09,153.6,555.31,309.3]}
+{"kind":"notes","id":"nt/8f2psfyx","slide":12,"text":""}
+{"kind":"slide","id":"sl/hgzapcr6","slide":13,"title":"Software Architecture","textShapes":16}
+{"kind":"textbox","id":"sh/q50nydsj","slide":13,"name":"TextBox 1","text":"Software Architecture","textPreview":"Software Architecture","textChars":21,"textLines":1,"bbox":[76.8,38.4,960,67.2]}
+{"kind":"shape","id":"sh/bq9orito","slide":13,"name":"Rectangle 2","bbox":[76.8,100.8,240,4]}
+{"kind":"shape","id":"sh/p4r6p8by","slide":13,"name":"Rectangle 4","bbox":[0,704.88,1279.97,15.12]}
+{"kind":"textbox","id":"sh/21gnuts7","slide":13,"name":"TextBox 5","text":"13","textPreview":"13","textChars":2,"textLines":1,"bbox":[1203.17,689.76,57.6,18.9]}
+{"kind":"shape","id":"sh/32ponyts","slide":13,"name":"Rounded Rectangle 6","bbox":[76.8,124.8,672,81.6]}
+{"kind":"textbox","id":"sh/gzy5s3a1","slide":13,"name":"TextBox 7","text":"Application Layer","textPreview":"Application Layer","textChars":17,"textLines":1,"bbox":[96,129.6,480,28.8]}
+{"kind":"textbox","id":"sh/1076lobm","slide":13,"name":"TextBox 8","text":"rtc_app.c — Menu, Clock, Alarm, Stopwatch, Countdown","textPreview":"rtc_app.c — Menu, Clock, Alarm, Stopwatch, Countdown","textChars":52,"textLines":1,"bbox":[96,163.2,624,28.8]}
+{"kind":"shape","id":"sh/hcfy9k3u","slide":13,"name":"Rounded Rectangle 9","bbox":[76.8,230.4,672,81.6]}
+{"kind":"textbox","id":"sh/gb6x0zm9","slide":13,"name":"TextBox 10","text":"HAL (Hardware Abstraction)","textPreview":"HAL (Hardware Abstraction)","textChars":26,"textLines":1,"bbox":[96,235.2,480,28.8]}
+{"kind":"textbox","id":"sh/vaxg7ulo","slide":13,"name":"TextBox 11","text":"LCD Driver  •  Keypad Driver  •  RTC Driver (DS3231-compatible)  •  Buzzer Driver","textPreview":"LCD Driver  •  Keypad Driver  •  RTC Driver (DS3231-compatible)  •  Buzzer Driver","textChars":81,"textLines":1,"bbox":[96,268.8,624,28.8]}
+{"kind":"shape","id":"sh/u9ofyp43","slide":13,"name":"Rounded Rectangle 12","bbox":[76.8,336,672,81.6]}
+{"kind":"textbox","id":"sh/t8fy5k3i","slide":13,"name":"TextBox 13","text":"MCAL (MCU Abstraction)","textPreview":"MCAL (MCU Abstraction)","textChars":22,"textLines":1,"bbox":[96,340.8,480,28.8]}
+{"kind":"textbox","id":"sh/876xwfmx","slide":13,"name":"TextBox 14","text":"DIO (GPIO)  •  TWI (I²C)  •  Timer0","textPreview":"DIO (GPIO)  •  TWI (I²C)  •  Timer0","textChars":35,"textLines":1,"bbox":[96,374.4,624,28.8]}
+{"kind":"shape","id":"sh/7mdg3als","slide":13,"name":"Rounded Rectangle 15","bbox":[76.8,441.6,672,81.6]}
+{"kind":"textbox","id":"sh/6l4fu547","slide":13,"name":"TextBox 16","text":"Libraries & Config","textPreview":"Libraries & Config","textChars":18,"textLines":1,"bbox":[96,446.4,480,28.8]}
+{"kind":"textbox","id":"sh/lkvy103m","slide":13,"name":"TextBox 17","text":"std_types.h  •  common_macros.h  •  config.h","textPreview":"std_types.h  •  common_macros.h  •  config.h","textChars":44,"textLines":1,"bbox":[96,480,624,28.8]}
+{"kind":"shape","id":"sh/kjmxsfm1","slide":13,"name":"Rounded Rectangle 18","bbox":[76.8,547.2,672,81.6]}
+{"kind":"textbox","id":"sh/cnqh8fux","slide":13,"name":"TextBox 19","text":"ATmega32 Hardware","textPreview":"ATmega32 Hardware","textChars":17,"textLines":1,"bbox":[96,552,480,28.8]}
+{"kind":"textbox","id":"sh/xozyhkbi","slide":13,"name":"TextBox 20","text":"CPU  •  Registers  •  Peripherals","textPreview":"CPU  •  Registers  •  Peripherals","textChars":33,"textLines":1,"bbox":[96,585.6,624,28.8]}
+{"kind":"shape","id":"sh/q18f65cr","slide":13,"name":"Down Arrow 21","bbox":[398.4,211.2,28.8,28.8]}
+{"kind":"shape","id":"sh/bmhgfatc","slide":13,"name":"Down Arrow 22","bbox":[398.4,316.8,28.8,28.8]}
+{"kind":"shape","id":"sh/oz6x4vul","slide":13,"name":"Down Arrow 23","bbox":[398.4,422.4,28.8,28.8]}
+{"kind":"shape","id":"sh/p0zyd0b6","slide":13,"name":"Down Arrow 24","bbox":[398.4,528,28.8,28.8]}
+{"kind":"textbox","id":"sh/2xof2lcv","slide":13,"name":"TextBox 25","text":"Benefits","textPreview":"Benefits","textChars":8,"textLines":1,"bbox":[816,124.8,384,28.8]}
+{"kind":"textbox","id":"sh/3yxgbqdg","slide":13,"name":"TextBox 26","text":"▸ Clean separation of concerns\n▸ Reusable drivers for other projects\n▸ Easy to test and debug modules independently\n▸ Hardware abstraction for portability\n▸ config.h centralizes all pin assignments\n▸ Consistent API design across layers","textPreview":"▸ Clean separation of concerns | ▸ Reusable drivers for other projects | ▸ Easy to test and debug modules independently | ▸ Hardware abst...","textChars":235,"textLines":6,"bbox":[816,163.2,403.2,336]}
+{"kind":"textbox","id":"sh/8vahgzu5","slide":13,"name":"TextBox 27","text":"Project Structure:","textPreview":"Project Structure:","textChars":18,"textLines":1,"bbox":[816,432,384,28.8]}
+{"kind":"textbox","id":"sh/9wjyp4bq","slide":13,"name":"TextBox 28","text":"▸ app/ → Application logic (1 module)\n▸ hal/ → LCD, Keypad, DS3231-compatible RTC, Buzzer\n▸ mcal/ → DIO, TWI, Timer0 (3 modules)\n▸ lib/ → Type definitions & macros","textPreview":"▸ app/ → Application logic (1 module) | ▸ hal/ → LCD, Keypad, DS3231-compatible RTC, Buzzer | ▸ mcal/ → DIO, TWI, Timer0 (3 modules) | ▸ ...","textChars":163,"textLines":4,"bbox":[816,470.4,403.2,192]}
+{"kind":"image","id":"im/wbylczmp","slide":13,"name":"Picture 3","bbox":[1075.2,28.8,172.8,76.61]}
+{"kind":"notes","id":"nt/hgzapcr6","slide":13,"text":""}
+{"kind":"slide","id":"sl/6lsnupw7","slide":14,"title":"Application Flow","textShapes":10}
+{"kind":"textbox","id":"sh/xc7eds76","slide":14,"name":"TextBox 1","text":"Application Flow","textPreview":"Application Flow","textChars":16,"textLines":1,"bbox":[76.8,38.4,960,67.2]}
+{"kind":"shape","id":"sh/wbydknq1","slide":14,"name":"Rectangle 2","bbox":[76.8,100.8,240,4]}
+{"kind":"shape","id":"sh/idgvmx8r","slide":14,"name":"Rectangle 4","bbox":[0,704.88,1279.97,15.12]}
+{"kind":"textbox","id":"sh/5grehs7i","slide":14,"name":"TextBox 5","text":"14","textPreview":"14","textChars":2,"textLines":1,"bbox":[1203.17,689.76,57.6,18.9]}
+{"kind":"textbox","id":"sh/kfidonqx","slide":14,"name":"Rounded Rectangle 6","text":"System Power On","textPreview":"System Power On","textChars":15,"textLines":1,"bbox":[76.8,124.8,528,72]}
+{"kind":"shape","id":"sh/zi5c3y98","slide":14,"name":"Down Arrow 7","bbox":[326.4,196.8,24,19.2]}
+{"kind":"textbox","id":"sh/ehwvat8n","slide":14,"name":"Rounded Rectangle 8","text":"Initialize drivers\n(LCD, Keypad, Buzzer, TWI/RTC, Timer0)","textPreview":"Initialize drivers | (LCD, Keypad, Buzzer, TWI/RTC, Timer0)","textChars":57,"textLines":2,"bbox":[76.8,225.6,528,72]}
+{"kind":"shape","id":"sh/c3e1gjyd","slide":14,"name":"Down Arrow 9","bbox":[326.4,297.6,24,19.2]}
+{"kind":"textbox","id":"sh/x4ni9ofy","slide":14,"name":"Rounded Rectangle 10","text":"Check DS3232 oscillator status\n(OSF=1 → write build-time default)","textPreview":"Check DS3232 oscillator status | (OSF=1 → write build-time default)","textChars":65,"textLines":2,"bbox":[76.8,326.4,528,72]}
+{"kind":"shape","id":"sh/a1wze9g7","slide":14,"name":"Down Arrow 11","bbox":[326.4,398.4,24,19.2]}
+{"kind":"textbox","id":"sh/b2507exs","slide":14,"name":"Rounded Rectangle 12","text":"Return to main(); enable global interrupts — sei()","textPreview":"Return to main(); enable global interrupts — sei()","textChars":50,"textLines":1,"bbox":[76.8,427.2,528,72]}
+{"kind":"shape","id":"sh/kre1k3y9","slide":14,"name":"Down Arrow 13","bbox":[326.4,499.2,24,19.2]}
+{"kind":"textbox","id":"sh/ls7idofu","slide":14,"name":"Rounded Rectangle 14","text":"Main Loop: RTC_APP_task()","textPreview":"Main Loop: RTC_APP_task()","textChars":25,"textLines":1,"bbox":[76.8,528,528,72]}
+{"kind":"textbox","id":"sh/y5wjitgj","slide":14,"name":"TextBox 15","text":"Main Loop Tasks","textPreview":"Main Loop Tasks","textChars":15,"textLines":1,"bbox":[672,124.8,528,28.8]}
+{"kind":"textbox","id":"sh/z650byxo","slide":14,"name":"TextBox 16","text":"1. Sample keypad (software debounce)\n2. Expire input feedback; update countdown\n3. Blink active edit field (500 ms)\n4. Read DS3232 every 1 s; evaluate alarm\n5. Update stopwatch and buzzer timeout\n6. Dispatch one key event / state machine\n7. Redraw LCD only when screen is dirty","textPreview":"1. Sample keypad (software debounce) | 2. Expire input feedback; update countdown | 3. Blink active edit field (500 ms) | 4. Read DS3232 ...","textChars":277,"textLines":7,"bbox":[672,172.8,528,288]}
+{"kind":"shape","id":"sh/0buh8zy5","slide":14,"name":"Rounded Rectangle 17","bbox":[672,480,528,76.8]}
+{"kind":"textbox","id":"sh/1w3i14fq","slide":14,"name":"TextBox 18","text":"💡 Timer0 ISR increments a volatile millisecond counter. Task code compares elapsed time, so normal application timing does not block on delays.","textPreview":"💡 Timer0 ISR increments a volatile millisecond counter. Task code compares elapsed time, so normal application timing does not block on ...","textChars":144,"textLines":1,"bbox":[691.2,489.6,499.2,62.4]}
+{"kind":"image","id":"im/mhgf6t4n","slide":14,"name":"Picture 3","bbox":[1075.2,28.8,172.8,76.61]}
+{"kind":"notes","id":"nt/6lsnupw7","slide":14,"text":"Do not say interrupts are enabled before the RTC recovery. RTC_APP_init() checks the oscillator status first; main() calls sei() only after initialization returns.\n\n[Sources]\n- main.c; app/rtc_app.c."}
+{"kind":"slide","id":"sl/vaxsvy10","slide":15,"title":"Testing & Validation","textShapes":3}
+{"kind":"textbox","id":"sh/547mhg3m","slide":15,"name":"TextBox 1","text":"Testing & Validation","textPreview":"Testing & Validation","textChars":20,"textLines":1,"bbox":[76.8,38.4,960,67.2]}
+{"kind":"shape","id":"sh/k3y5ov21","slide":15,"name":"Rectangle 2","bbox":[76.8,100.8,240,4]}
+{"kind":"shape","id":"sh/65gnqlk7","slide":15,"name":"Rectangle 4","bbox":[0,704.88,1279.97,15.12]}
+{"kind":"textbox","id":"sh/t87ml0ji","slide":15,"name":"TextBox 5","text":"15","textPreview":"15","textChars":2,"textLines":1,"bbox":[1203.17,689.76,57.6,18.9]}
+{"kind":"textbox","id":"sh/na5476l8","slide":15,"name":"TextBox 7","text":"Proteus test matrix; add real-hardware results only after bench verification","textPreview":"Proteus test matrix; add real-hardware results only after bench verification","textChars":76,"textLines":1,"bbox":[76.8,604.8,768,28.8]}
+{"kind":"table","id":"tb/7itgz6to","slide":15,"name":"Table 6","rows":11,"cols":3,"preview":"Test Case | Expected Result | Status","bbox":[76.8,124.8,1104,460.8]}
+{"kind":"image","id":"im/n2lsrip4","slide":15,"name":"Picture 3","bbox":[1075.2,28.8,172.8,76.61]}
+{"kind":"notes","id":"nt/vaxsvy10","slide":15,"text":""}
+{"kind":"slide","id":"sl/gny5sjyp","slide":16,"title":"Demo Sequence & Deployment Plan","textShapes":15}
+{"kind":"textbox","id":"sh/8z2h8bq1","slide":16,"name":"TextBox 1","text":"Demo Sequence & Deployment Plan","textPreview":"Demo Sequence & Deployment Plan","textChars":31,"textLines":1,"bbox":[76.8,38.4,960,67.2]}
+{"kind":"shape","id":"sh/9kby1g7m","slide":16,"name":"Rectangle 2","bbox":[76.8,100.8,240,4]}
+{"kind":"shape","id":"sh/zutgvm94","slide":16,"name":"Rectangle 4","bbox":[0,704.88,1279.97,15.12]}
+{"kind":"textbox","id":"sh/kv2h4rqp","slide":16,"name":"TextBox 5","text":"16","textPreview":"16","textChars":2,"textLines":1,"bbox":[1203.17,689.76,57.6,18.9]}
+{"kind":"textbox","id":"sh/lwbyxwra","slide":16,"name":"Rounded Rectangle 6","text":"Live Demonstration\n\n1. Clock/date display\n2. Edit + validation\n3. Alarm/buzzer\n4. Stopwatch/countdown","textPreview":"Live Demonstration |  | 1. Clock/date display | 2. Edit + validation | 3. Alarm/buzzer | 4. Stopwatch/countdown","textChars":101,"textLines":6,"bbox":[57.6,144,556.8,336]}
+{"kind":"textbox","id":"sh/ip4zel83","slide":16,"name":"Rounded Rectangle 7","text":"Demo flow (30–60s)\nMenu → edit → alarm/buzzer","textPreview":"Demo flow (30–60s) | Menu → edit → alarm/buzzer","textChars":45,"textLines":2,"bbox":[57.6,508.8,556.8,96]}
+{"kind":"textbox","id":"sh/3qdg7qpo","slide":16,"name":"TextBox 8","text":"Verification Workflow","textPreview":"Verification Workflow","textChars":21,"textLines":1,"bbox":[672,144,480,35.2]}
+{"kind":"textbox","id":"sh/fm1gzq5o","slide":16,"name":"Rounded Rectangle 9","text":"1. Design","textPreview":"1. Design","textChars":9,"textLines":1,"bbox":[672,192,153.6,43.2]}
+{"kind":"textbox","id":"sh/e1sf65o3","slide":16,"name":"TextBox 10","text":"System architecture & module planning","textPreview":"System architecture & module planning","textChars":37,"textLines":1,"bbox":[844.8,196.8,364.8,33.6]}
+{"kind":"shape","id":"sh/1ojy10ne","slide":16,"name":"Down Arrow 11","bbox":[739.2,240,19.2,19.2]}
+{"kind":"textbox","id":"sh/gnax8v6t","slide":16,"name":"Rounded Rectangle 12","text":"2. Implementation","textPreview":"2. Implementation","textChars":17,"textLines":1,"bbox":[672,264,153.6,43.2]}
+{"kind":"textbox","id":"sh/nqlg3a5k","slide":16,"name":"TextBox 13","text":"Modular C code with layered drivers","textPreview":"Modular C code with layered drivers","textChars":35,"textLines":1,"bbox":[844.8,268.8,364.8,33.6]}
+{"kind":"shape","id":"sh/2pcfa5oz","slide":16,"name":"Down Arrow 14","bbox":[739.2,312,19.2,19.2]}
+{"kind":"textbox","id":"sh/ps3y5knq","slide":16,"name":"Rounded Rectangle 15","text":"3. Proteus Simulation","textPreview":"3. Proteus Simulation","textChars":21,"textLines":1,"bbox":[672,336,153.6,43.2]}
+{"kind":"textbox","id":"sh/oruhcf65","slide":16,"name":"TextBox 16","text":"Full circuit simulation & testing","textPreview":"Full circuit simulation & testing","textChars":33,"textLines":1,"bbox":[844.8,340.8,364.8,33.6]}
+{"kind":"shape","id":"sh/bulg7u5g","slide":16,"name":"Down Arrow 17","bbox":[739.2,384,19.2,19.2]}
+{"kind":"textbox","id":"sh/atczepob","slide":16,"name":"Rounded Rectangle 18","text":"4. Board Flashing","textPreview":"4. Board Flashing","textChars":17,"textLines":1,"bbox":[672,408,153.6,43.2]}
+{"kind":"textbox","id":"sh/mpgj6t8j","slide":16,"name":"TextBox 19","text":"Program target board when hardware is available","textPreview":"Program target board when hardware is available","textChars":47,"textLines":1,"bbox":[844.8,412.8,364.8,33.6]}
+{"kind":"shape","id":"sh/7qp0zepo","slide":16,"name":"Down Arrow 20","bbox":[739.2,456,19.2,19.2]}
+{"kind":"textbox","id":"sh/8by18jq9","slide":16,"name":"Rounded Rectangle 21","text":"5. Bench Verification","textPreview":"5. Bench Verification","textChars":21,"textLines":1,"bbox":[672,480,153.6,43.2]}
+{"kind":"textbox","id":"sh/9c7i1o7u","slide":16,"name":"TextBox 22","text":"Repeat Proteus cases on the physical board","textPreview":"Repeat Proteus cases on the physical board","textChars":42,"textLines":1,"bbox":[844.8,484.8,364.8,33.6]}
+{"kind":"image","id":"im/p87alkjm","slide":16,"name":"Picture 3","bbox":[1075.2,28.8,172.8,76.61]}
+{"kind":"notes","id":"nt/gny5sjyp","slide":16,"text":""}
+{"kind":"slide","id":"sl/14bup87q","slide":17,"title":"Conclusion & Key Techniques","textShapes":9}
+{"kind":"textbox","id":"sh/1c7e50ni","slide":17,"name":"TextBox 1","text":"Conclusion & Key Techniques","textPreview":"Conclusion & Key Techniques","textChars":27,"textLines":1,"bbox":[76.8,38.4,960,67.2]}
+{"kind":"shape","id":"sh/gbedwfmx","slide":17,"name":"Rectangle 2","bbox":[76.8,100.8,240,4]}
+{"kind":"shape","id":"sh/6lwvql4v","slide":17,"name":"Rectangle 4","bbox":[0,704.88,1279.97,15.12]}
+{"kind":"textbox","id":"sh/t8ne10n6","slide":17,"name":"TextBox 5","text":"17","textPreview":"17","textChars":2,"textLines":1,"bbox":[1203.17,689.76,57.6,18.9]}
+{"kind":"shape","id":"sh/snedsvml","slide":17,"name":"Rounded Rectangle 6","bbox":[57.6,124.8,556.8,384]}
+{"kind":"textbox","id":"sh/jilcvq54","slide":17,"name":"TextBox 7","text":"✅ What We Achieved","textPreview":"✅ What We Achieved","textChars":18,"textLines":1,"bbox":[86.4,134.4,480,33.6]}
+{"kind":"textbox","id":"sh/ihcvml4j","slide":17,"name":"TextBox 8","text":"▸ Complete ATmega32-based RTC system\n▸ DS3232 time/calendar over I²C\n▸ 4 operational modes: Clock, Alarm, Stopwatch, Countdown\n▸ LCD/keypad user interface\n▸ Date/time validation and leap-year handling\n▸ Modular layered software architecture\n▸ Proteus test matrix and a repeatable hardware test plan","textPreview":"▸ Complete ATmega32-based RTC system | ▸ DS3232 time/calendar over I²C | ▸ 4 operational modes: Clock, Alarm, Stopwatch, Countdown | ▸ LC...","textChars":298,"textLines":7,"bbox":[86.4,182.4,499.2,307.2]}
+{"kind":"shape","id":"sh/4by9or6l","slide":17,"name":"Rounded Rectangle 9","bbox":[652.8,124.8,556.8,384]}
+{"kind":"textbox","id":"sh/pc7qhwn6","slide":17,"name":"TextBox 10","text":"🎯 Key Embedded Techniques Applied","textPreview":"🎯 Key Embedded Techniques Applied","textChars":34,"textLines":1,"bbox":[681.6,134.4,480,33.6]}
+{"kind":"textbox","id":"sh/29grm1of","slide":17,"name":"TextBox 11","text":"▸ State machine for menu navigation\n▸ Software debouncing by consecutive sampling\n▸ Hardware I²C / TWI protocol implementation\n▸ Timer0 CTC interrupt for a 1 ms tick\n▸ Non-blocking cooperative task loop\n▸ Hardware abstraction layer (HAL) pattern\n▸ OSF-based RTC initialization with build-time seed","textPreview":"▸ State machine for menu navigation | ▸ Software debouncing by consecutive sampling | ▸ Hardware I²C / TWI protocol implementation | ▸ Ti...","textChars":297,"textLines":7,"bbox":[681.6,182.4,499.2,307.2]}
+{"kind":"shape","id":"sh/3ap8fm50","slide":17,"name":"Rounded Rectangle 12","bbox":[240,537.6,796.8,124.8]}
+{"kind":"textbox","id":"sh/gnepkr69","slide":17,"name":"TextBox 13","text":"Thank You!","textPreview":"Thank You!","textChars":10,"textLines":1,"bbox":[240,542.4,796.8,48]}
+{"kind":"textbox","id":"sh/honqdwnu","slide":17,"name":"TextBox 14","text":"Questions?","textPreview":"Questions?","textChars":10,"textLines":1,"bbox":[240,585.6,796.8,38.4]}
+{"kind":"textbox","id":"sh/ulw7ihoj","slide":17,"name":"TextBox 15","text":"RTC Project Team  |  ITI — Information Technology Institute, Egypt","textPreview":"RTC Project Team  |  ITI — Information Technology Institute, Egypt","textChars":66,"textLines":1,"bbox":[144,628.8,960,28.8]}
+{"kind":"image","id":"im/w3mhgvip","slide":17,"name":"Picture 3","bbox":[1075.2,28.8,172.8,76.61]}
+{"kind":"notes","id":"nt/14bup87q","slide":17,"text":""}
